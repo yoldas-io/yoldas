@@ -3,6 +3,16 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.33 (2026-11-29)
+
+- Free use continues with this update. The transition to paid access will be announced separately.
+- Charging prices depend on location and date; a new tariff does not change the cost of earlier charging sessions.
+- Where supported by the vehicle, battery percentage is shown to one decimal place in the car, instrument cluster and phone.
+- Expanded climate and driver-assistance controls for Sealion 7 / DiLink 5; fixes for the turn-signal camera, sentry mode and recording transfers.
+- Improved music text in the instrument cluster. The bottom bar split-screen button opens BYD split screen.
+- Fixed the unnecessary setup screen at startup; missing trips stored on the server are restored to the car history.
+- Improved climate-bar layout and fan buttons, sunroof vent opening and passenger detection. Stronger account and trial checks.
+
 ## 0.15.32 (2026-11-28)
 
 - **An app in the middle of the cluster.** Put an app of your choice in the middle of the Yoldaş cluster. CarPlay, Android Auto and app maps can sit in the selected design’s own map window (“Inside the design”). With CarPlay or Android Auto on, the cluster also shows EV/HEV and fuel.

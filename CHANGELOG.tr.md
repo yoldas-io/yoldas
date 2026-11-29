@@ -3,6 +3,16 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.33 (2026-11-29)
+
+- Bu güncellemede ücretsiz kullanım devam ediyor. Ücretli geçiş ayrıca duyurulacak.
+- Şarj fiyatları yere ve tarihe göre belirlenir; yeni tarife eski şarjların fiyatını değiştirmez.
+- Araç destekliyorsa batarya yüzdesi araçta, kadranda ve telefonda bir ondalıkla gösterilir.
+- Sealion 7 / DiLink 5 için klima ve sürüş destek kontrolleri genişletildi; sinyal kamerası, nöbetçi ve kayıt aktarımı düzeltildi.
+- Kadrandaki müzik yazıları iyileştirildi. Alt çubuğun bölme düğmesi BYD ekran bölmesini açar.
+- Açılıştaki gereksiz kurulum ekranı düzeltildi; sunucudaki eksik yolculuklar araç geçmişine geri alınır.
+- Klima çubuğunun yerleşimi ve fan düğmeleri, tavanı aralık açma ve yolcu algısı iyileştirildi. Hesap ve deneme kontrolleri güçlendirildi.
+
 ## 0.15.32 (2026-11-28)
 
 - **Kadranın ortasında uygulama.** Yoldaş kadranının ortasına seçtiğin bir uygulamayı koyabilirsin. CarPlay, Android Auto ve uygulama haritası seçili tasarımın kendi harita penceresine oturabilir (“Tasarımın içinde”). CarPlay ve Android Auto açıkken kadranda EV/HEV ve yakıt da görünür.
