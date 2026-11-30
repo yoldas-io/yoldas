@@ -1,12 +1,12 @@
-# Yoldaş: the all-in-one app for BYD cars (DiLink)
+# Yoldaş: BYD sentry mode, dashcam, launcher and cluster maps app (DiLink)
 
 [![Latest release](https://img.shields.io/github/v/release/yoldas-io/yoldas?label=APK)](https://github.com/yoldas-io/yoldas/releases/latest) [![Downloads](https://img.shields.io/github/downloads/yoldas-io/yoldas/total)](https://github.com/yoldas-io/yoldas/releases) [![Website](https://img.shields.io/badge/web-yoldas.io-0a7cff)](https://yoldas.io)
 
-Yoldaş turns your BYD's centre screen into a home screen you design, shows maps and your own designs on the instrument cluster, records with the car's cameras, watches your parked car and lets you control it from your phone. 13 languages, no ads.
+Yoldaş turns your BYD's centre screen into a home screen you design, shows maps and your own designs on the instrument cluster, records with the car's cameras, watches your parked car and lets you control it from your phone. 16 languages, no ads.
 
 > Yoldaş is an independent app; it is not an official BYD app and is not affiliated with BYD. This repository contains documentation and release files only; the source code is not public.
 
-**Other languages:** [Türkçe](README.tr.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [中文](https://yoldas.io/zh/)
+**Other languages:** [Türkçe](README.tr.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [中文](https://yoldas.io/zh/) · [Bahasa Melayu](https://yoldas.io/ms/) · [Bahasa Indonesia](https://yoldas.io/id/) · [Azərbaycanca](https://yoldas.io/az/)
 
 ## Download
 
@@ -71,7 +71,7 @@ Get the latest APK from [Releases](https://github.com/yoldas-io/yoldas/releases/
 - **Screen rotation shortcut**: On cars with a rotating screen, switch landscape and portrait without a steering-wheel button.
 - **Day, night and automatic look**: Switches by itself with the light and the time.
 - **Units**: km or miles, °C or °F, kW, PS or hp, bar, kPa or psi, 12- or 24-hour clock; kWh/100 km, Wh/km or km/kWh for consumption; L/100 km or mpg for fuel.
-- **13 languages**: Turkish, English, German, Dutch, Portuguese, Polish, Arabic, Korean, Spanish, French, Russian, Thai and Chinese.
+- **16 languages**: Turkish, English, German, Dutch, Portuguese, Polish, Arabic, Korean, Spanish, French, Russian, Thai, Chinese, Malay, Indonesian and Azerbaijani.
 
 ### Instrument cluster
 
@@ -180,37 +180,37 @@ Yoldaş is built for the BYD Seal, Seal U EV, Seal U DM-i, Sealion 7, Atto 3, At
 </details>
 <details><summary><b>Can I show a map on my BYD&#x27;s instrument cluster?</b></summary>
 
-Yes. A map or an app of your choice opens on the screen behind the steering wheel; the car itself keeps showing speed, gear and warnings. Details are on the <a href="{{u:kadran}}">cluster display page</a>.
+Yes. A map or an app of your choice opens on the screen behind the steering wheel; the car itself keeps showing speed, gear and warnings. Details are on the [cluster display page](https://yoldas.io/en/cluster-display).
 
 </details>
 <details><summary><b>Does the side camera open when I signal?</b></summary>
 
-Yes. On the center screen, on the cluster or on both; you choose the position, size and shape. <a href="{{u:sinyal}}">Turn camera</a>
+Yes. On the center screen, on the cluster or on both; you choose the position, size and shape. [Turn camera](https://yoldas.io/en/turn-signal-camera)
 
 </details>
 <details><summary><b>If someone approaches my parked car, will I know?</b></summary>
 
-Yes, if Sentry is on. When it detects a person, an animal or a vehicle while parked, it sends a notification to your phone; if you want, the car screen also warns with the message you wrote. The radar on your phone shows the direction of the event. Park monitoring is experimental and can be wrong; it may not see every event. <a href="{{u:nobetci}}">Parked watch</a>
+Yes, if Sentry is on. When it detects a person, an animal or a vehicle while parked, it sends a notification to your phone; if you want, the car screen also warns with the message you wrote. The radar on your phone shows the direction of the event. Park monitoring is experimental and can be wrong; it may not see every event. [Parked watch](https://yoldas.io/en/sentry-mode)
 
 </details>
 <details><summary><b>Does the phone connection continue when the car is off?</b></summary>
 
-Yes. With Phone control and the Yoldaş helper on, the connection continues after the car is switched off. By default there is no battery or 12 V battery limit; if you like, you set a lower limit of 10–60% for the battery or 11–13 V for the 12 V battery, and the connection is released when the value falls below it. It is also released if the gear is not P, if the system gets too hot or if data cannot be read. With the charging cable plugged in, no limit is checked. <a href="{{u:kontrol}}">Remote control</a>
+Yes. With Phone control and the Yoldaş helper on, the connection continues after the car is switched off. By default there is no battery or 12 V battery limit; if you like, you set a lower limit of 10–60% for the battery or 11–13 V for the 12 V battery, and the connection is released when the value falls below it. It is also released if the gear is not P, if the system gets too hot or if data cannot be read. With the charging cable plugged in, no limit is checked. [Remote control](https://yoldas.io/en/remote-control)
 
 </details>
 <details><summary><b>Can I build my own automations?</b></summary>
 
-Yes. You build routines that run when the car turns on, at a set time, when the battery is full or on arriving at a place; A/C, defrost, windows, trunk and driving mode can be added as steps. <a href="{{u:otomasyon}}">Automations</a>
+Yes. You build routines that run when the car turns on, at a set time, when the battery is full or on arriving at a place; A/C, defrost, windows, trunk and driving mode can be added as steps. [Automations](https://yoldas.io/en/automations)
 
 </details>
 <details><summary><b>Can I change the bar at the bottom of the screen?</b></summary>
 
-Yes. Yoldaş shows its own bottom bar, and you choose up to six shortcuts in the middle. <a href="{{u:altcubuk}}">Bottom bar</a>
+Yes. Yoldaş shows its own bottom bar, and you choose up to six shortcuts in the middle. [Bottom bar](https://yoldas.io/en/bottom-bar)
 
 </details>
 <details><summary><b>How do I install Yoldaş?</b></summary>
 
-Open the APK file on the car screen, or install it from a computer with ADB. See the steps in the <a href="{{u:kurulum}}">app install guide</a>.
+Open the APK file on the car screen, or install it from a computer with ADB. See the steps in the [app install guide](https://yoldas.io/en/install).
 
 </details>
 <details><summary><b>Do I need to reinstall Yoldaş after a BYD update?</b></summary>
@@ -230,12 +230,12 @@ Open app.yoldas.io on your phone and add it to your home screen. On iPhone, in S
 </details>
 <details><summary><b>Does Yoldaş cost anything?</b></summary>
 
-It is free during the pilot and has no ads. If we ever move to a paid plan, we will announce it in advance.
+Yoldaş is free during the pilot and has no ads. Plans of USD 4.99 monthly and USD 29.99 annually are announced, but sales have not opened. See [pricing and the 10-day trial](https://yoldas.io/en/pricing). The launch date will be announced separately.
 
 </details>
 <details><summary><b>Where does my data go?</b></summary>
 
-Sharing of readings and location only turns on with your consent, and the data goes to the Yoldaş server over HTTPS. Camera recordings stay in the car. Details are on the <a href="{{u:guvenlik}}">security</a> and <a href="{{u:gizlilik}}">privacy</a> pages.
+Sharing of readings and location only turns on with your consent, and the data goes to the Yoldaş server over HTTPS. Camera recordings stay in the car. Details are on the [security](https://yoldas.io/en/security) and [privacy](https://yoldas.io/en/privacy) pages.
 
 </details>
 <details><summary><b>Where are camera recordings saved?</b></summary>
@@ -245,7 +245,7 @@ In the car, in Yoldaş's own folder. Recordings are not uploaded to the server o
 </details>
 <details><summary><b>Which languages is Yoldaş available in?</b></summary>
 
-Turkish, English, German, French, Spanish, Portuguese, Dutch, Polish, Russian, Arabic, Korean, Thai and Simplified Chinese. Choose the language on the car screen under System › Units and language.
+Turkish, English, German, French, Spanish, Portuguese, Dutch, Polish, Russian, Arabic, Korean, Thai, Simplified Chinese, Malay, Indonesian and Azerbaijani. Choose the language on the car screen under System › Units and language.
 
 </details>
 <details><summary><b>Can I use the cameras with another app at the same time?</b></summary>

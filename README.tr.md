@@ -1,12 +1,12 @@
-# Yoldaş: BYD araçlar için hepsi bir arada uygulama (DiLink)
+# Yoldaş: BYD nöbetçi modu, kamera kaydı, launcher ve kadranda harita (DiLink)
 
 [![Latest release](https://img.shields.io/github/v/release/yoldas-io/yoldas?label=APK)](https://github.com/yoldas-io/yoldas/releases/latest) [![Downloads](https://img.shields.io/github/downloads/yoldas-io/yoldas/total)](https://github.com/yoldas-io/yoldas/releases) [![Website](https://img.shields.io/badge/web-yoldas.io-0a7cff)](https://yoldas.io)
 
-Yoldaş, BYD'nizin orta ekranını kendi tasarladığınız bir ana ekrana çevirir; göstergeye harita ve kendi tasarımlarınızı getirir, aracın kameralarıyla kayıt alır, park hâlindeki aracınızı izler ve aracı telefondan yönetmenizi sağlar. 13 dil, reklam yok.
+Yoldaş, BYD'nizin orta ekranını kendi tasarladığınız bir ana ekrana çevirir; göstergeye harita ve kendi tasarımlarınızı getirir, aracın kameralarıyla kayıt alır, park hâlindeki aracınızı izler ve aracı telefondan yönetmenizi sağlar. 16 dil, reklam yok.
 
 > Yoldaş bağımsız bir uygulamadır; BYD'nin resmî uygulaması değildir ve BYD ile bağlantısı yoktur. Bu depoda yalnız belgeler ve sürüm dosyaları bulunur; kaynak kod paylaşılmaz.
 
-**Diğer diller:** [English](README.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [中文](https://yoldas.io/zh/)
+**Diğer diller:** [English](README.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [中文](https://yoldas.io/zh/) · [Bahasa Melayu](https://yoldas.io/ms/) · [Bahasa Indonesia](https://yoldas.io/id/) · [Azərbaycanca](https://yoldas.io/az/)
 
 ## İndir
 
@@ -71,7 +71,7 @@ Son APK'yı [Sürümler](https://github.com/yoldas-io/yoldas/releases/latest) b�
 - **Ekranı döndürme kısayolu**: Döner ekranlı araçta direksiyon tuşu olmadan ekranı yatay ya da dikey yap.
 - **Gündüz, gece ve otomatik görünüm**: Işığa ve saate göre kendiliğinden geçer.
 - **Birimler**: km veya mil, °C veya °F, kW, PS veya hp, bar, kPa veya psi, 12 veya 24 saat; tüketim için kWh/100 km, Wh/km veya km/kWh; yakıt için L/100 km veya mpg.
-- **13 dil**: Türkçe, İngilizce, Almanca, Hollandaca, Portekizce, Lehçe, Arapça, Korece, İspanyolca, Fransızca, Rusça, Tayca ve Çince.
+- **16 dil**: Türkçe, İngilizce, Almanca, Hollandaca, Portekizce, Lehçe, Arapça, Korece, İspanyolca, Fransızca, Rusça, Tayca, Çince, Malayca, Endonezce ve Azerbaycanca.
 
 ### Kadran
 
@@ -180,37 +180,37 @@ Yoldaş; BYD Seal, Seal U EV, Seal U DM-i, Sealion 7, Atto 3, Atto 2, Dolphin, H
 </details>
 <details><summary><b>BYD gösterge paneline harita açılır mı?</b></summary>
 
-Evet. Yoldaş ile direksiyon arkasındaki ekranda harita ya da seçtiğiniz bir uygulama açılır; hız, vites ve uyarıları aracın kendisi göstermeye devam eder. Ayrıntılar <a href="{{u:kadran}}">kadrana aktarım sayfasında</a>.
+Evet. Yoldaş ile direksiyon arkasındaki ekranda harita ya da seçtiğiniz bir uygulama açılır; hız, vites ve uyarıları aracın kendisi göstermeye devam eder. Ayrıntılar [kadrana aktarım sayfasında](https://yoldas.io/ozellikler/kadrana-harita).
 
 </details>
 <details><summary><b>Sinyal verince yan kamera açılır mı?</b></summary>
 
-Evet. Orta ekranda, kadranda ya da ikisinde; konumu, boyutu ve şekli siz seçersiniz. <a href="{{u:sinyal}}">Sinyal kamerası</a>
+Evet. Orta ekranda, kadranda ya da ikisinde; konumu, boyutu ve şekli siz seçersiniz. [Sinyal kamerası](https://yoldas.io/ozellikler/sinyal-kamerasi)
 
 </details>
 <details><summary><b>Park hâlinde biri araca yaklaşırsa haber alır mıyım?</b></summary>
 
-Evet, Nöbetçi açıksa. Park hâlinde kişi, hayvan ya da araç algılayınca telefonunuza bildirim gönderir; isterseniz araç ekranı da sizin yazdığınız mesajla uyarır. Telefondaki radar olayın yönünü gösterir. Park gözlemi deneyseldir ve yanılabilir; her olayı görmeyebilir. <a href="{{u:nobetci}}">Nöbetçi modu</a>
+Evet, Nöbetçi açıksa. Park hâlinde kişi, hayvan ya da araç algılayınca telefonunuza bildirim gönderir; isterseniz araç ekranı da sizin yazdığınız mesajla uyarır. Telefondaki radar olayın yönünü gösterir. Park gözlemi deneyseldir ve yanılabilir; her olayı görmeyebilir. [Nöbetçi modu](https://yoldas.io/ozellikler/nobetci-modu)
 
 </details>
 <details><summary><b>Araç kapanınca telefonla bağlantı sürer mi?</b></summary>
 
-Evet. Telefondan kontrol ve Yoldaş yardımcısı açıkken kontak kapandıktan sonra da bağlantı sürer. Varsayılan olarak pil ve 12 V akü sınırı yoktur; isterseniz pil için %10–60, akü için 11–13 V arasında bir alt sınır koyarsınız ve sınırın altına inince bağlantı bırakılır. Vites P değilse, sistem çok ısınırsa ya da veri okunamazsa da bırakılır. Şarj kablosu takılıyken sınır aranmaz. <a href="{{u:kontrol}}">Telefondan kontrol</a>
+Evet. Telefondan kontrol ve Yoldaş yardımcısı açıkken kontak kapandıktan sonra da bağlantı sürer. Varsayılan olarak pil ve 12 V akü sınırı yoktur; isterseniz pil için %10–60, akü için 11–13 V arasında bir alt sınır koyarsınız ve sınırın altına inince bağlantı bırakılır. Vites P değilse, sistem çok ısınırsa ya da veri okunamazsa da bırakılır. Şarj kablosu takılıyken sınır aranmaz. [Telefondan kontrol](https://yoldas.io/ozellikler/telefondan-kontrol)
 
 </details>
 <details><summary><b>Kendi otomasyonlarımı kurabilir miyim?</b></summary>
 
-Evet. Araç açılınca, belirli saatte, pil dolunca ya da bir konuma girince çalışan akışlar kurarsınız; klima, buz çözme, camlar, bagaj ve sürüş modu adım olarak eklenir. <a href="{{u:otomasyon}}">Otomasyonlar</a>
+Evet. Araç açılınca, belirli saatte, pil dolunca ya da bir konuma girince çalışan akışlar kurarsınız; klima, buz çözme, camlar, bagaj ve sürüş modu adım olarak eklenir. [Otomasyonlar](https://yoldas.io/ozellikler/otomasyonlar)
 
 </details>
 <details><summary><b>Ekranın altındaki çubuğu değiştirebilir miyim?</b></summary>
 
-Evet. Yoldaş kendi alt çubuğunu gösterir; en çok altı kısayolu siz seçersiniz. <a href="{{u:altcubuk}}">Alt çubuk</a>
+Evet. Yoldaş kendi alt çubuğunu gösterir; en çok altı kısayolu siz seçersiniz. [Alt çubuk](https://yoldas.io/ozellikler/alt-cubuk)
 
 </details>
 <details><summary><b>Yoldaş&#x27;ı nasıl kurarım?</b></summary>
 
-APK dosyasını araç ekranında açarak ya da bilgisayardan ADB ile kurarsınız. Adımlar <a href="{{u:kurulum}}">uygulama yükleme rehberinde</a>.
+APK dosyasını araç ekranında açarak ya da bilgisayardan ADB ile kurarsınız. Adımlar [uygulama yükleme rehberinde](https://yoldas.io/byd-uygulama-yukleme).
 
 </details>
 <details><summary><b>BYD güncellemesinden sonra Yoldaş&#x27;ı yeniden kurmam gerekir mi?</b></summary>
@@ -230,12 +230,12 @@ Telefonda app.yoldas.io adresini açın ve ana ekrana ekleyin. iPhone'da Safari'
 </details>
 <details><summary><b>Yoldaş ücretli mi?</b></summary>
 
-Pilot döneminde ücretsizdir ve reklam yoktur. Ücretli bir plana geçilirse önceden duyururuz.
+Pilot döneminde ücretsizdir ve reklam yoktur. Ücretli dönem için aylık 4,99 USD ve yıllık 29,99 USD planları ilan edilmiştir; satış henüz açılmadı. Fiyatlar ve 10 günlük deneme: [fiyatlar sayfası](https://yoldas.io/fiyatlar). Geçiş tarihi ayrıca duyurulacaktır.
 
 </details>
 <details><summary><b>Verilerim nereye gidiyor?</b></summary>
 
-Ölçüm ve konum gönderimi sizin onayınızla açılır ve Yoldaş'ın sunucusuna HTTPS ile gider. Kamera kayıtları araçta kalır. Ayrıntılar <a href="{{u:guvenlik}}">güvenlik</a> ve <a href="{{u:gizlilik}}">gizlilik</a> sayfalarında.
+Ölçüm ve konum gönderimi sizin onayınızla açılır ve Yoldaş'ın sunucusuna HTTPS ile gider. Kamera kayıtları araçta kalır. Ayrıntılar [güvenlik](https://yoldas.io/guvenlik) ve [gizlilik](https://yoldas.io/gizlilik) sayfalarında.
 
 </details>
 <details><summary><b>Kamera kayıtları nereye kaydediliyor?</b></summary>
@@ -245,7 +245,7 @@ Araçta, Yoldaş'ın kendi klasöründe. Kayıtlar kendiliğinden sunucuya yükl
 </details>
 <details><summary><b>Yoldaş hangi dillerde?</b></summary>
 
-Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Hollandaca, Lehçe, Rusça, Arapça, Korece, Tayca ve Basitleştirilmiş Çince. Dili araç ekranında Sistem › Birimler ve dil bölümünden seçersiniz.
+Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Hollandaca, Lehçe, Rusça, Arapça, Korece, Tayca, Basitleştirilmiş Çince, Malayca, Endonezce ve Azerbaycanca. Dili araç ekranında Sistem › Birimler ve dil bölümünden seçersiniz.
 
 </details>
 <details><summary><b>Kameraları başka bir uygulamayla aynı anda kullanabilir miyim?</b></summary>
