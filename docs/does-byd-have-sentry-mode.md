@@ -2,7 +2,7 @@
 
 **Short answer: BYDs sold in Turkey and Europe do not have a factory sentry mode.** For now, BYD has added this feature by update only to some models in China. But your BYD already has four cameras: Yoldaş uses them to watch your parked car and alerts your phone when someone approaches.
 
-Last updated: November 20, 2026
+Last updated: December 2, 2026
 
 ## Where does BYD's own sentry mode exist?
 
@@ -21,9 +21,9 @@ Yoldaş is an app you install on your BYD's multimedia screen, and it uses the c
 - **Energy limit:** you set a lower limit for the battery and the 12 V battery; below that limit, Sentry stops.
 **Let Yoldaş watch your parked BYD**
 
-Install Yoldaş in your car, turn on Sentry from the Security tab and pair your phone. It all takes just a few minutes.
+On the car screen, open Settings › Cameras and sentry. Set What happens when parked? to Sentry (recommended). If the recognition model is needed, download it once under Settings › Cameras and sentry › Sentry settings › Detection.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [How Sentry Mode works](https://yoldas.io/en/sentry-mode)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [How Sentry Mode works](https://yoldas.io/en/sentry-mode)
 
 ## How to turn it on
 
@@ -32,7 +32,7 @@ Install Yoldaş in your car, turn on Sentry from the Security tab and pair your 
 Get the APK from the [download page](https://yoldas.io/en/download) and install it as in the [installation guide](https://yoldas.io/en/install).
 2. **Turn on Sentry**
 
-On the Security tab in Yoldaş, choose the camera, download the recognition model once and turn on the "Sentry" switch. Sentry starts watching when the car is switched off.
+On the car screen, open Settings › Cameras and sentry. Set What happens when parked? to Sentry (recommended). If the recognition model is needed, download it once under Settings › Cameras and sentry › Sentry settings › Detection. By default, monitoring starts when the car is fully off. Enable “Also watch in P with the car on” in Sentry settings to also monitor while the car is on, stationary and in P. This option is off by default. Watching in P does not start recording on its own. With Sentry (recommended) selected for parking, recording starts when the car is off; continuous recording depends on the selected recording plan.
 3. **Pair your phone**
 
 Open app.yoldas.io on your phone, scan the QR code on the car screen and turn on parked monitoring under Account › Notifications.
@@ -87,7 +87,7 @@ Which BYDs connect wired or wireless, how to connect, and putting the CarPlay ma
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

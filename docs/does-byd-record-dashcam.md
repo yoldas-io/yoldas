@@ -2,7 +2,7 @@
 
 **Short answer: BYD's 360° cameras do not record on their own.** In Turkey and Europe these cameras only show a live image while parking. Some models have a separate recorder that only faces forward. Yoldaş records with the car's four cameras while driving and while parked, with no extra device to buy.
 
-Last updated: November 20, 2026
+Last updated: December 2, 2026
 
 ## BYD's own recording options
 
@@ -24,9 +24,9 @@ Yoldaş is an app you install on your BYD's multimedia screen. It uses the car's
 - **Cabin audio:** if you like, sound is added to the recording.
 **Let your BYD record with its own cameras**
 
-Install Yoldaş and choose on the Security tab when it should record. No extra device, no mounting, no card.
+To save event clips with the car off, open Settings › Cameras and sentry and set What happens when parked? to Sentry (recommended) or Full recording (24/7). A notification alone does not mean a clip was recorded. Watching in P does not start recording on its own. With Sentry (recommended) selected for parking, recording starts when the car is off; continuous recording depends on the selected recording plan.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Dashcam features](https://yoldas.io/en/dashcam)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Dashcam features](https://yoldas.io/en/dashcam)
 
 ## Common situations
 
@@ -90,7 +90,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

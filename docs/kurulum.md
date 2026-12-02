@@ -2,7 +2,9 @@
 
 BYD'nin DiLink multimedya ekranı Android ile çalışır. Yoldaş gibi uygulamalar APK dosyasıyla kurulur. Bu rehberde iki kurulum yolunu ve kurulumdan sonraki ilk ayarları anlatıyoruz.
 
-Son güncelleme: 19 Kasım 2026
+Son güncelleme: 2 Aralık 2026
+
+Kurulum yolu araç modeline, satıldığı ülkeye ve multimedyanın tam derleme numarasına bağlıdır. Aynı modelde bir kullanıcının kurabilmesi, bütün sürümlerde aynı yöntemin açık olduğunu göstermez. Sistem bilgilerindeki uzun numarayı, yalnız OTA sürümünü değil, araştırdığınız anlatımla karşılaştırın. [APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor) · [Sealion 7 ve DiLink 5 rehberi](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma)
 
 [Debug modu ve Yoldaş yardımcısı](#debug-kurulumu)
 
@@ -25,15 +27,15 @@ Araç ekranındaki dosya yöneticisinde (Dosyalar) APK'ya dokunun.
 
 "Bilinmeyen kaynaklardan yüklemeye izin ver" sorusu çıkarsa izin verin, sonra "Yükle"ye dokunun.
 
-Bu yolun kısa ve ayrı bir rehberi var: [USB bellekle APK yükleme](https://yoldas.io/rehber/byd-usb-ile-apk-yukleme). "Yükle" düğmesi çıkmazsa ikinci yolu kullanın.
+Dosya yöneticisinde APK'yı açmak ile USB takılınca çalışan özel klasör yükleyicisi ayrı yöntemlerdir. İkincisinde klasör belleğin kökünde olmalı; adı yalnız ülke numarası değil, boşluklarıyla birlikte örneğin `Third Party Apps 90` olmalıdır. Bu Türkiye için adlandırma örneğidir; sizin yazılımınızda çalışacağına dair garanti değildir. Pencere açılmıyorsa veya izin listesi hatası çıkıyorsa bu yol o sürümde kullanılamıyor olabilir. [USB ile APK yükleme adımları](https://yoldas.io/rehber/byd-usb-ile-apk-yukleme) · [APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor) · [Sealion 7 ve DiLink 5 rehberi](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma)
 
 ## Yol 2: Bilgisayardan ADB ile kurmak
 
-Bir bilgisayar ve aynı Wi-Fi ağı gerekir. ADB, Android'in resmî geliştirici aracıdır (Android SDK Platform Tools).
+Bir bilgisayar ve aynı Wi-Fi ağı gerekir. ADB'yi içeren [Android SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools) paketini işletim sisteminize uygun olarak resmî Android sayfasından indirin. ZIP'i açın ve içindeki `platform-tools` klasöründe bir terminal açarak aşağıdaki komutları bilgisayarda çalıştırın. ADB sistem yoluna ekli değilse komutların başındaki `adb` yerine Windows PowerShell'de `.\adb`, macOS veya Linux'ta `./adb` yazın.
 
 1. **Geliştirici seçeneklerini açın**
 
-Araç ayarlarında geliştirici seçeneklerini açın; ardından "USB hata ayıklama" ve ağ üzerinden hata ayıklamayı açın.
+Önce araçta hata ayıklama erişimini açmanız gerekir. Servis menüsüne giriş ve istenen onay sürüme göre değişir; bütün BYD'ler için tek bir servis kodu yoktur. [APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor) · [Sealion 7 ve DiLink 5 rehberi](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma)
 2. **Bilgisayardan araca bağlanın**
 
 Aracın ağdaki adresini öğrenin ve bilgisayarda `adb connect ARAÇ-ADRESİ:5555` yazın. Araç ekranında "Hata ayıklamaya izin verilsin mi?" sorusu çıkarsa onaylayın.
@@ -54,6 +56,8 @@ Yoldaş'ta **Sistem › Arka planda çalışma** kartından "Pil kısıtlaması 
 Telefonda app.yoldas.io adresini açın, ana ekrana ekleyin ve araç ekranındaki karekodu okutun.
 
 ## Yoldaş yardımcısı
+
+Yoldaş yardımcısı, uygulama kurulduktan sonra hazırlanır. İlk APK kurulum engelini kaldırmaz ve BYD'nin QR onayını vermez. Kadran aktarımı veya tema çalışmıyorsa önce yardımcı bağlantısını kontrol edin; sorun sürerse Yoldaş ekranındaki durumu bize yazın.
 
 Kadrana aktarım, özel alt çubuk, nöbet ekran uyarısı ve park hâlinde bağlantı desteği Yoldaş yardımcısı ile çalışır. Kurulumu araç ekranından, bilgisayarsız yapılır:
 
@@ -77,6 +81,14 @@ Bağlantı şu durumlarda da durur: vites P değilse ya da hız sıfır değilse
 
 Uygulama beklenmedik biçimde kapanırsa Yoldaş yardımcısı onu yeniden başlatmayı dener; araç açıkken ve sürüşte de bu geçerlidir, 10 dakikada en çok 6 deneme yapılır. Uygulamayı zorla durdursanız bile yardımcı bağlıysa uygulamayı yeniden başlatır. Yeniden başlatılmayan durumlar: "Bağlantıyı kes" demeniz, uygulamanın kaldırılması ya da güncellenmesi.
 
+## Sürüm düşürme anlatımı ve kurulum desteği
+
+Sürüm düşürerek kurulum, Telegram topluluğumuzdaki Türkçe PDF'de anlatılıyor. Belge 13.1.32 / 13.1.33 yazılım grubuna yöneliktir; Sealion 7 ve DiLink 5 için kullanılmaz. Dosya seçmeden önce modelinizi, bölgenizi ve tam yazılım sürümünüzü Kurulum başlığındaki güncel bilgilerle karşılaştırın. Eski belgelerdeki sürüm ve güncelleme bilgileri bugün değişmiş olabilir.
+
+[Kurulum rehberi (Türkçe PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
+
+Kurulumda takılırsanız Telegram topluluğumuzun Kurulum başlığına yazabilirsiniz. [Telegram'da kurulum desteği](https://t.me/yoldas_io_community/3)
+
 ## Sık karşılaşılan sorunlar
 
 ### "Uygulama yüklenmedi" hatası
@@ -85,7 +97,7 @@ Dosya yarım inmiş olabilir; APK'yı [indirme sayfasından](https://yoldas.io/i
 
 ### "Yükle" düğmesi çıkmıyor
 
-Bilgisayardan ADB ile kurun (Yol 2).
+[APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor) · [Sealion 7 ve DiLink 5 rehberi](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma)
 
 ### Telefonda veriler güncellenmiyor
 
@@ -109,11 +121,15 @@ Bazı BYD güncellemeleri sonradan kurulan uygulamaları kaldırır. Böyle olur
 
 ### Yoldaş güncellemeleri nasıl gelir?
 
-Yoldaş yeni sürümü Wi-Fi'de ya da aracın kendi mobil verisinde kendisi indirir ve imzasını denetler; dolaşımdayken mobil veriyle indirmez. "Onay sormadan kur" açıksa dokunmanız gerekmez, kapalıysa araç ekranında "Yükle"ye bir kez dokunursunuz. Sonrasında Yoldaş kendiliğinden yeniden başlar; güncelleme otomatik başlatma iznini sıfırlarsa Yoldaş bunu kendiliğinden düzeltmeye çalışır.
+Yoldaş yeni sürümü indirir; kurulumu aracın izinleri belirler. Araç güncellemeyi engellerse çalışan USB veya ADB yolunuzla güncel APK'yı kurmanız gerekebilir.
 
 ### Kurulum ne kadar sürer?
 
-Araç ekranından kurulum birkaç dakika sürer. Telefonla eşleme dahil yaklaşık 10 dakikada bitirirsiniz.
+İzinler hazırsa APK kurulumu birkaç dakika sürebilir. İlk servis erişimi veya QR onayı gereken araçlarda toplam süre değişir.
+
+### Telegram'da kurulum desteği?
+
+Kurulumda takılırsanız Telegram topluluğumuzun Kurulum başlığına yazabilirsiniz. [Telegram'da kurulum desteği](https://t.me/yoldas_io_community/3)
 
 ## Debug modu ve Yoldaş yardımcısı
 

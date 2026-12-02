@@ -33,7 +33,7 @@ BYD'nin panoramik kamerası yalnız anlık görüntü verir, kaydetmez ve telefo
 
 Yoldaş'ı kurun, telefonunuzu eşleyin; aracınızın dört kamerasını nereden olursa olsun canlı izleyin.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Canlı kamera](https://yoldas.io/ozellikler/360-kamera)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Canlı kamera](https://yoldas.io/ozellikler/360-kamera)
 
 Kayıt için [BYD dashcam](https://yoldas.io/rehber/byd-kamera-kayit-yapiyor-mu), park hâli için [BYD'de nöbetçi modu](https://yoldas.io/rehber/byd-nobetci-modu-var-mi) rehberlerine bakın.
 
@@ -85,7 +85,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

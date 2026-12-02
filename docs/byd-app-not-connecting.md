@@ -55,7 +55,7 @@ The Yoldaş phone app does not use BYD's servers; it talks to Yoldaş in your ca
 
 Install Yoldaş in your car and pair your phone with the QR code on the car screen. You can also use it alongside the BYD app.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Phone app](https://yoldas.io/en/phone-app)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Phone app](https://yoldas.io/en/phone-app)
 
 Without Yoldaş in your car, the phone app does not work on its own; the data and commands come from Yoldaş in the car. When each command works is explained on the [remote control](https://yoldas.io/en/remote-control) page.
 
@@ -111,7 +111,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

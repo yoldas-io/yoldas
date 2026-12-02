@@ -2,19 +2,17 @@
 
 BYD ekranına uygulama kurarken "yükleme engellendi" türünden bir mesaj mı aldınız? Bu rehber mesajların ne anlama geldiğini, hangi yazılım sürümünde neyin değiştiğini ve BYD sahiplerinin kilitli ekrana uygulamayı hangi yollarla kurduğunu anlatır.
 
-Son güncelleme: 20 Kasım 2026
+Son güncelleme: 2 Aralık 2026
 
-## Kısaca: sorun dosyada değil, yazılım sürümünde
+## Önce hangi ekranın engellendiğine bakın
 
-BYD, 2023 sonunda yayımladığı 2310 yazılımından beri DiLink ekranına dışarıdan uygulama kurmayı kısıtlıyor. 2307 ve öncesinde APK dosya yöneticisinden açılıp doğrudan kurulur. Sonraki sürümlerde BYD'nin yükleyicisi kurulumu reddeder; dosya sağlam olsa da başka bir yol gerekir.
-
-Önce multimedya yazılım sürümünüzü öğrenin: araç ayarlarının sistem bilgisi bölümündeki uzun numara, örneğin `13.1.33.2606100.1`. Dördüncü kümenin ilk dört hanesi (burada 2606) yazılımın tarihidir. Ayrıntı [DiLink 3, 4 ve 5 rehberinde](https://yoldas.io/rehber/byd-dilink-3-4-5). Yazılımınız 51 ile başlıyorsa [Sealion 7 ve DiLink 5 rehberine](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma) geçin.
+Kurulum yolu araç modeline, satıldığı ülkeye ve multimedyanın tam derleme numarasına bağlıdır. Aynı modelde bir kullanıcının kurabilmesi, bütün sürümlerde aynı yöntemin açık olduğunu göstermez. Sistem bilgilerindeki uzun numarayı, yalnız OTA sürümünü değil, araştırdığınız anlatımla karşılaştırın.
 
 ## Gördüğünüz mesaja göre
 
 ### "For your driving safety and system stability, please do not install third party apps"
 
-Türkçe arayüzde aynı anlamda bir uyarı çıkar. BYD'nin kendi yükleyicisi kurulumu reddediyor. Dosyada bir sorun yok; yazılımınız dışarıdan kurulumu kapatmış. Aşağıdaki "Kilitli ekrana kurulum yolları" bölümüne geçin.
+BYD yükleyicisi kurulumu engelliyor olabilir. Aşağıdaki USB, ADB ve QR bölümlerinden gördüğünüz ekrana uygun olanını inceleyin.
 
 ### "Uygulama yüklenmedi"
 
@@ -30,66 +28,54 @@ Bazı sürümlerde (bildirilen örnek: 2507 grubu) araç tarayıcısından indir
 
 ### "Yükle" düğmesi yok ya da soluk
 
-Bu da yükleyicinin kurulumu reddettiğini gösterir. Kilitli ekrana kurulum yollarına geçin.
+BYD yükleyicisi kurulumu engelliyor olabilir. Aşağıdaki USB, ADB ve QR bölümlerinden gördüğünüz ekrana uygun olanını inceleyin.
 
-## Yazılım sürümüne göre ne çalışıyor?
+## USB: dosyayı açmak ve özel klasör farklı yollar
 
-BYD bu konuda resmî bir tablo yayımlamıyor. Aşağıdaki tablo BYD sahiplerinin forumlarda ve rehberlerde bildirdiklerinden derlendi; aracınızda farklı olabilir.
-Yazılım (DiLink 3/4)USB bellek, dosya yöneticisiUSB klasörü ve şifreServis menüsünden ADB 2307 ve öncesiÇalışırGerekmezGerekmez 2310 – 2501ReddedilirÇoğunlukla çalışırÇalışır 2503 ve sonrasıReddedilirPazara göre değişir, çoğunlukla izin listesine takılırÇalışır; bazı araçlarda QR onayı ister
+Dosya yöneticisinde APK'yı açmak ile USB takılınca çalışan özel klasör yükleyicisi ayrı yöntemlerdir. İkincisinde klasör belleğin kökünde olmalı; adı yalnız ülke numarası değil, boşluklarıyla birlikte örneğin `Third Party Apps 90` olmalıdır. Bu Türkiye için adlandırma örneğidir; sizin yazılımınızda çalışacağına dair garanti değildir. Pencere açılmıyorsa veya izin listesi hatası çıkıyorsa bu yol o sürümde kullanılamıyor olabilir.
 
-## Kilitli ekrana kurulum yolları
+## Servis menüsünden kablosuz hata ayıklama (ADB)
 
-### 1. USB klasörü ve şifre
+Önce araçta hata ayıklama erişimini açmanız gerekir. Servis menüsüne giriş ve istenen onay sürüme göre değişir; bütün BYD'ler için tek bir servis kodu yoktur.
 
-USB belleğin kökünde, ülke kodunuzla adlandırılmış bir klasör açılır (Türkiye için "Third Party Apps 90") ve APK içine konur. Bellek takılınca araç bir şifre sorar ve klasördeki uygulamaları kurar. Şifre BYD'nin servis bilgisidir; sitede yazmıyoruz. Yeni sürümlerde bu yol izin listesine takılabilir.
+Yazılımı düşürmeden kullanılan USB ve ADB yolları bulunuyor; hangisinin açık olduğu araç yazılımına bağlı.
 
-### 2. Servis menüsünden kablosuz hata ayıklama (ADB)
+[BYD'ye uygulama yükleme](https://yoldas.io/byd-uygulama-yukleme) · [Sealion 7 ve DiLink 5 rehberi](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma)
 
-BYD sahiplerinin en çok kullandığı yol budur:
+## QR kodu ne için isteniyor?
 
-1. **Servis menüsünü açın**
+BYD'nin APK kurulumu veya servis erişimi için gösterdiği QR, Yoldaş'ın telefon eşleme kodundan farklıdır. IMEI'den hesaplanan servis şifresi de QR onayıyla aynı şey değildir. Sürüm düşürmek istemeyenler için Çin merkezli bağımsız sağlayıcıların ücretli QR onayı / ADB açma hizmetleri de topluluklarda paylaşılıyor. Modelinizi ve tam sürümünüzü ekleyerek `BYD QR unlock` veya `BYD ADB QR` ifadelerini internette ve Telegram'da arayabilirsiniz. Yoldaş bu hizmeti sunmaz, ücret tahsil etmez ve sağlayıcılarla ortaklığı yoktur. Uygunluk, işlem kapsamı ve ücret sağlayıcıyla netleştirilmelidir; sonucu garanti etmiyoruz. Bu hizmet, topluluktaki ücretsiz sürüm düşürme anlatımından ayrıdır.
 
-Aracın telefon tuş takımına girilen bir servis koduyla BYD'nin geliştirici araçları açılır.
-2. **Şifreyi girin**
+## Sürüm düşürme anlatımı ve kurulum desteği
 
-Menü, aracın IMEI numarasına ve saatine bağlı bir şifre ister. Araç saati doğru olmalıdır. Bazı araçlarda (çoğunlukla Çin pazarı) şifre yerine ekranda QR kodu çıkar ve uzaktan onay gerekir.
-3. **Kablosuz ADB'yi açın**
+Sürüm düşürerek kurulum, Telegram topluluğumuzdaki Türkçe PDF'de anlatılıyor. Belge 13.1.32 / 13.1.33 yazılım grubuna yöneliktir; Sealion 7 ve DiLink 5 için kullanılmaz. Dosya seçmeden önce modelinizi, bölgenizi ve tam yazılım sürümünüzü Kurulum başlığındaki güncel bilgilerle karşılaştırın. Eski belgelerdeki sürüm ve güncelleme bilgileri bugün değişmiş olabilir.
 
-Açılan Test Tools ekranında kablosuz ADB ve USB hata ayıklama anahtarlarını açın.
-4. **Bilgisayardan kurun**
+[Kurulum rehberi (Türkçe PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
 
-Bilgisayar ve araç aynı Wi-Fi'deyken `adb connect ARAÇ-ADRESİ:5555` ve `adb install yoldas-arac.apk` komutlarını çalıştırın. Ayrıntı [kurulum rehberinde](https://yoldas.io/byd-uygulama-yukleme).
+Kurulumda takılırsanız Telegram topluluğumuzun Kurulum başlığına yazabilirsiniz. [Telegram'da kurulum desteği](https://t.me/yoldas_io_community/3)
 
-IMEI'nizi tanımadığınız kişilere ve sitelere vermeyin. Yoldaş kurulduktan sonra bu şifreyi aracın içinde kendisi üretir ve yardımcı bağlantısını hazırlar; IMEI ve şifre hiçbir yere gönderilmez ([Debug modu ve Yoldaş yardımcısı](https://yoldas.io/byd-uygulama-yukleme#debug-kurulumu)).
+## Yoldaş kurulduktan sonra
 
-### 3. Sürüm düşürme
+Yoldaş yardımcısı, uygulama kurulduktan sonra hazırlanır. İlk APK kurulum engelini kaldırmaz ve BYD'nin QR onayını vermez. Kadran aktarımı veya tema çalışmıyorsa önce yardımcı bağlantısını kontrol edin; sorun sürerse Yoldaş ekranındaki durumu bize yazın.
 
-BYD sahiplerinin bir kısmı aracı USB'den eski bir yazılıma döndürüp uygulamaları kuruyor, sonra yeniden güncelliyor. Bu işlemde ekran açılmayabilir ve multimedya ayarları sıfırlanır; bazı USB bellekler yeni sürümlerden geri dönüşü başlatamıyor. Yoldaş bu yolu önermez. Diğer yollar olmadıysa önce bize yazın.
-**Bir kez kurun, gerisini Yoldaş yapsın**
+Yoldaş yeni sürümü indirir; kurulumu aracın izinleri belirler. Araç güncellemeyi engellerse çalışan USB veya ADB yolunuzla güncel APK'yı kurmanız gerekebilir.
 
-Yoldaş kurulduktan sonra yeni sürümlerini kendisi indirir ve kurar; her güncellemede bu yollarla uğraşmazsınız. Ana ekran, nöbetçi, dört kameralı kayıt ve telefon uygulaması tek uygulamada.
+[Yoldaş](https://yoldas.io/byd-uygulama-yukleme#yardimci) · [Yoldaş'ı indir](https://yoldas.io/indir)
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Bütün özellikler](https://yoldas.io/ozellikler)
+## Kaynaklar ve resimli anlatımlar
 
-## Kurulduktan sonra
-
-- BYD ayarlarında Yoldaş için arka planda çalışmayı ve otomatik başlatmayı engelleyen ayarlar kapalı olmalı; Yoldaş bunu çoğu araçta kendisi düzeltir.
-- BYD güncellemeleri kurulu uygulamaları çoğunlukla bırakır ama kurulum yolunu kapatabilir. Güncellemeden önce ne yapacağınız [BYD güncellemesi rehberinde](https://yoldas.io/rehber/byd-yazilim-guncellemesi).
-- Yoldaş sonraki sürümlerini kendisi indirir ve kurar; her güncellemede bu yolları yeniden yapmanız gerekmez.
-
-Takıldıysanız [iletisim@yoldas.io](mailto:iletisim@yoldas.io) adresine multimedya yazılım sürümünüzü ve gördüğünüz mesajı yazın.
-
-## Kaynaklar
-
-- BYD Club Italia kurulum kılavuzu (2307/2310 sınırı): [byd-club-italia.github.io](https://byd-club-italia.github.io/byd-club-italia-guides/generale.html)
-- Dolphin multimedya ünitesi teknik incelemesi (tarayıcı engeli, izin listesi): [github.com/wheregoes/byd-dolphin-hacking](https://github.com/wheregoes/byd-dolphin-hacking)
-- BYD sahiplerinin forumu (Sealion 7 ve DiLink 5 kurulumu): [byd.forum](https://byd.forum/topic/8-sealion-7-installing-apps/)
+- [BYD Forum — Sealion 7](https://byd.forum/topic/8-sealion-7-installing-apps/)
+- [BYD Club Italia — Sealion 7](https://byd-club-italia.github.io/byd-club-italia-guides/sealion7.html)
+- [SmartHomeAssistent — Sealion 7 / 3.3.0 (21.09.2026)](https://www.smarthomeassistent.de/apps-auf-dem-byd-sealion-7-installieren-so-gehts/)
+- [Buddy-Load 0.1.0 — Windows / macOS](https://github.com/charleschowsg/buddy-load/releases/tag/v0.1.0)
+- [BYD Club Italia — DiLink](https://byd-club-italia.github.io/byd-club-italia-guides/generale.html)
+- [BYD Dolphin — wheregoes](https://github.com/wheregoes/byd-dolphin-hacking)
 
 ## Sık sorulan sorular
 
 ### BYD'ye neden APK yüklenmiyor?
 
-BYD, 2310 yazılımından beri DiLink ekranına dışarıdan uygulama kurmayı kısıtlıyor. 2307 ve öncesinde APK dosya yöneticisinden doğrudan kurulur; sonraki sürümlerde BYD'nin yükleyicisi kurulumu reddeder ve başka bir yol gerekir.
+Kurulum yolu araç modeline, satıldığı ülkeye ve multimedyanın tam derleme numarasına bağlıdır. Aynı modelde bir kullanıcının kurabilmesi, bütün sürümlerde aynı yöntemin açık olduğunu göstermez. Sistem bilgilerindeki uzun numarayı, yalnız OTA sürümünü değil, araştırdığınız anlatımla karşılaştırın.
 
 ### "sha256 is invalid" bir BYD hatası mı?
 
@@ -97,15 +83,15 @@ BYD'nin yükleyicisinde böyle bir mesaj bildirilmedi; bu ifade internette başk
 
 ### Kurulum için aracın yazılımını eski sürüme düşürmem gerekir mi?
 
-Çoğu zaman gerekmez. BYD sahiplerinin bir kısmı sürüm düşürüyor ama bu işlemde ekran kilitlenebilir ve multimedya ayarları sıfırlanır. Yoldaş bu yolu önermez; önce aşağıdaki diğer yolları deneyin ya da bize yazın.
+Yazılımı düşürmeden kullanılan USB ve ADB yolları bulunuyor; hangisinin açık olduğu araç yazılımına bağlı. [Kurulum rehberi (Türkçe PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
 
 ### BYD güncellemesinden sonra kurduğum uygulamalar kalır mı?
 
 BYD sahiplerinin bildirdiğine göre olağan güncellemelerde kurulu uygulamalar çoğunlukla kalır; büyük sürüm geçişlerinde ve bayide yapılan yüklemelerde silinebilir. Kurulum yolu da kapanabilir. Ayrıntı BYD güncellemesi rehberinde.
 
-### IMEI'mi başkasına vermem güvenli mi?
+### QR kodu ne için isteniyor?
 
-Servis menüsünün şifresi IMEI'ye bağlıdır. IMEI'nizi tanımadığınız kişilere ve sitelere vermeyin. Yoldaş kurulduktan sonra bu şifreyi aracın içinde kendisi üretir; IMEI ve şifre hiçbir yere gönderilmez.
+BYD'nin APK kurulumu veya servis erişimi için gösterdiği QR, Yoldaş'ın telefon eşleme kodundan farklıdır. IMEI'den hesaplanan servis şifresi de QR onayıyla aynı şey değildir. Sürüm düşürmek istemeyenler için Çin merkezli bağımsız sağlayıcıların ücretli QR onayı / ADB açma hizmetleri de topluluklarda paylaşılıyor. Modelinizi ve tam sürümünüzü ekleyerek `BYD QR unlock` veya `BYD ADB QR` ifadelerini internette ve Telegram'da arayabilirsiniz. Yoldaş bu hizmeti sunmaz, ücret tahsil etmez ve sağlayıcılarla ortaklığı yoktur. Uygunluk, işlem kapsamı ve ücret sağlayıcıyla netleştirilmelidir; sonucu garanti etmiyoruz. Bu hizmet, topluluktaki ücretsiz sürüm düşürme anlatımından ayrıdır.
 
 ## Diğer rehberler
 

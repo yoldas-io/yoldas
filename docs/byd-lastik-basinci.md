@@ -21,7 +21,7 @@ Seal U DM-i, bazı pazarlarda Sealion 6 adıyla satılır. Değerler soğuk last
 
 Yoldaş'ı kurun; dört lastiğin basıncı ana ekranda ve telefonunuzda görünsün. Birim olarak bar, kPa ya da psi seçebilirsiniz.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Yoldaş ana ekranı](https://yoldas.io/ozellikler/ana-ekran)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Yoldaş ana ekranı](https://yoldas.io/ozellikler/ana-ekran)
 
 ## Kaynaklar
 
@@ -71,7 +71,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

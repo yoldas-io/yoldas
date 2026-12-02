@@ -1,8 +1,8 @@
 # Sealion 7 ve DiLink 5'e uygulama kurma (APK)
 
-BYD Sealion 7, Tang 2025 ve DiLink 5'li yeni araçlarda uygulama kurma yolu DiLink 3'ten farklıdır. Bu rehber DiLink 5'i nasıl tanıyacağınızı, BYD sahiplerinin kullandığı iki kurulum yolunu ve kurulumdan sonra açmanız gereken ayarları anlatır.
+Kurulum yolu araç modeline, satıldığı ülkeye ve multimedyanın tam derleme numarasına bağlıdır. Aynı modelde bir kullanıcının kurabilmesi, bütün sürümlerde aynı yöntemin açık olduğunu göstermez. Sistem bilgilerindeki uzun numarayı, yalnız OTA sürümünü değil, araştırdığınız anlatımla karşılaştırın.
 
-Son güncelleme: 20 Kasım 2026
+Son güncelleme: 2 Aralık 2026
 
 ## Aracınız DiLink 5 mi?
 
@@ -14,69 +14,74 @@ Araç ayarlarının sistem bilgisi bölümündeki multimedya yazılım sürümü
 
 DiLink 5 araçlar modele göre Android 11 ya da 12 kullanır. Yoldaş iki grupta da çalışır; DiLink 5 yolunu sürüm numarasından kendisi seçer ([DiLink 3, 4 ve 5 rehberi](https://yoldas.io/rehber/byd-dilink-3-4-5)).
 
-## Yol 1: USB klasörü (bilgisayarsız)
+## Sealion 7 / 3.3.0 örneği
 
-BYD sahiplerinin bildirdiğine göre 51 ile başlayan Global ve Türkiye yazılımlarında çalışan yol budur:
+21 Eylül 2026 tarihli kullanıcı anlatımında Sealion 7'nin 3.3.0 yazılımında kablosuz ADB ile uygulama kurulmuş. MacBook, iPhone erişim noktası ve Buddy-Load kullanılmış; Buddy-Load'un Windows sürümü de var. Anlatım tam derleme numarasını göstermiyor. Bu nedenle 51.1.4.2606030.1 için birebir araç testi veya doğrulanmış USB yöntemi olarak sunmuyoruz.
 
-1. **Klasörü hazırlayın**
+## USB: dosyayı açmak ve özel klasör farklı yollar
 
-Bir USB belleğin köküne ülke kodunuzla adlandırılmış bir klasör açın: Türkiye için "Third Party Apps 90". Yoldaş APK'sını [indirme sayfasından](https://yoldas.io/indir) alıp bu klasöre koyun.
-2. **Belleği takın**
+Dosya yöneticisinde APK'yı açmak ile USB takılınca çalışan özel klasör yükleyicisi ayrı yöntemlerdir. İkincisinde klasör belleğin kökünde olmalı; adı yalnız ülke numarası değil, boşluklarıyla birlikte örneğin `Third Party Apps 90` olmalıdır. Bu Türkiye için adlandırma örneğidir; sizin yazılımınızda çalışacağına dair garanti değildir. Pencere açılmıyorsa veya izin listesi hatası çıkıyorsa bu yol o sürümde kullanılamıyor olabilir.
 
-Araç açık ve P'deyken belleği takın. Araç bir şifre sorar; şifre BYD'nin servis bilgisidir, sitede yazmıyoruz. Bilmiyorsanız bize yazın.
-3. **Kurulumu bekleyin**
+## Sealion 7'de kablosuz ADB
 
-Şifre kabul edilince araç klasördeki uygulamaları kurar. Yoldaş'ı açıp ilk açılış izinlerini verin.
+Kaynaklardaki Sealion 7 örneğinde Ayarlar → Sürüm ekranında fabrika ayarlarına dönüş **yazısına** art arda dokunuluyor, ekran dik konuma alınıyor ve geliştirici sayfasından ADB açılıyor. **Gerçek sıfırlama düğmesine basmayın; sıfırlama onaylamayın.** Araç ve bilgisayar aynı Wi-Fi'ye bağlanıyor; ardından bilgisayardan APK kuruluyor. Menü adları değişebilir; bu giriş yolunu diğer BYD modellerine genellemeyin. ADB uyku veya yeniden başlatma sonrasında kapanırsa yeniden açılması gerekebilir.
 
-DiLink 5'te kalıcı bir kilit açıcı kurulamadığı bildiriliyor; bu yüzden başka uygulamaları da aynı klasörden kurarsınız.
+1. **Bilgisayardan araca bağlanın**
 
-## Yol 2: Gizli geliştirici sayfası ve kablosuz ADB
+Aracın ağdaki adresini öğrenin ve bilgisayarda `adb connect ARAÇ-ADRESİ:5555` yazın. Araç ekranında "Hata ayıklamaya izin verilsin mi?" sorusu çıkarsa onaylayın.
+2. **APK'yı kurun**
 
-Avustralya'daki bir Sealion 7 sahibi, yazılım sürümü ekranındaki fabrika ayarlarına dönme yazısına art arda dokununca gizli bir geliştirici sayfasının açıldığını bildirdi. Aynı menüler Fas ve Almanya'daki araçlarda da görüldü. Bu sayfadan kablosuz ADB açılıp bilgisayardan `adb install` ile kurulum yapılabiliyor.
-**Sıfırla düğmelerine dokunmayın**
+`adb install -r indirdiğiniz-dosya.apk` komutunu çalıştırın. "Success" yazısını görünce kurulum bitmiştir.
 
-Gizli sayfadaki iki mavi sıfırlama düğmesi aracı fabrika ayarına döndürür. Yalnız hata ayıklama anahtarlarını kullanın.
+[Yoldaş'ı indir](https://yoldas.io/indir) · [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
 
-Aynı bildirime göre o araçta kablosuz ADB park ettikten sonra kendiliğinden kapanıyor ve ekrandan kurulum "bilinmeyen kaynak" diye reddediliyor; ADB her seferinde yeniden açılmalı.
-**Yoldaş DiLink 5'te de çalışır**
+## QR kodu ne için isteniyor?
 
-Sealion 7 ve diğer DiLink 5'li BYD'lerde Yoldaş'la nöbetçi, aracın kameralarıyla kayıt, kadranda harita ve telefondan kontrol tek uygulamada.
+BYD'nin APK kurulumu veya servis erişimi için gösterdiği QR, Yoldaş'ın telefon eşleme kodundan farklıdır. IMEI'den hesaplanan servis şifresi de QR onayıyla aynı şey değildir. Sürüm düşürmek istemeyenler için Çin merkezli bağımsız sağlayıcıların ücretli QR onayı / ADB açma hizmetleri de topluluklarda paylaşılıyor. Modelinizi ve tam sürümünüzü ekleyerek `BYD QR unlock` veya `BYD ADB QR` ifadelerini internette ve Telegram'da arayabilirsiniz. Yoldaş bu hizmeti sunmaz, ücret tahsil etmez ve sağlayıcılarla ortaklığı yoktur. Uygunluk, işlem kapsamı ve ücret sağlayıcıyla netleştirilmelidir; sonucu garanti etmiyoruz. Bu hizmet, topluluktaki ücretsiz sürüm düşürme anlatımından ayrıdır.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Yoldaş ve Sealion 7](https://yoldas.io/byd-sealion-7)
+## Sürüm düşürme anlatımı ve kurulum desteği
 
-## Kurulumdan sonra açılması gereken ayarlar
+Sürüm düşürerek kurulum, Telegram topluluğumuzdaki Türkçe PDF'de anlatılıyor. Belge 13.1.32 / 13.1.33 yazılım grubuna yöneliktir; Sealion 7 ve DiLink 5 için kullanılmaz. Dosya seçmeden önce modelinizi, bölgenizi ve tam yazılım sürümünüzü Kurulum başlığındaki güncel bilgilerle karşılaştırın. Eski belgelerdeki sürüm ve güncelleme bilgileri bugün değişmiş olabilir.
 
-- **Arka planda çalışma:** BYD ayarlarında Yoldaş için arka plan uygulamalarını ve otomatik başlatmayı devre dışı bırakan seçenekler kapalı olmalı. Yoldaş'ta **Sistem › Arka planda çalışma** kartını kontrol edin.
-- **Uyku:** DiLink 5 ana ünitesi araç kapandıktan yaklaşık 10 dakika sonra uyur; bu süreden sonra hiçbir uygulama çalışmaz.
-- **Mobil veri:** bazı DiLink 5 yazılımlarında sonradan kurulan uygulamaların mobil verisi kısıtlanıyor. Telefon bağlantısı gelmiyorsa aracı Wi-Fi'ye bağlayıp deneyin ve bize yazın.
-- **Telefon:** app.yoldas.io'yu açıp araç ekranındaki karekodu okutun.
+[Kurulum rehberi (Türkçe PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
 
-## Avrupa yazılımı (OTA 3.3)
+Kurulumda takılırsanız Telegram topluluğumuzun Kurulum başlığına yazabilirsiniz. [Telegram'da kurulum desteği](https://t.me/yoldas_io_community/3)
 
-Avrupa'da satılan ve OTA 3.3 sürümlü Sealion 7'ler için güvenilir bir kurulum bildirimi bulamadık. Aracınız bu gruptaysa ve bir yol denediyseniz ya da takıldıysanız [iletisim@yoldas.io](mailto:iletisim@yoldas.io) adresine yazın; rehberi sizinle birlikte güncelleriz.
+## Yoldaş kurulduktan sonra
 
-## Kaynaklar
+Yoldaş yardımcısı, uygulama kurulduktan sonra hazırlanır. İlk APK kurulum engelini kaldırmaz ve BYD'nin QR onayını vermez. Kadran aktarımı veya tema çalışmıyorsa önce yardımcı bağlantısını kontrol edin; sorun sürerse Yoldaş ekranındaki durumu bize yazın.
 
-- BYD sahiplerinin forumu, Sealion 7'ye uygulama kurma: [byd.forum](https://byd.forum/topic/8-sealion-7-installing-apps/)
-- Avustralya'daki Sealion 7 için geliştirici sayfası notları: [github.com/jasoisjaso/byd-sealion7](https://github.com/jasoisjaso/byd-sealion7)
+Yoldaş yeni sürümü indirir; kurulumu aracın izinleri belirler. Araç güncellemeyi engellerse çalışan USB veya ADB yolunuzla güncel APK'yı kurmanız gerekebilir.
+
+Araç kapalıyken kayıt ve telefon bağlantısı, multimedyanın uyanık kalmasına ve ağ bağlantısına bağlıdır. Bütün DiLink 5 araçlar için tek bir uyku süresi geçerli değildir.
+
+[Yoldaş](https://yoldas.io/byd-uygulama-yukleme#yardimci) · [Yoldaş'ı indir](https://yoldas.io/indir)
+
+## Kaynaklar ve resimli anlatımlar
+
+- [BYD Forum — Sealion 7](https://byd.forum/topic/8-sealion-7-installing-apps/)
+- [BYD Club Italia — Sealion 7](https://byd-club-italia.github.io/byd-club-italia-guides/sealion7.html)
+- [SmartHomeAssistent — Sealion 7 / 3.3.0 (21.09.2026)](https://www.smarthomeassistent.de/apps-auf-dem-byd-sealion-7-installieren-so-gehts/)
+- [Buddy-Load 0.1.0 — Windows / macOS](https://github.com/charleschowsg/buddy-load/releases/tag/v0.1.0)
+- [Sealion 7 — jasoisjaso](https://github.com/jasoisjaso/byd-sealion7)
 
 ## Sık sorulan sorular
 
 ### Sealion 7'ye uygulama kurulabilir mi?
 
-Evet. BYD sahiplerinin bildirdiğine göre 51 ile başlayan yazılımlı Sealion 7 ve Tang'larda (Global ve Türkiye sürümü) USB klasörü yoluyla bilgisayarsız kurulum yapılıyor.
+Kurulum yolu araç modeline, satıldığı ülkeye ve multimedyanın tam derleme numarasına bağlıdır. Aynı modelde bir kullanıcının kurabilmesi, bütün sürümlerde aynı yöntemin açık olduğunu göstermez. Sistem bilgilerindeki uzun numarayı, yalnız OTA sürümünü değil, araştırdığınız anlatımla karşılaştırın.
 
 ### DiLink 5'te ADB gerekir mi?
 
-USB klasörü yolunda gerekmez. Kablosuz ADB'yi açan bir gizli geliştirici sayfası da bildirildi; ama o sayfadaki sıfırlama düğmeleri aracı fabrika ayarına döndürür, dikkatli olun.
+Dosya yöneticisinde APK'yı açmak ile USB takılınca çalışan özel klasör yükleyicisi ayrı yöntemlerdir. İkincisinde klasör belleğin kökünde olmalı; adı yalnız ülke numarası değil, boşluklarıyla birlikte örneğin `Third Party Apps 90` olmalıdır. Bu Türkiye için adlandırma örneğidir; sizin yazılımınızda çalışacağına dair garanti değildir. Pencere açılmıyorsa veya izin listesi hatası çıkıyorsa bu yol o sürümde kullanılamıyor olabilir.
 
 ### Yoldaş DiLink 5'te güncellemeleri nasıl alır?
 
-Yoldaş yeni sürümlerini kendisi indirir. Aracınızın yazılımı ekrandan kurulumu reddederse güncellemeyi de aynı USB klasörü yoluyla yaparsınız: yeni APK'yı klasöre koyup belleği takın.
+Yoldaş yeni sürümü indirir; kurulumu aracın izinleri belirler. Araç güncellemeyi engellerse çalışan USB veya ADB yolunuzla güncel APK'yı kurmanız gerekebilir.
 
 ### Avrupa yazılımlı Sealion 7'ye kurulum yapılabiliyor mu?
 
-OTA 3.3 sürümlü Avrupa araçları için güvenilir bir kurulum bildirimi bulamadık. Aracınız bu gruptaysa yazılım sürümünüzle birlikte bize yazın.
+21 Eylül 2026 tarihli kullanıcı anlatımında Sealion 7'nin 3.3.0 yazılımında kablosuz ADB ile uygulama kurulmuş. MacBook, iPhone erişim noktası ve Buddy-Load kullanılmış; Buddy-Load'un Windows sürümü de var. Anlatım tam derleme numarasını göstermiyor. Bu nedenle 51.1.4.2606030.1 için birebir araç testi veya doğrulanmış USB yöntemi olarak sunmuyoruz.
 
 ## Diğer rehberler
 
@@ -102,7 +107,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

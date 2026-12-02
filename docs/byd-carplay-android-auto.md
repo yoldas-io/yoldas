@@ -2,7 +2,7 @@
 
 **Short answer:** most new BYDs have Apple CarPlay and Android Auto, many of them wireless. But BYD shows them only on the centre screen. With Yoldaş you bring the CarPlay or Android Auto map to the cluster behind the steering wheel, and split the centre screen to put music or the Yoldaş home screen next to it.
 
-Last updated: November 20, 2026
+Last updated: November 29, 2026
 
 ## Which BYDs have CarPlay and Android Auto?
 
@@ -37,11 +37,17 @@ On a BYD, while CarPlay is on, the cluster shows only BYD's own information; for
 
 Install Yoldaş and choose CarPlay or Android Auto on the Driver display page. You can also split the centre screen and put music or your 3D car next to CarPlay.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [CarPlay on the cluster](https://yoldas.io/en/cluster-display)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [CarPlay on the cluster](https://yoldas.io/en/cluster-display)
 
 ## CarPlay on the centre screen, with something else beside it
 
 Yoldaş splits the centre screen into two or three panes: CarPlay or Android Auto in one pane, and next to it the music card, the Yoldaş home screen or the On the road scene, which shows your car on the road. Details are on the [split screen](https://yoldas.io/en/split-screen) page. For Google Maps, Waze and Spotify, see the [YouTube, Netflix, Google Maps on a BYD](https://yoldas.io/en/guides/byd-youtube-netflix-google-maps) guide.
+
+## Screen mirroring: can the phone screen show on the car?
+
+Most people searching for "BYD screen mirroring" want to see a video or a map from their phone on the car screen. CarPlay and Android Auto do part of this: they bring maps, music and messages to the car screen, but they do not mirror the phone screen one to one and usually do not open video apps. For YouTube and Netflix, the app has to be installed on the car; the ways to do that are in the [YouTube and Netflix on a BYD](https://yoldas.io/en/guides/byd-youtube-netflix-google-maps) guide.
+
+The reverse also works: with Yoldaş you [see and control the car screen from your phone](https://yoldas.io/en/car-screen-from-phone). It is switched on from the car screen and only the car's owner can use it.
 
 ## Sources
 
@@ -68,6 +74,10 @@ On a BYD, CarPlay and Android Auto work only on a landscape screen; on cars with
 
 Wireless CarPlay works through the car's Wi-Fi hotspot; if the hotspot turns off, the connection is cut. If the connection drops, it reconnects on its own; if it still will not stay connected, connect the phone once with a cable and pair it again.
 
+### Can I mirror my phone screen to a BYD?
+
+CarPlay and Android Auto do not mirror your phone screen one to one; they show an interface made for the car and usually do not open video apps. To watch YouTube or Netflix on the car screen, the app has to be installed on the car. Yoldaş does the reverse: you see and control the car screen from your phone.
+
 ## Other guides
 
 ### [Do BYD cameras record?](https://yoldas.io/en/guides/does-byd-record-dashcam)
@@ -88,7 +98,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

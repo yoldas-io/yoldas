@@ -44,7 +44,7 @@ BYD'nin ekranında 12 V voltajını görmek zordur; sorun çoğu zaman araç aç
 
 Yoldaş'ı kurun, telefonunuzu eşleyin ve "12 V akü düşük" otomasyonunu açın. Voltajı her an telefonunuzdan görürsünüz.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Telefon uygulaması](https://yoldas.io/ozellikler/telefon-uygulamasi)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Telefon uygulaması](https://yoldas.io/ozellikler/telefon-uygulamasi)
 
 ## Kaynaklar
 
@@ -94,7 +94,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

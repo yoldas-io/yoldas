@@ -21,7 +21,7 @@ The Seal U DM-i is sold as the Sealion 6 in some markets. The values are for col
 
 Install Yoldaş and see the pressure of all four tyres on the home screen and on your phone. You can choose bar, kPa or psi as the unit.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Yoldaş home screen](https://yoldas.io/en/byd-launcher)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Yoldaş home screen](https://yoldas.io/en/byd-launcher)
 
 ## Sources
 
@@ -71,7 +71,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

@@ -33,7 +33,7 @@ BYD's panoramic camera only gives a live image; it doesn't record and doesn't re
 
 Install Yoldaş and pair your phone; watch your car's four cameras live, wherever you are.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Live camera](https://yoldas.io/en/live-camera)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Live camera](https://yoldas.io/en/live-camera)
 
 For recording, see the [BYD dashcam](https://yoldas.io/en/guides/does-byd-record-dashcam) guide; for when the car is parked, see [Does BYD have sentry mode?](https://yoldas.io/en/guides/does-byd-have-sentry-mode)
 
@@ -85,7 +85,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

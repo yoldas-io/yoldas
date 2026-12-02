@@ -2,19 +2,17 @@
 
 Did you get a message like "install blocked" when installing an app on your BYD screen? This guide explains what the messages mean, what changed in which software version and the ways BYD owners install apps on a locked screen.
 
-Last updated: November 20, 2026
+Last updated: December 2, 2026
 
-## In short: the problem is not the file but the software version
+## First identify what is being blocked
 
-Since software 2310, released at the end of 2023, BYD has restricted installing apps from outside on the DiLink screen. On 2307 and earlier, an APK is opened from the file manager and installs directly. On later versions BYD's installer refuses the install; even if the file is fine, another path is needed.
-
-First find your multimedia software version: the long number in the system information section of the car settings, for example `13.1.33.2606100.1`. The first four digits of the fourth group (here 2606) are the software's date. Details in the [DiLink 3, 4 and 5 guide](https://yoldas.io/en/guides/byd-dilink-3-4-5). If your software starts with 51, go to the [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps).
+The installation method depends on the model, market and full multimedia build number. One owner installing an app does not establish that the same method works on every version of that model. Compare the long number in System information, as well as the OTA version, with the walkthrough you are following.
 
 ## Depending on the message you see
 
 ### "For your driving safety and system stability, please do not install third party apps"
 
-BYD's own installer is refusing the install. There is nothing wrong with the file; your software has closed installs from outside. Go to the "Install paths for a locked screen" section below.
+BYD's installer may be blocking installation. Check the USB, ADB and QR sections below for the screen you see.
 
 ### "App not installed"
 
@@ -30,66 +28,54 @@ On some versions (reported example: the 2507 group), files downloaded in the car
 
 ### No "Install" button, or it is greyed out
 
-This also shows that the installer is refusing the install. Go to the install paths for a locked screen.
+BYD's installer may be blocking installation. Check the USB, ADB and QR sections below for the screen you see.
 
-## What works on which software version?
+## USB: opening a file and using a special folder
 
-BYD does not publish an official table on this. The table below was compiled from what BYD owners have reported on forums and in guides; it may be different on your car.
-Software (DiLink 3/4)USB stick, file managerUSB folder and passwordADB from the service menu 2307 and earlierWorksNot neededNot needed 2310 – 2501RefusedMostly worksWorks 2503 and laterRefusedVaries by market, mostly blocked by the allow listWorks; some cars ask for QR approval
+Opening an APK in the file manager and using the special installer triggered by a USB stick are separate methods. For the latter, the folder belongs in the root of the stick. Its name includes the words and spaces, for example `Third Party Apps 90`, not just the country number. This is the naming example for Türkiye, not a guarantee for your software. No prompt or an allow-list error may mean this route is unavailable on that version.
 
-## Install paths for a locked screen
+## Wireless debugging (ADB) from the service menu
 
-### 1. USB folder and password
+First enable debugging access in the car. The service-menu entry and required approval vary by software; there is no single service code for every BYD.
 
-In the root of the USB stick, a folder named with your country code is created (for Türkiye "Third Party Apps 90") and the APK is put inside it. When the stick is plugged in, the car asks for a password and installs the apps in the folder. The password is BYD service information; we do not publish it on the site. On newer versions this path may be blocked by the allow list.
+USB and ADB methods that use the existing software are available on some cars.
 
-### 2. Wireless debugging (ADB) from the service menu
+[Install apps on BYD](https://yoldas.io/en/install) · [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps)
 
-This is the path BYD owners use most:
+## What is the QR code asking you to approve?
 
-1. **Open the service menu**
+A QR code shown by BYD for APK installation or service access is different from Yoldaş phone pairing. An IMEI-based service password is not QR approval either. For owners who prefer not to downgrade, communities also share paid QR approval / ADB activation services from independent providers based in China. Search the web or Telegram for `BYD QR unlock` or `BYD ADB QR`, adding your model and full version. Yoldaş does not provide this service, collect payment or partner with these providers. Confirm compatibility, scope and price with the provider; we do not guarantee the outcome. This is separate from the community's free downgrade walkthrough.
 
-BYD's developer tools open with a service code entered on the car's phone keypad.
-2. **Enter the password**
+## Downgrade walkthrough and installation help
 
-The menu asks for a password tied to the car's IMEI number and clock. The car clock must be correct. On some cars (mostly for the Chinese market) a QR code appears on the screen instead of a password, and remote approval is needed.
-3. **Turn on wireless ADB**
+Our Telegram community shares a Turkish PDF covering installation by downgrading. It covers the 13.1.32 / 13.1.33 software families, not Sealion 7 or DiLink 5. Before choosing files, compare your model, region and full software version with current information in the Installation topic. Version and update details in older documents may have changed.
 
-On the Test Tools screen that opens, turn on the wireless ADB and USB debugging switches.
-4. **Install from a computer**
+[Installation guide (Turkish PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
 
-With the computer and the car on the same Wi-Fi, run the commands `adb connect CAR-ADDRESS:5555` and `adb install yoldas-arac.apk`. Details in the [install guide](https://yoldas.io/en/install).
+If you get stuck during installation, you can post in our Telegram community's Installation topic. [Installation help on Telegram](https://t.me/yoldas_io_community/3)
 
-Do not give your IMEI to people or websites you do not know. Once Yoldaş is installed, it generates this password inside the car by itself and prepares the helper connection; the IMEI and the password are not sent anywhere ([Debug mode and the Yoldaş helper](https://yoldas.io/en/install#debug-kurulumu)).
+## After installing Yoldaş
 
-### 3. Downgrading
+The Yoldaş helper is set up after the app is installed. It cannot remove the initial APK installation block or approve a BYD QR code. If cluster projection or a theme does not work, check the helper connection first; if the problem continues, tell us what Yoldaş displays.
 
-Some BYD owners roll the car back to older software from USB, install the apps and then update again. During this process the screen may not come on and the multimedia settings are reset; some USB sticks cannot start a rollback from newer versions. Yoldaş does not recommend this path. If the other paths did not work, write to us first.
-**Install it once, let Yoldaş do the rest**
+Yoldaş downloads new versions; the car's permissions determine whether they can be installed. If the car blocks the update, you may need to install the latest APK through your working USB or ADB route.
 
-Once installed, Yoldaş downloads and installs its own new versions, so you don't have to go through these paths with every update. Home screen, Sentry, four-camera recording and the phone app, all in one app.
+[Yoldaş](https://yoldas.io/en/install#yardimci) · [Download Yoldaş](https://yoldas.io/en/download)
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [All features](https://yoldas.io/en/features)
+## Sources and illustrated walkthroughs
 
-## After installation
-
-- In the BYD settings, the settings that block background operation and automatic start for Yoldaş must be off; Yoldaş fixes this by itself on most cars.
-- BYD updates mostly leave installed apps in place but may close the install path. What to do before an update is in the [BYD software update guide](https://yoldas.io/en/guides/byd-software-update).
-- Yoldaş downloads and installs its later versions by itself; you do not need to repeat these paths for every update.
-
-If you are stuck, write to [iletisim@yoldas.io](mailto:iletisim@yoldas.io) with your multimedia software version and the message you see.
-
-## Sources
-
-- BYD Club Italia install guide (the 2307/2310 boundary): [byd-club-italia.github.io](https://byd-club-italia.github.io/byd-club-italia-guides/generale.html)
-- A technical study of the Dolphin multimedia unit (browser block, allow list): [github.com/wheregoes/byd-dolphin-hacking](https://github.com/wheregoes/byd-dolphin-hacking)
-- A BYD owners' forum (installing on the Sealion 7 and DiLink 5): [byd.forum](https://byd.forum/topic/8-sealion-7-installing-apps/)
+- [BYD Forum — Sealion 7](https://byd.forum/topic/8-sealion-7-installing-apps/)
+- [BYD Club Italia — Sealion 7](https://byd-club-italia.github.io/byd-club-italia-guides/sealion7.html)
+- [SmartHomeAssistent — Sealion 7 / 3.3.0 (21.09.2026)](https://www.smarthomeassistent.de/apps-auf-dem-byd-sealion-7-installieren-so-gehts/)
+- [Buddy-Load 0.1.0 — Windows / macOS](https://github.com/charleschowsg/buddy-load/releases/tag/v0.1.0)
+- [BYD Club Italia — DiLink](https://byd-club-italia.github.io/byd-club-italia-guides/generale.html)
+- [BYD Dolphin — wheregoes](https://github.com/wheregoes/byd-dolphin-hacking)
 
 ## Frequently asked questions
 
 ### Why won't an APK install on my BYD?
 
-Since software 2310, BYD has restricted installing apps from outside on the DiLink screen. On 2307 and earlier, an APK installs straight from the file manager; on later versions BYD's installer refuses the install and another path is needed.
+The installation method depends on the model, market and full multimedia build number. One owner installing an app does not establish that the same method works on every version of that model. Compare the long number in System information, as well as the OTA version, with the walkthrough you are following.
 
 ### Is "sha256 is invalid" a BYD error?
 
@@ -97,15 +83,15 @@ No such message has been reported from BYD's installer; the phrase appears onlin
 
 ### Do I need to downgrade the car's software to install?
 
-Usually not. Some BYD owners downgrade, but the screen can get stuck during this process and the multimedia settings are reset. Yoldaş does not recommend this path; try the other paths below first, or write to us.
+USB and ADB methods that use the existing software are available on some cars. [Installation guide (Turkish PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
 
 ### Do the apps I installed stay after a BYD update?
 
 According to BYD owners, installed apps mostly stay after regular updates; they can be removed in major version changes and in updates done at the dealer. The install path can also close. Details are in the BYD software update guide.
 
-### Is it safe to give my IMEI to someone else?
+### What is the QR code asking you to approve?
 
-The service menu password is tied to the IMEI. Do not give your IMEI to people or websites you do not know. Once Yoldaş is installed, it generates this password inside the car by itself; the IMEI and the password are not sent anywhere.
+A QR code shown by BYD for APK installation or service access is different from Yoldaş phone pairing. An IMEI-based service password is not QR approval either. For owners who prefer not to downgrade, communities also share paid QR approval / ADB activation services from independent providers based in China. Search the web or Telegram for `BYD QR unlock` or `BYD ADB QR`, adding your model and full version. Yoldaş does not provide this service, collect payment or partner with these providers. Confirm compatibility, scope and price with the provider; we do not guarantee the outcome. This is separate from the community's free downgrade walkthrough.
 
 ## Other guides
 

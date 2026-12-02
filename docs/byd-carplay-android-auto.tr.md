@@ -2,7 +2,7 @@
 
 **Kısa cevap:** çoğu yeni BYD'de Apple CarPlay ve Android Auto var, birçoğunda kablosuz. Ama BYD bunları yalnız orta ekranda gösterir. Yoldaş'la CarPlay ya da Android Auto haritasını direksiyonun arkasındaki göstergeye alır, orta ekranı bölüp yanına müzik ya da Yoldaş ana ekranını koyarsınız.
 
-Son güncelleme: 20 Kasım 2026
+Son güncelleme: 29 Kasım 2026
 
 ## Hangi BYD'de CarPlay ve Android Auto var?
 
@@ -37,11 +37,17 @@ BYD'de CarPlay açıkken göstergede yalnız BYD'nin kendi bilgileri durur; navi
 
 Yoldaş'ı kurun, Sürücü göstergesi sayfasından CarPlay ya da Android Auto'yu seçin. Ayrıca orta ekranı bölüp CarPlay'in yanına müzik ya da 3B aracınızı koyabilirsiniz.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Göstergede CarPlay](https://yoldas.io/ozellikler/kadrana-harita)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Göstergede CarPlay](https://yoldas.io/ozellikler/kadrana-harita)
 
 ## Orta ekranda CarPlay ve yanında başka bir şey
 
 Yoldaş orta ekranı iki ya da üç bölmeye ayırır: bir bölmede CarPlay ya da Android Auto, yanında müzik kartı, Yoldaş ana ekranı ya da yolda giden aracınızı gösteren Yolda sahnesi. Ayrıntılar [ekran bölme](https://yoldas.io/ozellikler/ekran-bolme) sayfasında. Google Maps, Waze ve Spotify için [BYD'de YouTube, Netflix, Google Maps](https://yoldas.io/rehber/byd-youtube-netflix-google-maps) rehberine bakın.
+
+## Ekran yansıtma: telefon ekranı araca yansır mı?
+
+"BYD ekran yansıtma" diye arayanların çoğu telefondaki videoyu ya da haritayı araç ekranında görmek istiyor. CarPlay ve Android Auto bunu kısmen yapar: haritayı, müziği ve mesajları araç ekranına taşır ama telefonun ekranını birebir yansıtmaz, video uygulamalarını genellikle açmaz. YouTube ve Netflix için uygulamanın araca kurulması gerekir; yollar [BYD'de YouTube ve Netflix izleme](https://yoldas.io/rehber/byd-youtube-netflix-google-maps) rehberinde.
+
+Ters yön de mümkün: Yoldaş'la [araç ekranını telefondan görür ve yönetirsiniz](https://yoldas.io/ozellikler/telefondan-arac-ekrani). Bu özellik araç ekranından açılır ve yalnız araç sahibi kullanır.
 
 ## Kaynaklar
 
@@ -68,6 +74,10 @@ BYD'de CarPlay ve Android Auto yalnız yatay ekranda çalışır; döner ekranl�
 
 Kablosuz CarPlay aracın Wi-Fi erişim noktası üzerinden çalışır; erişim noktası kapanırsa bağlantı kesilir. Bağlantı koparsa kendiliğinden yeniden bağlanır; sürmezse telefonu bir kez kabloyla bağlayıp yeniden eşleyin.
 
+### BYD'de telefon ekranı araca yansıtılır mı?
+
+CarPlay ve Android Auto telefon ekranını birebir yansıtmaz; araç için hazırlanmış bir arayüz gösterir ve video uygulamalarını genellikle açmaz. YouTube ya da Netflix'i araç ekranında izlemek için uygulamanın araca kurulması gerekir. Tersini Yoldaş yapar: araç ekranını telefondan görür ve yönetirsiniz.
+
 ## Diğer rehberler
 
 ### [BYD kameraları kayıt yapıyor mu?](https://yoldas.io/rehber/byd-kamera-kayit-yapiyor-mu)
@@ -88,7 +98,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

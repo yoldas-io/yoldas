@@ -2,7 +2,9 @@
 
 BYD'nin multimedya ekranı Android ile çalışır ve uygulamalar APK dosyasıyla kurulur. En kolay yol APK'yı bilgisayarda bir USB belleğe kopyalayıp araç ekranında açmaktır. Bu rehber o yolu adım adım anlatır.
 
-Son güncelleme: 15 Ekim 2026
+Son güncelleme: 2 Aralık 2026
+
+Kurulum yolu araç modeline, satıldığı ülkeye ve multimedyanın tam derleme numarasına bağlıdır. Aynı modelde bir kullanıcının kurabilmesi, bütün sürümlerde aynı yöntemin açık olduğunu göstermez. Sistem bilgilerindeki uzun numarayı, yalnız OTA sürümünü değil, araştırdığınız anlatımla karşılaştırın.
 
 ## Başlamadan önce
 
@@ -37,13 +39,23 @@ Telefonda app.yoldas.io adresini açın, ana ekrana ekleyin ve araç ekranındak
 
 ## "Yükle" düğmesi çıkmıyorsa
 
-APK'ya dokunduğunuzda kurulum penceresi açılmıyor ya da "Yükle" düğmesi görünmüyorsa ikinci yolu kullanın: bilgisayardan ADB ile kurulum. Gerekli geliştirici ayarları ve komutlar [BYD'ye uygulama yükleme rehberinde](https://yoldas.io/byd-uygulama-yukleme) (Yol 2) anlatılıyor. Aynı sayfada kurulumdan sonraki ilk ayarlar da var.
+Dosya yöneticisinde APK'yı açmak ile USB takılınca çalışan özel klasör yükleyicisi ayrı yöntemlerdir. İkincisinde klasör belleğin kökünde olmalı; adı yalnız ülke numarası değil, boşluklarıyla birlikte örneğin `Third Party Apps 90` olmalıdır. Bu Türkiye için adlandırma örneğidir; sizin yazılımınızda çalışacağına dair garanti değildir. Pencere açılmıyorsa veya izin listesi hatası çıkıyorsa bu yol o sürümde kullanılamıyor olabilir. [APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor) · [Sealion 7 ve DiLink 5 rehberi](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma)
 
 ## Kurulumdan sonra
+
+Yoldaş yardımcısı, uygulama kurulduktan sonra hazırlanır. İlk APK kurulum engelini kaldırmaz ve BYD'nin QR onayını vermez. Kadran aktarımı veya tema çalışmıyorsa önce yardımcı bağlantısını kontrol edin; sorun sürerse Yoldaş ekranındaki durumu bize yazın.
 
 - **Arka planda çalışma:** Yoldaş'ta **Sistem › Arka planda çalışma** kartından "Pil kısıtlaması dışında" ve "Otomatik başlatma desteği" ayarlarını açın. Böylece veriler kesintisiz gelir.
 - **Yoldaş yardımcısı:** kadrana aktarım, özel alt çubuk ve nöbet ekran uyarısı için araç ekranından, bilgisayarsız kurulur. [Ayrıntılar](https://yoldas.io/byd-uygulama-yukleme#yardimci)
 - **Hangi özellikler açık?** Modelinizin sayfasında yazar: [Seal](https://yoldas.io/byd-seal), [Atto 3](https://yoldas.io/byd-atto-3), [Dolphin](https://yoldas.io/byd-dolphin), [Seal U DM-i](https://yoldas.io/byd-seal-u-dm-i) ve diğerleri.
+
+## Sürüm düşürme anlatımı ve kurulum desteği
+
+Sürüm düşürerek kurulum, Telegram topluluğumuzdaki Türkçe PDF'de anlatılıyor. Belge 13.1.32 / 13.1.33 yazılım grubuna yöneliktir; Sealion 7 ve DiLink 5 için kullanılmaz. Dosya seçmeden önce modelinizi, bölgenizi ve tam yazılım sürümünüzü Kurulum başlığındaki güncel bilgilerle karşılaştırın. Eski belgelerdeki sürüm ve güncelleme bilgileri bugün değişmiş olabilir.
+
+[Kurulum rehberi (Türkçe PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
+
+Kurulumda takılırsanız Telegram topluluğumuzun Kurulum başlığına yazabilirsiniz. [Telegram'da kurulum desteği](https://t.me/yoldas_io_community/3)
 
 ## Sık karşılaşılan sorunlar
 
@@ -63,7 +75,7 @@ Bazı BYD güncellemeleri sonradan kurulan uygulamaları kaldırır. Yoldaş'ı 
 
 ### USB bellekle yükleme her BYD'de çalışır mı?
 
-Araç yazılım sürümüne göre değişir. Dosyalar uygulamasında APK'ya dokunduğunuzda "Yükle" düğmesi çıkmıyorsa bilgisayardan ADB ile kurmanız gerekir; adımlar [uygulama yükleme rehberinde](https://yoldas.io/byd-uygulama-yukleme).
+Dosya yöneticisinde APK'yı açmak ile USB takılınca çalışan özel klasör yükleyicisi ayrı yöntemlerdir. İkincisinde klasör belleğin kökünde olmalı; adı yalnız ülke numarası değil, boşluklarıyla birlikte örneğin `Third Party Apps 90` olmalıdır. Bu Türkiye için adlandırma örneğidir; sizin yazılımınızda çalışacağına dair garanti değildir. Pencere açılmıyorsa veya izin listesi hatası çıkıyorsa bu yol o sürümde kullanılamıyor olabilir. [APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor) · [Sealion 7 ve DiLink 5 rehberi](https://yoldas.io/rehber/sealion-7-dilink-5-uygulama-kurma)
 
 ### BYD'de neden Google Play yok?
 
@@ -71,11 +83,15 @@ Türkiye'de satılan BYD'lerin multimedya ekranında Google Play yoktur. Uygulam
 
 ### Kurulum ne kadar sürer?
 
-Araç ekranından kurulum birkaç dakika sürer. Telefonla eşleme dahil yaklaşık 10 dakikada bitirirsiniz.
+İzinler hazırsa APK kurulumu birkaç dakika sürebilir. İlk servis erişimi veya QR onayı gereken araçlarda toplam süre değişir.
 
 ### USB ile kurduktan sonra güncellemeler nasıl gelir?
 
-Yoldaş yeni sürümü Wi-Fi'de ya da aracın kendi mobil verisinde kendisi indirir ve imzasını denetler; dolaşımdayken mobil veriyle indirmez. "Onay sormadan kur" açıksa dokunmanız gerekmez, kapalıysa araç ekranında "Yükle"ye bir kez dokunursunuz. Sonrasında Yoldaş kendiliğinden yeniden başlar. USB belleği yeniden takmanız gerekmez.
+Yoldaş yeni sürümü indirir; kurulumu aracın izinleri belirler. Araç güncellemeyi engellerse çalışan USB veya ADB yolunuzla güncel APK'yı kurmanız gerekebilir.
+
+### Telegram'da kurulum desteği?
+
+Kurulumda takılırsanız Telegram topluluğumuzun Kurulum başlığına yazabilirsiniz. [Telegram'da kurulum desteği](https://t.me/yoldas_io_community/3)
 
 ## Diğer rehberler
 
@@ -101,7 +117,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

@@ -2,7 +2,9 @@
 
 The BYD DiLink multimedia screen runs on Android. Apps like Yoldaş are installed with an APK file. This guide covers both ways to install and the first settings to make afterwards.
 
-Last updated: November 19, 2026
+Last updated: December 2, 2026
+
+The installation method depends on the model, market and full multimedia build number. One owner installing an app does not establish that the same method works on every version of that model. Compare the long number in System information, as well as the OTA version, with the walkthrough you are following. [APK not installing](https://yoldas.io/en/guides/byd-apk-not-installing) · [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps)
 
 [Debug mode and the Yoldaş helper](#debug-kurulumu)
 
@@ -25,15 +27,15 @@ Tap the APK in the file manager (Files) on the car screen.
 
 If you are asked to "Allow installs from unknown sources", allow it, then tap "Install".
 
-This way has a short guide of its own: [install an APK from a USB stick](https://yoldas.io/en/guides/install-apk-byd-usb). If no "Install" button appears, use option 2.
+Opening an APK in the file manager and using the special installer triggered by a USB stick are separate methods. For the latter, the folder belongs in the root of the stick. Its name includes the words and spaces, for example `Third Party Apps 90`, not just the country number. This is the naming example for Türkiye, not a guarantee for your software. No prompt or an allow-list error may mean this route is unavailable on that version. [Step-by-step USB installation guide](https://yoldas.io/en/guides/install-apk-byd-usb) · [APK not installing](https://yoldas.io/en/guides/byd-apk-not-installing) · [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps)
 
 ## Option 2: Install from a computer with ADB
 
-You need a computer on the same Wi-Fi network. ADB is Android's official developer tool (Android SDK Platform Tools).
+You need a computer on the same Wi-Fi network. Download [Android SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools), which includes ADB, for your operating system from the official Android page. Extract the ZIP, open a terminal in its `platform-tools` folder, and run the commands below on your computer. If ADB is not on your system path, replace `adb` at the start of each command with `.\adb` in Windows PowerShell or `./adb` on macOS or Linux.
 
 1. **Turn on developer options**
 
-Turn on developer options in the car settings, then turn on "USB debugging" and debugging over the network.
+First enable debugging access in the car. The service-menu entry and required approval vary by software; there is no single service code for every BYD. [APK not installing](https://yoldas.io/en/guides/byd-apk-not-installing) · [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps)
 2. **Connect from your computer to the car**
 
 Find the car's address on the network and type `adb connect CAR-ADDRESS:5555` on your computer. If the car screen asks "Allow debugging?", confirm.
@@ -54,6 +56,8 @@ In Yoldaş, open the **System › Background operation** card and turn on "Batte
 Open app.yoldas.io on your phone, add it to your home screen and scan the QR code on the car screen.
 
 ## Yoldaş helper
+
+The Yoldaş helper is set up after the app is installed. It cannot remove the initial APK installation block or approve a BYD QR code. If cluster projection or a theme does not work, check the helper connection first; if the problem continues, tell us what Yoldaş displays.
 
 The cluster display, the custom bottom bar, the Sentry screen alert and connectivity support while parked work through the Yoldaş helper. You set it up from the car screen, with no computer:
 
@@ -77,6 +81,14 @@ The connection also stops when the gear is not P or the speed is not zero, when 
 
 If the app closes unexpectedly, the Yoldaş helper tries to restart it; this also applies while the car is on and while driving, with at most 6 attempts in 10 minutes. Even if you force-stop the app, the helper restarts it as long as it is connected. It is not restarted when you choose "Disconnect", or when the app is uninstalled or updated.
 
+## Downgrade walkthrough and installation help
+
+Our Telegram community shares a Turkish PDF covering installation by downgrading. It covers the 13.1.32 / 13.1.33 software families, not Sealion 7 or DiLink 5. Before choosing files, compare your model, region and full software version with current information in the Installation topic. Version and update details in older documents may have changed.
+
+[Installation guide (Turkish PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
+
+If you get stuck during installation, you can post in our Telegram community's Installation topic. [Installation help on Telegram](https://t.me/yoldas_io_community/3)
+
 ## Common problems
 
 ### "App not installed" error
@@ -85,7 +97,7 @@ The file may not have downloaded completely; download the APK again from the [do
 
 ### No "Install" button
 
-Install from a computer with ADB (option 2).
+[APK not installing](https://yoldas.io/en/guides/byd-apk-not-installing) · [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps)
 
 ### Data on the phone is not updating
 
@@ -109,11 +121,15 @@ Some BYD updates remove apps you installed yourself. If that happens, reinstall 
 
 ### How do Yoldaş updates arrive?
 
-Yoldaş downloads the new version by itself over Wi-Fi or the car's own mobile data and checks its signature; it does not use mobile data while roaming. If "Install without asking" is on, you don't have to touch anything; if it is off, you tap Android's "Install" once on the car screen. Yoldaş then restarts by itself; if the update resets the automatic start permission, Yoldaş tries to fix it by itself.
+Yoldaş downloads new versions; the car's permissions determine whether they can be installed. If the car blocks the update, you may need to install the latest APK through your working USB or ADB route.
 
 ### How long does installation take?
 
-Installing from the car screen takes a few minutes. Including pairing with your phone, you are done in about 10 minutes.
+With permissions ready, APK installation can take a few minutes. Total setup time varies if initial service access or QR approval is needed.
+
+### Installation help on Telegram?
+
+If you get stuck during installation, you can post in our Telegram community's Installation topic. [Installation help on Telegram](https://t.me/yoldas_io_community/3)
 
 ## Debug mode and the Yoldaş helper
 

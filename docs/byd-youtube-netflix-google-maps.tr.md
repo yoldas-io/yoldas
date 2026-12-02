@@ -16,7 +16,7 @@ BYD, CarPlay'i ve harita uygulamalarını yalnız orta ekranda gösterir. Yolda�
 
 Google Maps, Waze, CarPlay ya da Android Auto: Yoldaş'la gözünüz yoldan ayrılmadan, göstergede.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Göstergede harita](https://yoldas.io/ozellikler/kadrana-harita)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Göstergede harita](https://yoldas.io/ozellikler/kadrana-harita)
 
 ## Ekranı bölün: harita, müzik ve video yan yana
 
@@ -31,7 +31,7 @@ Park, sürüş ve şarj için ayrı düzen kurarsınız; vites ve şarj kablosun
 
 Yoldaş'la Google Maps, Spotify, YouTube ve Yolda sahnesini aynı anda kullanın; düzeni park, sürüş ve şarj için ayrı kurun.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Ekran bölme](https://yoldas.io/ozellikler/ekran-bolme)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Ekran bölme](https://yoldas.io/ozellikler/ekran-bolme)
 
 ## Güvenlik
 
@@ -86,7 +86,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

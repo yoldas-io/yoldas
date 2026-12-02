@@ -1,8 +1,8 @@
 # Installing apps on Sealion 7 and DiLink 5 (APK)
 
-On the BYD Sealion 7, Tang 2025 and newer cars with DiLink 5, the way to install apps is different from DiLink 3. This guide explains how to recognize DiLink 5, the two install paths BYD owners use and the settings you need to turn on after installing.
+The installation method depends on the model, market and full multimedia build number. One owner installing an app does not establish that the same method works on every version of that model. Compare the long number in System information, as well as the OTA version, with the walkthrough you are following.
 
-Last updated: November 20, 2026
+Last updated: December 2, 2026
 
 ## Is your car DiLink 5?
 
@@ -14,69 +14,74 @@ Look at the multimedia software version in the system information section of the
 
 Depending on the model, DiLink 5 cars use Android 11 or 12. Yoldaş works in both groups; it chooses the DiLink 5 path by itself from the version number ([DiLink 3, 4 and 5 guide](https://yoldas.io/en/guides/byd-dilink-3-4-5)).
 
-## Path 1: USB folder (no computer)
+## Sealion 7 / 3.3.0 example
 
-According to BYD owners, this is the path that works on Global and Turkish software starting with 51:
+An owner walkthrough dated 21 September 2026 reports wireless ADB installation on a Sealion 7 running 3.3.0. It uses a MacBook, an iPhone hotspot and Buddy-Load; Buddy-Load also has a Windows version. The full build number is not shown, so this is not a vehicle test or a confirmed USB method for 51.1.4.2606030.1.
 
-1. **Prepare the folder**
+## USB: opening a file and using a special folder
 
-In the root of a USB stick, create a folder named with your country code: for Türkiye "Third Party Apps 90". Get the Yoldaş APK from the [download page](https://yoldas.io/en/download) and put it in this folder.
-2. **Plug in the stick**
+Opening an APK in the file manager and using the special installer triggered by a USB stick are separate methods. For the latter, the folder belongs in the root of the stick. Its name includes the words and spaces, for example `Third Party Apps 90`, not just the country number. This is the naming example for Türkiye, not a guarantee for your software. No prompt or an allow-list error may mean this route is unavailable on that version.
 
-Plug in the stick while the car is on and in P. The car asks for a password; the password is BYD service information, and we do not publish it on the site. If you do not know it, write to us.
-3. **Wait for the install**
+## Wireless ADB on the Sealion 7
 
-Once the password is accepted, the car installs the apps in the folder. Open Yoldaş and grant the first-launch permissions.
+In the linked Sealion 7 example, the owner repeatedly taps the factory-reset **label** in Settings → Version, turns the display to portrait and enables ADB on the developer page. **Do not press the actual reset button or confirm a factory reset.** The car and computer join the same Wi-Fi, then the APK is installed from the computer. Labels can differ; do not assume other BYD models use this entry method. ADB may need enabling again after sleep or a restart.
 
-It is reported that a permanent unlocker cannot be installed on DiLink 5; so you install other apps from the same folder too.
+1. **Connect from your computer to the car**
 
-## Path 2: Hidden developer page and wireless ADB
+Find the car's address on the network and type `adb connect CAR-ADDRESS:5555` on your computer. If the car screen asks "Allow debugging?", confirm.
+2. **Install the APK**
 
-A Sealion 7 owner in Australia reported that tapping repeatedly on the factory reset text on the software version screen opens a hidden developer page. The same menus were also seen on cars in Morocco and Germany. From this page, wireless ADB can be turned on and apps can be installed from a computer with `adb install`.
-**Do not touch the reset buttons**
+Run `adb install -r your-downloaded-file.apk`. When you see "Success", installation is complete.
 
-The two blue reset buttons on the hidden page return the car to factory settings. Use only the debugging switches.
+[Download Yoldaş](https://yoldas.io/en/download) · [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
 
-According to the same report, on that car wireless ADB turns off by itself after parking, and installs from the screen are refused as an "unknown source"; ADB has to be turned on again each time.
-**Yoldaş works on DiLink 5 too**
+## What is the QR code asking you to approve?
 
-On the Sealion 7 and other BYDs with DiLink 5, Yoldaş brings Sentry, recording with the car's cameras, a map on the instrument cluster and control from your phone together in one app.
+A QR code shown by BYD for APK installation or service access is different from Yoldaş phone pairing. An IMEI-based service password is not QR approval either. For owners who prefer not to downgrade, communities also share paid QR approval / ADB activation services from independent providers based in China. Search the web or Telegram for `BYD QR unlock` or `BYD ADB QR`, adding your model and full version. Yoldaş does not provide this service, collect payment or partner with these providers. Confirm compatibility, scope and price with the provider; we do not guarantee the outcome. This is separate from the community's free downgrade walkthrough.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Yoldaş and the Sealion 7](https://yoldas.io/en/byd-sealion-7)
+## Downgrade walkthrough and installation help
 
-## Settings to turn on after installing
+Our Telegram community shares a Turkish PDF covering installation by downgrading. It covers the 13.1.32 / 13.1.33 software families, not Sealion 7 or DiLink 5. Before choosing files, compare your model, region and full software version with current information in the Installation topic. Version and update details in older documents may have changed.
 
-- **Background operation:** in the BYD settings, the options that disable background apps and automatic start for Yoldaş must be off. In Yoldaş, check the **System › Background operation** card.
-- **Sleep:** the DiLink 5 head unit goes to sleep about 10 minutes after the car is switched off; after that, no app runs.
-- **Mobile data:** on some DiLink 5 software, mobile data is restricted for apps installed later. If the phone connection does not come through, connect the car to Wi-Fi, try again and write to us.
-- **Phone:** open app.yoldas.io and scan the QR code on the car screen.
+[Installation guide (Turkish PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
 
-## European software (OTA 3.3)
+If you get stuck during installation, you can post in our Telegram community's Installation topic. [Installation help on Telegram](https://t.me/yoldas_io_community/3)
 
-We have not found a reliable install report for Sealion 7 cars sold in Europe with OTA 3.3. If your car is in this group and you have tried a path or got stuck, write to [iletisim@yoldas.io](mailto:iletisim@yoldas.io); we will update the guide together with you.
+## After installing Yoldaş
 
-## Sources
+The Yoldaş helper is set up after the app is installed. It cannot remove the initial APK installation block or approve a BYD QR code. If cluster projection or a theme does not work, check the helper connection first; if the problem continues, tell us what Yoldaş displays.
 
-- A BYD owners' forum, installing apps on the Sealion 7: [byd.forum](https://byd.forum/topic/8-sealion-7-installing-apps/)
-- Developer page notes for the Sealion 7 in Australia: [github.com/jasoisjaso/byd-sealion7](https://github.com/jasoisjaso/byd-sealion7)
+Yoldaş downloads new versions; the car's permissions determine whether they can be installed. If the car blocks the update, you may need to install the latest APK through your working USB or ADB route.
+
+Recording and phone connectivity with the car off depend on the multimedia unit staying awake and the network connection. There is no single sleep timeout that applies to every DiLink 5 car.
+
+[Yoldaş](https://yoldas.io/en/install#yardimci) · [Download Yoldaş](https://yoldas.io/en/download)
+
+## Sources and illustrated walkthroughs
+
+- [BYD Forum — Sealion 7](https://byd.forum/topic/8-sealion-7-installing-apps/)
+- [BYD Club Italia — Sealion 7](https://byd-club-italia.github.io/byd-club-italia-guides/sealion7.html)
+- [SmartHomeAssistent — Sealion 7 / 3.3.0 (21.09.2026)](https://www.smarthomeassistent.de/apps-auf-dem-byd-sealion-7-installieren-so-gehts/)
+- [Buddy-Load 0.1.0 — Windows / macOS](https://github.com/charleschowsg/buddy-load/releases/tag/v0.1.0)
+- [Sealion 7 — jasoisjaso](https://github.com/jasoisjaso/byd-sealion7)
 
 ## Frequently asked questions
 
 ### Can apps be installed on a Sealion 7?
 
-Yes. According to BYD owners, on Sealion 7 and Tang cars with software starting with 51 (Global and Turkish versions), apps are installed without a computer through the USB folder path.
+The installation method depends on the model, market and full multimedia build number. One owner installing an app does not establish that the same method works on every version of that model. Compare the long number in System information, as well as the OTA version, with the walkthrough you are following.
 
 ### Do I need ADB on DiLink 5?
 
-Not for the USB folder path. A hidden developer page that turns on wireless ADB has also been reported; but the reset buttons on that page return the car to factory settings, so be careful.
+Opening an APK in the file manager and using the special installer triggered by a USB stick are separate methods. For the latter, the folder belongs in the root of the stick. Its name includes the words and spaces, for example `Third Party Apps 90`, not just the country number. This is the naming example for Türkiye, not a guarantee for your software. No prompt or an allow-list error may mean this route is unavailable on that version.
 
 ### How does Yoldaş get updates on DiLink 5?
 
-Yoldaş downloads its new versions by itself. If your car's software refuses installs from the screen, you also do the update through the same USB folder path: put the new APK in the folder and plug in the stick.
+Yoldaş downloads new versions; the car's permissions determine whether they can be installed. If the car blocks the update, you may need to install the latest APK through your working USB or ADB route.
 
 ### Can apps be installed on a Sealion 7 with European software?
 
-We have not found a reliable install report for European cars with OTA 3.3. If your car is in this group, write to us with your software version.
+An owner walkthrough dated 21 September 2026 reports wireless ADB installation on a Sealion 7 running 3.3.0. It uses a MacBook, an iPhone hotspot and Buddy-Load; Buddy-Load also has a Windows version. The full build number is not shown, so this is not a vehicle test or a confirmed USB method for 51.1.4.2606030.1.
 
 ## Other guides
 
@@ -102,7 +107,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

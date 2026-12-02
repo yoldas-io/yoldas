@@ -44,7 +44,7 @@ The 12 V voltage is hard to see on BYD's screen; the problem is usually noticed 
 
 Install Yoldaş, pair your phone and turn on the "12 V battery low" automation. You can see the voltage on your phone at any time.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Phone app](https://yoldas.io/en/phone-app)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Phone app](https://yoldas.io/en/phone-app)
 
 ## Sources
 
@@ -94,7 +94,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

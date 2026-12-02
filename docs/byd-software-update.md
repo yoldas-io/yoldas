@@ -78,7 +78,7 @@ If you can't reinstall it, write to [iletisim@yoldas.io](mailto:iletisim@yoldas.
 
 With Yoldaş, your trips, charging sessions and preferences are backed up on the server; even if a BYD update removes Yoldaş, they come back when you reinstall it and pair again.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Phone app](https://yoldas.io/en/phone-app)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Phone app](https://yoldas.io/en/phone-app)
 
 ## Yoldaş's own updates
 
@@ -142,7 +142,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [BYD 360 camera](https://yoldas.io/en/guides/byd-360-camera)
 

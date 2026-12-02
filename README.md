@@ -2,11 +2,13 @@
 
 [![Latest release](https://img.shields.io/github/v/release/yoldas-io/yoldas?label=APK)](https://github.com/yoldas-io/yoldas/releases/latest) [![Downloads](https://img.shields.io/github/downloads/yoldas-io/yoldas/total)](https://github.com/yoldas-io/yoldas/releases) [![Website](https://img.shields.io/badge/web-yoldas.io-0a7cff)](https://yoldas.io)
 
-Yoldaş turns your BYD's centre screen into a home screen you design, shows maps and your own designs on the instrument cluster, records with the car's cameras, watches your parked car and lets you control it from your phone. 16 languages, no ads.
+Yoldaş turns your BYD's centre screen into a home screen you design, shows maps and your own designs on the instrument cluster, records with the car's cameras, watches your parked car and lets you control it from your phone. 17 languages, no ads.
+
+[Watch the cluster overview video (58 seconds)](https://yoldas.io/en/video/cluster-overview)
 
 > Yoldaş is an independent app; it is not an official BYD app and is not affiliated with BYD. This repository contains documentation and release files only; the source code is not public.
 
-**Other languages:** [Türkçe](README.tr.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [中文](https://yoldas.io/zh/) · [Bahasa Melayu](https://yoldas.io/ms/) · [Bahasa Indonesia](https://yoldas.io/id/) · [Azərbaycanca](https://yoldas.io/az/)
+**Other languages:** [Türkçe](README.tr.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [简体中文](https://yoldas.io/zh/) · [Bahasa Melayu](https://yoldas.io/ms/) · [Bahasa Indonesia](https://yoldas.io/id/) · [Azərbaycan dili](https://yoldas.io/az/) · [Tiếng Việt](https://yoldas.io/vi/)
 
 ## Download
 
@@ -71,7 +73,7 @@ Get the latest APK from [Releases](https://github.com/yoldas-io/yoldas/releases/
 - **Screen rotation shortcut**: On cars with a rotating screen, switch landscape and portrait without a steering-wheel button.
 - **Day, night and automatic look**: Switches by itself with the light and the time.
 - **Units**: km or miles, °C or °F, kW, PS or hp, bar, kPa or psi, 12- or 24-hour clock; kWh/100 km, Wh/km or km/kWh for consumption; L/100 km or mpg for fuel.
-- **16 languages**: Turkish, English, German, Dutch, Portuguese, Polish, Arabic, Korean, Spanish, French, Russian, Thai, Chinese, Malay, Indonesian and Azerbaijani.
+- **17 languages**: Turkish, English, German, Dutch, Portuguese, Polish, Arabic, Korean, Spanish, French, Russian, Thai, Chinese, Malay, Indonesian, Azerbaijani and Vietnamese.
 
 ### Instrument cluster
 
@@ -109,7 +111,7 @@ Get the latest APK from [Releases](https://github.com/yoldas-io/yoldas/releases/
 - **Seat memory**: Save seat, steering wheel and mirror positions to three slots and recall them with one tap.
 - **Ambient lighting**: On, off, colour; templates for red when a door is open and colour by climate temperature.
 - **Keep the rhythm lights on**: The ambient panel stays lit even when no music is playing.
-- **Cabin engine sound**: Electric, V8 or Space; inside the car only, following speed and throttle.
+- **Cabin engine sound**: Download one of four sound packs once, then use it offline. The Porsche 911 GT3 RS option, made from real recordings, comes with the app. The cabin sound follows your speed and throttle. It plays only inside the car, at the media volume; the external pedestrian warning sound is unchanged.
 
 ### Automations
 
@@ -245,7 +247,7 @@ In the car, in Yoldaş's own folder. Recordings are not uploaded to the server o
 </details>
 <details><summary><b>Which languages is Yoldaş available in?</b></summary>
 
-Turkish, English, German, French, Spanish, Portuguese, Dutch, Polish, Russian, Arabic, Korean, Thai, Simplified Chinese, Malay, Indonesian and Azerbaijani. Choose the language on the car screen under System › Units and language.
+Turkish, English, German, French, Spanish, Portuguese, Dutch, Polish, Russian, Arabic, Korean, Thai, Simplified Chinese, Malay, Indonesian, Azerbaijani and Vietnamese. Choose the language on the car screen under System › Units and language.
 
 </details>
 <details><summary><b>Can I use the cameras with another app at the same time?</b></summary>

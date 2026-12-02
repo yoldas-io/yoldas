@@ -2,11 +2,13 @@
 
 [![Latest release](https://img.shields.io/github/v/release/yoldas-io/yoldas?label=APK)](https://github.com/yoldas-io/yoldas/releases/latest) [![Downloads](https://img.shields.io/github/downloads/yoldas-io/yoldas/total)](https://github.com/yoldas-io/yoldas/releases) [![Website](https://img.shields.io/badge/web-yoldas.io-0a7cff)](https://yoldas.io)
 
-Yoldaş, BYD'nizin orta ekranını kendi tasarladığınız bir ana ekrana çevirir; göstergeye harita ve kendi tasarımlarınızı getirir, aracın kameralarıyla kayıt alır, park hâlindeki aracınızı izler ve aracı telefondan yönetmenizi sağlar. 16 dil, reklam yok.
+Yoldaş, BYD'nizin orta ekranını kendi tasarladığınız bir ana ekrana çevirir; göstergeye harita ve kendi tasarımlarınızı getirir, aracın kameralarıyla kayıt alır, park hâlindeki aracınızı izler ve aracı telefondan yönetmenizi sağlar. 17 dil, reklam yok.
+
+[Kadran tanıtımını izleyin (58 saniye)](https://yoldas.io/video/kadran-tanitim)
 
 > Yoldaş bağımsız bir uygulamadır; BYD'nin resmî uygulaması değildir ve BYD ile bağlantısı yoktur. Bu depoda yalnız belgeler ve sürüm dosyaları bulunur; kaynak kod paylaşılmaz.
 
-**Diğer diller:** [English](README.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [中文](https://yoldas.io/zh/) · [Bahasa Melayu](https://yoldas.io/ms/) · [Bahasa Indonesia](https://yoldas.io/id/) · [Azərbaycanca](https://yoldas.io/az/)
+**Diğer diller:** [English](README.md) · [Deutsch](https://yoldas.io/de/) · [Nederlands](https://yoldas.io/nl/) · [Português](https://yoldas.io/pt/) · [Polski](https://yoldas.io/pl/) · [العربية](https://yoldas.io/ar/) · [한국어](https://yoldas.io/ko/) · [Español](https://yoldas.io/es/) · [Français](https://yoldas.io/fr/) · [Русский](https://yoldas.io/ru/) · [ไทย](https://yoldas.io/th/) · [简体中文](https://yoldas.io/zh/) · [Bahasa Melayu](https://yoldas.io/ms/) · [Bahasa Indonesia](https://yoldas.io/id/) · [Azərbaycan dili](https://yoldas.io/az/) · [Tiếng Việt](https://yoldas.io/vi/)
 
 ## İndir
 
@@ -71,7 +73,7 @@ Son APK'yı [Sürümler](https://github.com/yoldas-io/yoldas/releases/latest) b�
 - **Ekranı döndürme kısayolu**: Döner ekranlı araçta direksiyon tuşu olmadan ekranı yatay ya da dikey yap.
 - **Gündüz, gece ve otomatik görünüm**: Işığa ve saate göre kendiliğinden geçer.
 - **Birimler**: km veya mil, °C veya °F, kW, PS veya hp, bar, kPa veya psi, 12 veya 24 saat; tüketim için kWh/100 km, Wh/km veya km/kWh; yakıt için L/100 km veya mpg.
-- **16 dil**: Türkçe, İngilizce, Almanca, Hollandaca, Portekizce, Lehçe, Arapça, Korece, İspanyolca, Fransızca, Rusça, Tayca, Çince, Malayca, Endonezce ve Azerbaycanca.
+- **17 dil**: Türkçe, İngilizce, Almanca, Hollandaca, Portekizce, Lehçe, Arapça, Korece, İspanyolca, Fransızca, Rusça, Tayca, Çince, Malayca, Endonezce, Azerbaycanca ve Vietnamca.
 
 ### Kadran
 
@@ -109,7 +111,7 @@ Son APK'yı [Sürümler](https://github.com/yoldas-io/yoldas/releases/latest) b�
 - **Koltuk hafızası**: Koltuk, direksiyon ve ayna konumunu üç yuvaya kaydet, tek dokunuşla çağır.
 - **Ambiyans**: Aç, kapat, renk; kapı açıkken kırmızı, klima sıcaklığına göre renk şablonları.
 - **Ritim ışıklarını sabit yak**: Müzik çalmasa da ambiyans paneli yanık kalır.
-- **Kabin motor sesi**: Elektrik, V8 ya da Uzay; yalnız aracın içinde, hıza ve gaza göre.
+- **Kabin motor sesi**: Dört ses paketinden birini bir kez indirip çevrimdışı kullanın. Gerçek kayıtlardan hazırlanan Porsche 911 GT3 RS seçeneği uygulamayla gelir. Kabin sesi hızınıza ve gaz pedalına göre değişir. Yalnız araç içinde, medya sesinden çalar; dışarıdaki yaya uyarı sesi değişmez.
 
 ### Otomasyonlar
 
@@ -245,7 +247,7 @@ Araçta, Yoldaş'ın kendi klasöründe. Kayıtlar kendiliğinden sunucuya yükl
 </details>
 <details><summary><b>Yoldaş hangi dillerde?</b></summary>
 
-Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Hollandaca, Lehçe, Rusça, Arapça, Korece, Tayca, Basitleştirilmiş Çince, Malayca, Endonezce ve Azerbaycanca. Dili araç ekranında Sistem › Birimler ve dil bölümünden seçersiniz.
+Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Hollandaca, Lehçe, Rusça, Arapça, Korece, Tayca, Basitleştirilmiş Çince, Malayca, Endonezce, Azerbaycanca ve Vietnamca. Dili araç ekranında Sistem › Birimler ve dil bölümünden seçersiniz.
 
 </details>
 <details><summary><b>Kameraları başka bir uygulamayla aynı anda kullanabilir miyim?</b></summary>

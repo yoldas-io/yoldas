@@ -35,9 +35,9 @@ Yoldaş, BYD'nin ekranına kurulan ve eksik kalan her şeyi tamamlayan uygulamad
 - **Ana ekran:** 3B aracınız, widget'lar ve kendi alt çubuğunuz.
 **BYD'niz için tek uygulama**
 
-Dashcam, nöbetçi, göstergede harita, ekran bölme ve telefon uygulaması: Yoldaş'ı bir kez kurun, gerisini o yapsın. 13 dil, reklam yok.
+Dashcam, nöbetçi, göstergede harita, ekran bölme ve telefon uygulaması: Yoldaş'ı bir kez kurun, gerisini o yapsın. 17 dil, reklam yok.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Bütün özellikler](https://yoldas.io/ozellikler)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Bütün özellikler](https://yoldas.io/ozellikler)
 
 ## Uygulamalar BYD'ye nasıl kurulur?
 
@@ -85,7 +85,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

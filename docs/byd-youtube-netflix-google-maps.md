@@ -16,7 +16,7 @@ BYD shows CarPlay and map apps only on the centre screen. Yoldaş brings the map
 
 Google Maps, Waze, CarPlay or Android Auto: with Yoldaş it is on the cluster, and your eyes stay on the road.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Map on the cluster](https://yoldas.io/en/cluster-display)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Map on the cluster](https://yoldas.io/en/cluster-display)
 
 ## Split the screen: map, music and video side by side
 
@@ -31,7 +31,7 @@ You set up separate layouts for parking, driving and charging; they change on th
 
 With Yoldaş, use Google Maps, Spotify, YouTube and the On the road scene at the same time; set up separate layouts for parking, driving and charging.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Split screen](https://yoldas.io/en/split-screen)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Split screen](https://yoldas.io/en/split-screen)
 
 ## Safety
 
@@ -86,7 +86,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

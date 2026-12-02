@@ -2,7 +2,9 @@
 
 The BYD multimedia screen runs on Android, and apps are installed with an APK file. The easiest way is to copy the APK to a USB stick on your computer and open it on the car screen. This guide walks you through that way step by step.
 
-Last updated: November 19, 2026
+Last updated: December 2, 2026
+
+The installation method depends on the model, market and full multimedia build number. One owner installing an app does not establish that the same method works on every version of that model. Compare the long number in System information, as well as the OTA version, with the walkthrough you are following.
 
 ## Before you start
 
@@ -37,13 +39,23 @@ Open app.yoldas.io on your phone, add it to your home screen and scan the QR cod
 
 ## If the "Install" button does not appear
 
-If the install window does not open when you tap the APK, or the "Install" button does not show, use the second way: installing from a computer with ADB. The developer settings and commands you need are in the [guide to installing apps on a BYD](https://yoldas.io/en/install) (option 2). The same page also covers the first settings after installation.
+Opening an APK in the file manager and using the special installer triggered by a USB stick are separate methods. For the latter, the folder belongs in the root of the stick. Its name includes the words and spaces, for example `Third Party Apps 90`, not just the country number. This is the naming example for Türkiye, not a guarantee for your software. No prompt or an allow-list error may mean this route is unavailable on that version. [APK not installing](https://yoldas.io/en/guides/byd-apk-not-installing) · [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps)
 
 ## After installation
+
+The Yoldaş helper is set up after the app is installed. It cannot remove the initial APK installation block or approve a BYD QR code. If cluster projection or a theme does not work, check the helper connection first; if the problem continues, tell us what Yoldaş displays.
 
 - **Background operation:** in Yoldaş, open the **System › Background operation** card and turn on "Battery exemption" and "Automatic start support". This keeps data coming in without gaps.
 - **Yoldaş helper:** for the cluster display, the custom bottom bar and the Sentry screen alert, it is set up from the car screen, with no computer. [Details](https://yoldas.io/en/install#yardimci)
 - **Which features are on?** Your model's page tells you: [Seal](https://yoldas.io/en/byd-seal), [Atto 3](https://yoldas.io/en/byd-atto-3), [Dolphin](https://yoldas.io/en/byd-dolphin), [Seal U DM-i](https://yoldas.io/en/byd-seal-u-dm-i) and others.
+
+## Downgrade walkthrough and installation help
+
+Our Telegram community shares a Turkish PDF covering installation by downgrading. It covers the 13.1.32 / 13.1.33 software families, not Sealion 7 or DiLink 5. Before choosing files, compare your model, region and full software version with current information in the Installation topic. Version and update details in older documents may have changed.
+
+[Installation guide (Turkish PDF, Telegram)](https://t.me/yoldas_io_community/3/145)
+
+If you get stuck during installation, you can post in our Telegram community's Installation topic. [Installation help on Telegram](https://t.me/yoldas_io_community/3)
 
 ## Common problems
 
@@ -63,7 +75,7 @@ Some BYD updates remove apps you installed yourself. Reinstall Yoldaş and pair 
 
 ### Does installing from a USB stick work on every BYD?
 
-It depends on the car's software version. If no "Install" button appears when you tap the APK in Files, you need to install from a computer with ADB; the steps are in the [app install guide](https://yoldas.io/en/install).
+Opening an APK in the file manager and using the special installer triggered by a USB stick are separate methods. For the latter, the folder belongs in the root of the stick. Its name includes the words and spaces, for example `Third Party Apps 90`, not just the country number. This is the naming example for Türkiye, not a guarantee for your software. No prompt or an allow-list error may mean this route is unavailable on that version. [APK not installing](https://yoldas.io/en/guides/byd-apk-not-installing) · [Sealion 7 and DiLink 5 guide](https://yoldas.io/en/guides/sealion-7-dilink-5-install-apps)
 
 ### Why is there no Google Play on a BYD?
 
@@ -71,11 +83,15 @@ The multimedia screen of BYD cars sold in Türkiye does not have Google Play. Ap
 
 ### How long does installation take?
 
-Installing from the car screen takes a few minutes. Including pairing with your phone, you are done in about 10 minutes.
+With permissions ready, APK installation can take a few minutes. Total setup time varies if initial service access or QR approval is needed.
 
 ### How do updates arrive after a USB install?
 
-Yoldaş downloads the new version by itself over Wi-Fi or the car's own mobile data and checks its signature; it does not use mobile data while roaming. If "Install without asking" is on, you don't have to touch anything; if it is off, you tap Android's "Install" once on the car screen. Yoldaş then restarts by itself. You do not need to plug the USB drive in again.
+Yoldaş downloads new versions; the car's permissions determine whether they can be installed. If the car blocks the update, you may need to install the latest APK through your working USB or ADB route.
+
+### Installation help on Telegram?
+
+If you get stuck during installation, you can post in our Telegram community's Installation topic. [Installation help on Telegram](https://t.me/yoldas_io_community/3)
 
 ## Other guides
 
@@ -101,7 +117,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

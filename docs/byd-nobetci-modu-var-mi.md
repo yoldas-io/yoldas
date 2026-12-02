@@ -2,7 +2,7 @@
 
 **Kısa cevap: Türkiye ve Avrupa'da satılan BYD'lerde fabrikadan gelen bir nöbetçi modu yok.** BYD bu özelliği şimdilik yalnız Çin'deki bazı modellere güncellemeyle ekledi. Ama BYD'nizin dört kamerası zaten var: Yoldaş bu kameralarla park hâlindeki aracınızı izler, biri yaklaşınca telefonunuza haber verir.
 
-Son güncelleme: 20 Kasım 2026
+Son güncelleme: 2 Aralık 2026
 
 ## BYD'nin kendi nöbetçi modu nerede var?
 
@@ -21,9 +21,9 @@ Yoldaş, BYD'nin multimedya ekranına kurulan bir uygulamadır ve aracın kendi 
 - **Enerji sınırı:** pil ve 12 V akü için alt sınır koyarsınız; sınırın altında nöbetçi durur.
 **BYD'nizi park hâlinde Yoldaş izlesin**
 
-Yoldaş'ı aracınıza kurun, Güvenlik sekmesinden nöbetçiyi açın, telefonunuzu eşleyin. Hepsi birkaç dakika sürer.
+Araç ekranında Ayarlar › Kamera ve nöbetçi bölümünü açın. Parkta ne olsun? için Nöbetçi (önerilen) seçin. Tanıma modeli istenirse Ayarlar › Kamera ve nöbetçi › Nöbetçi ayarları › Algılama bölümünden bir kez indirin.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Nöbetçi modu nasıl çalışır](https://yoldas.io/ozellikler/nobetci-modu)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Nöbetçi modu nasıl çalışır](https://yoldas.io/ozellikler/nobetci-modu)
 
 ## Nasıl açılır?
 
@@ -32,7 +32,7 @@ Yoldaş'ı aracınıza kurun, Güvenlik sekmesinden nöbetçiyi açın, telefonu
 [İndirme sayfasından](https://yoldas.io/indir) APK'yı alıp [kurulum rehberindeki](https://yoldas.io/byd-uygulama-yukleme) gibi kurun.
 2. **Nöbetçiyi açın**
 
-Yoldaş'ta Güvenlik sekmesinde kamerayı seçin, tanıma modelini bir kez indirin ve "Nöbetçi" anahtarını açın. Nöbetçi araç kapanınca izlemeye başlar.
+Araç ekranında Ayarlar › Kamera ve nöbetçi bölümünü açın. Parkta ne olsun? için Nöbetçi (önerilen) seçin. Tanıma modeli istenirse Ayarlar › Kamera ve nöbetçi › Nöbetçi ayarları › Algılama bölümünden bir kez indirin. Varsayılan olarak araç tamamen kapanınca izlemeye başlar. Nöbetçi ayarlarında “Araç açıkken P'de de izle” seçeneğini açarsanız araç açıkken de P’de ve dururken izler. Bu seçenek varsayılan olarak kapalıdır. P’de izleme seçeneği tek başına kayıt başlatmaz. Parkta Nöbetçi (önerilen) seçildiğinde kayıt araç kapalıyken başlar; sürekli kayıt seçilen kayıt planına bağlıdır.
 3. **Telefonu eşleyin**
 
 Telefonda app.yoldas.io'yu açıp araç ekranındaki karekodu okutun, Hesap › Bildirimler'den park gözlemini açın.
@@ -87,7 +87,7 @@ Hangi BYD'de kablolu ya da kablosuz, nasıl bağlanır ve CarPlay haritasını d
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

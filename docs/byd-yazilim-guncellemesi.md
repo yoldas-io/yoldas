@@ -76,7 +76,7 @@ Yeniden kuramıyorsanız [iletisim@yoldas.io](mailto:iletisim@yoldas.io) adresin
 
 Yoldaş'ta yolculuklarınız, şarjlarınız ve tercihleriniz sunucuda yedeklidir; BYD güncellemesi Yoldaş'ı kaldırsa bile yeniden kurup eşleyince geri gelir.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Telefon uygulaması](https://yoldas.io/ozellikler/telefon-uygulamasi)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Telefon uygulaması](https://yoldas.io/ozellikler/telefon-uygulamasi)
 
 ## Yoldaş'ın kendi güncellemeleri
 
@@ -140,7 +140,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD 360 kamera](https://yoldas.io/rehber/byd-360-kamera)
 

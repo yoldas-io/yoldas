@@ -25,7 +25,7 @@ On some Atto 2s the screen rotates but there is no button on the steering wheel.
 
 Install Yoldaş and add "Rotate screen" to the bottom bar or the home screen from Edit. Yoldaş's home screen and bottom bar work in both orientations.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [Yoldaş bottom bar](https://yoldas.io/en/bottom-bar)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [Yoldaş bottom bar](https://yoldas.io/en/bottom-bar)
 
 ## Sources
 
@@ -75,7 +75,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

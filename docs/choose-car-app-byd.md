@@ -28,7 +28,7 @@ Camera recordings are the most sensitive data. Ask whether the recording stays i
 ## 4. Language and units
 
 - **Ask:** Are the car screen and the phone app in my language? Can I choose units such as kilometers or miles, °C or °F?
-- **In Yoldaş:** Turkish, English, German, French, Spanish, Portuguese, Dutch, Polish, Russian, Arabic, Korean, Thai and Simplified Chinese; Arabic is written right to left. Units (km or miles, °C or °F, kW, PS or hp, bar, kPa or psi) can be set.
+- **In Yoldaş:** Turkish, English, German, French, Spanish, Portuguese, Dutch, Polish, Russian, Arabic, Korean, Thai, Simplified Chinese, Malay, Indonesian, Azerbaijani and Vietnamese; Arabic is written right to left. Units (km or miles, °C or °F, kW, PS or hp, bar, kPa or psi) can be set.
 
 ## 5. How many steps is the install, and is the source clear?
 
@@ -104,7 +104,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 

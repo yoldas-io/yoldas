@@ -28,7 +28,7 @@ Kamera kayıtları en hassas veridir. Kaydın araçta mı, bir sunucuda mı durd
 ## 4. Dil ve birimler
 
 - **Sorun:** Araç ekranı ve telefon uygulaması kendi dilimde mi? Kilometre ve mil, °C ve °F gibi birimleri seçebiliyor muyum?
-- **Yoldaş'ta:** Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Hollandaca, Lehçe, Rusça, Arapça, Korece, Tayca ve Basitleştirilmiş Çince; Arapça sağdan sola yazılır. Birimler (km veya mil, °C veya °F, kW, PS veya hp, bar, kPa veya psi) ayarlanır.
+- **Yoldaş'ta:** Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Hollandaca, Lehçe, Rusça, Arapça, Korece, Tayca, Basitleştirilmiş Çince, Malayca, Endonezce, Azerbaycanca ve Vietnamca; Arapça sağdan sola yazılır. Birimler (km veya mil, °C veya °F, kW, PS veya hp, bar, kPa veya psi) ayarlanır.
 
 ## 5. Kurulum kaç adımda ve kaynağı belli mi?
 
@@ -104,7 +104,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

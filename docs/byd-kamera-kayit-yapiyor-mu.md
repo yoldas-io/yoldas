@@ -2,7 +2,7 @@
 
 **Kısa cevap: BYD'nin 360° kameraları kendiliğinden kayıt yapmaz.** Bu kameralar Türkiye ve Avrupa'da yalnız park ederken canlı görüntü verir. Bazı modellerde yalnız öne bakan ayrı bir kayıt cihazı var. Yoldaş ise ek cihaz almadan aracın dört kamerasıyla sürüşte ve parkta kayıt alır.
 
-Son güncelleme: 20 Kasım 2026
+Son güncelleme: 2 Aralık 2026
 
 ## BYD'nin kendi kayıt imkânları
 
@@ -24,9 +24,9 @@ Yoldaş, BYD'nin multimedya ekranına kurulan bir uygulamadır. Aracın kendi d�
 - **Kabin sesi:** isterseniz kayda ses eklenir.
 **BYD'niz kendi kameralarıyla kaydetsin**
 
-Yoldaş'ı kurun, Güvenlik sekmesinden kaydın ne zaman yapılacağını seçin. Ek cihaz, montaj ve kart yok.
+Araç kapalıyken olay klibi saklamak için Ayarlar › Kamera ve nöbetçi bölümünde Parkta ne olsun? seçimini Nöbetçi (önerilen) ya da Tam kayıt (7/24) yapın. Bildirimin gelmesi tek başına klip kaydedildiği anlamına gelmez. P’de izleme seçeneği tek başına kayıt başlatmaz. Parkta Nöbetçi (önerilen) seçildiğinde kayıt araç kapalıyken başlar; sürekli kayıt seçilen kayıt planına bağlıdır.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Dashcam özellikleri](https://yoldas.io/ozellikler/dashcam)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Dashcam özellikleri](https://yoldas.io/ozellikler/dashcam)
 
 ## Sık sorulan durumlar
 
@@ -90,7 +90,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

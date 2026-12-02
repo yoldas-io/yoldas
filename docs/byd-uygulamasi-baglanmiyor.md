@@ -55,7 +55,7 @@ Yoldaş'ın telefon uygulaması BYD'nin sunucularını kullanmaz; aracınızdaki
 
 Yoldaş'ı aracınıza kurun, telefonunuzu araç ekranındaki karekodla eşleyin. BYD uygulamasıyla birlikte de kullanabilirsiniz.
 
-[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-321.apk) [Telefon uygulaması](https://yoldas.io/ozellikler/telefon-uygulamasi)
+[Yoldaş'ı indir](https://yoldas.io/indir/yoldas-arac-329.apk) [Telefon uygulaması](https://yoldas.io/ozellikler/telefon-uygulamasi)
 
 Aracınızda Yoldaş yoksa telefon uygulaması tek başına çalışmaz; veriler ve komutlar araçtaki Yoldaş'tan gelir. Komutların hangi durumda çalıştığı [telefondan kontrol](https://yoldas.io/ozellikler/telefondan-kontrol) sayfasında yazar.
 
@@ -111,7 +111,7 @@ BYD'nin kendi nöbetçi modu hangi pazarda var, hangisinde yok; park hâlindeki 
 
 ### [BYD'ye APK yüklenmiyor](https://yoldas.io/rehber/byd-apk-yuklenmiyor)
 
-Hata mesajları ne anlama gelir, 2310 sonrası sürümlerde ne değişti ve kilitli ekrana uygulama nasıl kuruluyor.
+USB: dosyayı açmak ve özel klasör farklı yollar. QR kodu ne için isteniyor?
 
 ### [BYD güncellemesinden önce ve sonra](https://yoldas.io/rehber/byd-yazilim-guncellemesi)
 

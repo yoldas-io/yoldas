@@ -35,9 +35,9 @@ Yoldaş is the app you install on the BYD screen that fills in everything that i
 - **Home screen:** your 3D car, widgets and your own bottom bar.
 **One app for your BYD**
 
-Dashcam, Sentry, map on the cluster, split screen and phone app: install Yoldaş once and let it do the rest. 13 languages, no ads.
+Dashcam, Sentry, map on the cluster, split screen and phone app: install Yoldaş once and let it do the rest. 17 languages, no ads.
 
-[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-321.apk) [All features](https://yoldas.io/en/features)
+[Download Yoldaş](https://yoldas.io/indir/yoldas-arac-329.apk) [All features](https://yoldas.io/en/features)
 
 ## How do you install apps on a BYD?
 
@@ -85,7 +85,7 @@ Which markets have BYD's own sentry mode and which don't; watching your parked c
 
 ### [APK not installing on a BYD](https://yoldas.io/en/guides/byd-apk-not-installing)
 
-What the error messages mean, what changed in versions after 2310 and how apps get installed on a locked screen.
+USB: opening a file and using a special folder. What is the QR code asking you to approve?
 
 ### [Before and after a BYD update](https://yoldas.io/en/guides/byd-software-update)
 
