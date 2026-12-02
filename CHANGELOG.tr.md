@@ -3,6 +3,20 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.34 (2026-12-01)
+
+- Bu güncellemede ücretsiz kullanım devam ediyor. Ücretli geçiş ayrıca duyurulacak.
+- Telefondan canlı izleme ve kayıt indirmede bağlantı koparsa aynı oturumda yeniden kurulur. Canlı izlemede kamera değiştirmek yayını kesmez.
+- Sürekli kayıt parçaları da telefonda hızlı önizlemeyle hemen açılır.
+- Ana ekrana hazır mekânlar geldi: Sahil, Tuz gölü, Şehir ve Dağ yolu; gündüz ve gece.
+- Şarj bitince ana ekranda şarjın özeti ve tutarı görünür; fiyatı araçtan düzeltebilirsin.
+- Batarya yüzdesi yeniden kadrandakiyle aynı tam sayı. Bataryanın kendi ölçümü telefonda Batarya raporunda.
+- Kabin motor sesi yeni ses paketlerine geçti; Porsche 911 GT3 RS sesi eklendi.
+- “Anahtar uzaklaşınca kilitle” yalnız araç kapalıyken kilitler. Sürüşte ve telefon kablosuz şarjdayken anahtar araması yapılmaz.
+- Kadran tasarımlarını araç ekranından silebilirsin. “Harita ve göstergeler” düzeninin yerleşimi düzeltildi.
+- Yolculuk dışa aktarmasında kilometre sayacı ve süzgeç var; otomasyonlar JSON olarak dışa aktarılır; CarPlay/Android Auto simgesinin yeri seçilebilir.
+- Vietnamca eklendi. DiLink 5'te araç kapalıyken Wi-Fi'ı açık tutma seçeneği geldi; bazı araçlarda klima ve kilit komutlarındaki izin sorunları giderildi.
+
 ## 0.15.33 (2026-11-29)
 
 - Bu güncellemede ücretsiz kullanım devam ediyor. Ücretli geçiş ayrıca duyurulacak.

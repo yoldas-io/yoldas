@@ -3,6 +3,20 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.34 (2026-12-01)
+
+- Free use continues with this update. The transition to paid access will be announced separately.
+- If the connection drops during live view or recording downloads from your phone, it reconnects within the same session. Switching cameras in live view no longer interrupts the stream.
+- Continuous recording segments now also open right away on your phone with quick preview.
+- Ready-made scenes for the home screen: Coast, Salt lake, City and Mountain road, each by day and by night.
+- When charging ends, the home screen shows a summary and the cost of the session; you can correct the price in the car.
+- The battery percentage again shows the same whole number as the instrument cluster. The battery's own reading is in the Battery report on your phone.
+- Cabin engine sound now uses new sound packs, and a Porsche 911 GT3 RS sound has been added.
+- “Lock when the key moves away” now locks only when the car is off. The key search is skipped while driving and while your phone is on the wireless charger.
+- You can delete cluster designs from the car screen. The layout of “Map and gauges” has been fixed.
+- Trip export includes odometer readings and a filter; automations can be exported as JSON; you can choose where the CarPlay/Android Auto icon goes.
+- Vietnamese added. DiLink 5 gets an option to keep Wi-Fi on while the car is off; permission problems with climate and lock commands on some cars have been fixed.
+
 ## 0.15.33 (2026-11-29)
 
 - Free use continues with this update. The transition to paid access will be announced separately.
