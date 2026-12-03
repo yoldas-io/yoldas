@@ -3,6 +3,19 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.35 (2026-12-03)
+
+- Bu güncellemede ücretsiz kullanım devam ediyor. Ücretli geçiş ayrıca duyurulacak.
+- Otomasyonlara yeni adımlar: arka kapı çocuk kilidi, bir widget yuvasında başka widget gösterme ve “Ses çal”da araçtaki ya da USB'deki kendi ses dosyan.
+- Otomasyonlarda hava durumu: yağış, yağış olasılığı ve nem tetik ve koşul olarak kullanılabilir.
+- Sağdan direksiyonlu araçlar için Direksiyon tarafı ayarı (Otomatik · Sol · Sağ). Ana ekrandaki Ara, Ayarlar ve Düzenle düğmeleri sola alınabilir.
+- Hız widget'ında gösterge büyüklüğü seçilebilir: Küçük, Normal, Büyük.
+- Tüketimde yolculuk ve park aynı sınırdan hesaplanır; telefonda sürüş ve park ayrı satırda, enerjinin kaynağıyla görünür.
+- Nöbetçide P'de izleme kaydı, ekran uyarısı ve bildirimden videoya geçiş düzeltildi.
+- Kadranda arayan kişinin adı ve numarası düzgün görünür; aktarım açıldıktan kısa süre sonra kapanmaz. Sürüş modu, fren ve direksiyon hissi widget'ları aracın o anki ayarını gösterir.
+- Sealion 7 ve DiLink 5'te kadran aktarımının açılışı, dörtlü kameranın telefondan seçilmesi ve kurulumdaki ekran izni düzeltildi.
+- Ayna ısıtması olan araçlarda arka buz çözme düğmesi “Arka cam ve ayna ısıtma” adıyla görünür. Atto 2'de standart kamera yönü, otomatik tema ve CarPlay görünümü düzeltildi.
+
 ## 0.15.34 (2026-12-01)
 
 - Bu güncellemede ücretsiz kullanım devam ediyor. Ücretli geçiş ayrıca duyurulacak.

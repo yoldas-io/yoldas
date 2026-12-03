@@ -3,6 +3,19 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.35 (2026-12-03)
+
+- Free use continues with this update. The transition to paid access will be announced separately.
+- New automation steps: rear door child lock, showing another widget in a widget slot, and your own sound file from the car or a USB drive in “Play sound”.
+- Weather in automations: precipitation, chance of precipitation and humidity can be used as triggers and conditions.
+- A Steering side setting for right-hand-drive cars (Automatic · Left · Right). The Search, Settings and Edit buttons on the home screen can be moved to the left.
+- The speed widget's gauge size can be chosen: Small, Normal, Large.
+- Consumption now counts trips and parking from the same boundary; your phone shows driving and parking on separate lines, with the source of the energy.
+- Sentry fixes: recording while watching in P, the on-screen alert, and going from a notification to the video.
+- The cluster shows the caller's name and number correctly, and casting no longer closes shortly after it opens. Drive mode, brake and steering feel widgets show the car's current setting.
+- On Sealion 7 and DiLink 5, opening cluster casting, choosing the quad camera from your phone and the screen permission during setup have been fixed.
+- On cars with heated mirrors, the rear defrost button is now called “Rear window and mirror heating”. Atto 2's standard camera orientation, automatic theme and CarPlay view have been fixed.
+
 ## 0.15.34 (2026-12-01)
 
 - Free use continues with this update. The transition to paid access will be announced separately.
