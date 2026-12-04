@@ -3,6 +3,14 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.36 (2026-12-03)
+
+- Yoldaş ücretli döneme geçti: aylık 4,99 USD ya da yıllık 29,99 USD, ikisinde de bütün özellikler aynı. Daha önce ücretsiz kullananlar 10 günlük denemeyi kendileri başlatabilir.
+- Hediye ve indirim kodları artık her zaman girilebilir: araçta lisans panelinden, telefonda Hesap ekranından. Kodun süresi mevcut sürenin sonuna eklenir.
+- Ekran bölme sağ kenardaki düğmeyle tek dokunuşla açılır, ayıraçtaki × ile kapanır.
+- AC şarj akımı (6, 8, 10, 16 A ya da en yüksek) ana ekrandaki widget'tan, telefondan ve otomasyonlardan seçilebilir.
+- Nöbetçi ekran uyarısının birkaç saniyede bir kararması düzeltildi. Kullanım hakkı bitmiş araç sunucuya gereksiz istek göndermez.
+
 ## 0.15.35 (2026-12-03)
 
 - Bu güncellemede ücretsiz kullanım devam ediyor. Ücretli geçiş ayrıca duyurulacak.

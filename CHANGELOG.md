@@ -3,6 +3,14 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.36 (2026-12-03)
+
+- Yoldaş is now paid: 4.99 USD a month or 29.99 USD a year, with every feature in both. If you used Yoldaş for free before, you can start a 10-day trial yourself.
+- Gift and discount codes can now be entered at any time: in the car from the license panel, on your phone from the Account screen. The code's time is added after your current time.
+- Split screen opens with one tap on the button at the right edge and closes with the × on the divider.
+- The AC charging current (6, 8, 10, 16 A or maximum) can be chosen from the home screen widget, your phone and automations.
+- Fixed the sentry on-screen alert going dark every few seconds. A car whose access has ended no longer sends needless requests to the server.
+
 ## 0.15.35 (2026-12-03)
 
 - Free use continues with this update. The transition to paid access will be announced separately.
