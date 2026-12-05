@@ -3,6 +3,16 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.37 (2026-12-05)
+
+- Telefonda Hesap › Yoldaş aboneliği'nde kullanım hakkının ne zamana kadar sürdüğü, kalan gün ve geçmiş hakların (deneme, hediye, satın almalar) tarihleri görünür.
+- Ekran bölmede Yoldaş bölmesine ayrı widget düzeni kurulabilir; dar bölmede widget'lar kesilmeden küçülür. Geri vitesten sonra bölmedeki CarPlay ve Android Auto geri gelir.
+- Sealion 7'de kadran aktarımı yeni yolla açılır. Aramada kadranda arayanın adı yeniden görünür; isteyen kadran ayarlarından BYD çerçevesini koruyabilir; kadran tasarımları bu sürüşteki en yüksek hızı gösterebilir.
+- Otomasyonda yeni tetik ve koşullar: gündüz/gece ve sürücü koltuğunda biri var mı. Duvar kağıdına ayrı bir gece resmi seçilebilir. Pil sıcaklığı widget'ı pil sağlığını da gösterir.
+- Araç listesine Seal 7 DM-i, Dolphin Surf ve M6 eklendi. Navigasyon uygulaması olarak AMAP seçilebilir; yeni dil: Geleneksel Çince.
+- DiLink 5'te arka kapı çocuk kilidi ve Wi-Fi aç/kapat otomasyonda kullanılabilir. Kar modu ve hız sınırı levhası daha doğru okunur.
+- Ayrıca: sağdan direksiyonlu araçlarda ön kapılar doğru tarafta görünür; Yoldaş öndeyken BYD üst çubuğu yeniden gizlenir; sürüş görünümündeki bir çökme giderildi; açılışta hız sınırı uyarısı otomasyonu tamamlanır; DiLink 5'te alt çubuğun üstündeki boş bant kalktı; saati ileri giden araçlarda nöbetçi bildirimleri gelir; “Yalnız karta kaydet” uyarısı kartın neden kullanılamadığını yazar; “Hesabımdan kaldır”dan sonra araç eşleşme ekranına dönüp durmaz.
+
 ## 0.15.36 (2026-12-03)
 
 - Yoldaş ücretli döneme geçti: aylık 4,99 USD ya da yıllık 29,99 USD, ikisinde de bütün özellikler aynı. Daha önce ücretsiz kullananlar 10 günlük denemeyi kendileri başlatabilir.

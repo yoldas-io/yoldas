@@ -3,6 +3,16 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.37 (2026-12-05)
+
+- On your phone, Account › Yoldaş subscription now shows until when your access lasts, the days left and the dates of past access (trial, gifts, purchases).
+- In split screen, the Yoldaş pane can have its own widget layout; in a narrow pane widgets shrink instead of being cut off. CarPlay and Android Auto come back in the pane after reversing.
+- On the Sealion 7, cluster projection opens in a new way. The caller's name shows on the cluster again during calls; you can keep the BYD frame from the cluster settings; cluster designs can show the top speed of the current drive.
+- New automation triggers and conditions: day/night and whether someone is in the driver's seat. You can pick a separate night image for the wallpaper. The battery temperature widget also shows battery health.
+- Seal 7 DM-i, Dolphin Surf and M6 are now in the car list. AMAP can be chosen as the navigation app; new language: Traditional Chinese.
+- On DiLink 5, the rear child lock and Wi-Fi on/off can be used in automations. Snow mode and the speed limit sign are read more accurately.
+- Also: on right-hand drive cars the front doors appear on the correct side; the BYD top bar hides again while Yoldaş is in front; fixed a crash in the driving view; the speed limit warning automation completes at start-up; the empty band above the bottom bar on DiLink 5 is gone; sentry notifications arrive on cars whose clock runs ahead; the “Save to card only” warning says why the card can't be used; after “Remove from my account” the car no longer keeps returning to the pairing screen.
+
 ## 0.15.36 (2026-12-03)
 
 - Yoldaş is now paid: 4.99 USD a month or 29.99 USD a year, with every feature in both. If you used Yoldaş for free before, you can start a 10-day trial yourself.
