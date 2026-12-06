@@ -3,6 +3,14 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.38 (2026-12-05)
+
+- New “Sun” option under Appearance › Night and day: Yoldaş switches between night and day at sunrise and sunset even if the BYD screen stays in night mode; the times are calculated from the car's location.
+- The energy summary widget now leads with the distance driven and has larger text; home screen cards are more transparent in the night theme. Cards no longer keep the old background after switching between night and day.
+- The yearly plan is shown with its monthly equivalent (USD 2.50 a month, USD 29.99 paid once a year); prices have not changed.
+- On the home screen car, the turn signals light up in their real place on the Seal U, Seal U DM-i, Sealion 7 and Han.
+- Also: at night the car in the driving view no longer grows over the widgets; trip consumption on the Sealion 7 is calculated correctly again; in the Yoldaş helper, an autostart permission that can't be read is no longer shown as blocked.
+
 ## 0.15.37 (2026-12-05)
 
 - On your phone, Account › Yoldaş subscription now shows until when your access lasts, the days left and the dates of past access (trial, gifts, purchases).

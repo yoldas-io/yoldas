@@ -3,6 +3,14 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.38 (2026-12-05)
+
+- Görünüm › Gece ve gündüz'de yeni “Güneş” seçeneği: BYD ekranı sürekli gece modunda kalsa da Yoldaş gün doğumu ve batımına göre gece ile gündüz arasında geçer; saatler aracın konumundan hesaplanır.
+- Enerji özeti widget'ında gidilen yol öne çıktı, yazılar büyüdü; gece temasında ana ekran kartları daha şeffaf. Gece ile gündüz arasında geçince kartların eski zeminde kalması düzeltildi.
+- Yıllık plan aylık karşılığıyla gösterilir (ayda 2,50 USD, yılda tek ödeme 29,99 USD); fiyatlar değişmedi.
+- Ana ekrandaki araçta sinyal lambaları Seal U, Seal U DM-i, Sealion 7 ve Han'da gerçek yerinde yanar.
+- Ayrıca: Yolda'da gece araç büyüyüp widget'ların üstüne inmez; Sealion 7'de yolculuk tüketimi yeniden doğru hesaplanır; Yoldaş yardımcısında okunamayan otomatik başlatma izni engelli gibi gösterilmez.
+
 ## 0.15.37 (2026-12-05)
 
 - Telefonda Hesap › Yoldaş aboneliği'nde kullanım hakkının ne zamana kadar sürdüğü, kalan gün ve geçmiş hakların (deneme, hediye, satın almalar) tarihleri görünür.
