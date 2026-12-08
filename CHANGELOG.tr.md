@@ -3,6 +3,21 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.40 (2026-12-08)
+
+- 0.15.39'dan sonra Yoldaş yardımcısının (araç bağlantısı) sürekli kopması ve “Araç bağlantısı kapalı” uyarısı düzeltildi; kadran aktarımı, bölmedeki CarPlay/Android Auto ve park bağlantısı yeniden çalışır.
+
+## 0.15.39 (2026-12-08)
+
+- Yoldaş artık Çekçe; cihaz dili Slovakça olan araçta da Çekçe açılır.
+- Kayıt kalitesinde yeni “En yüksek” basamağı: tam çözünürlük, daha yüksek bit hızı ve aracın izin verdiği yerde 30 kare/sn'ye kadar.
+- Pil yüzdesinin yanında BMS'nin ondalıklı değeri parantez içinde görünür, ör. %74 (%73,9); araçta ve telefonda.
+- Nöbetçi algılama alanı telefondan ya da bilgisayardan, aracın kamera görüntüsü üzerine çizilebilir. “Son algılamalar”da aynı videoya ait algılamalar tek satırda toplanır.
+- Telefon arayüzü tablet ve bilgisayarda geniş ekrana yayılır (Yoldaş görünümü). Bildirim simgesi artık beyaz kare görünmez; video oynatıcıda bilgi etiketi Kapalı, Şerit ya da Tam seçilebilir.
+- Sealion 7: koltuk hafızası widget'ı aracın sürücü koltuğu hafızasını çağırır ve kaydeder; telefonun Bluetooth yakınlığıyla kilit aç/kilitle otomasyonları kullanılabilir; kadran tam ekrana daha güvenilir geçer; ana ekrandaki araçta gece farlar yanar.
+- Telefondan araca rota gönderirken Google kısa bağlantıları ve Yandex Haritalar desteklenir; telefonda seçtiğiniz uygulama araçta açılır. Müzik kaynağı seçicisinden Bluetooth müziğe geçilebilir. Seal 5 DM-i araç listesinde.
+- Ayrıca: araç açılışında Yoldaş kadranının geç gelmesi düzeltildi; kadranda uygulamalar arası geçişteki kısa kesilmeler azaldı, BYD radyosunun adı kadranda düzgün görünür; Seal U DM-i'de hava yönündeki “geçersiz değer” hatası düzeltildi; depolama izni sonradan verilince nöbetçi kliplerinin çıkmaması düzeltildi; Atto 3 ve benzeri araçlarda şarj gücü daha doğru; Yolda'da yol yalnız direksiyonla kıvrılır; koltuk hafızasında boş yuvaya dokununca kaydetme önerilir; telefonda yolculuk grafiğinde imleç yalnız grafiğe dokununca kayar.
+
 ## 0.15.38 (2026-12-05)
 
 - Görünüm › Gece ve gündüz'de yeni “Güneş” seçeneği: BYD ekranı sürekli gece modunda kalsa da Yoldaş gün doğumu ve batımına göre gece ile gündüz arasında geçer; saatler aracın konumundan hesaplanır.

@@ -3,6 +3,21 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.40 (2026-12-08)
+
+- Fixed the Yoldaş helper (car link) disconnecting over and over after 0.15.39 and the “Car link is off” warning; cluster projection, CarPlay/Android Auto in split screen and the parked connection work again.
+
+## 0.15.39 (2026-12-08)
+
+- Yoldaş is now available in Czech; cars whose system language is Slovak also open in Czech.
+- New “Highest” recording quality: full resolution, a higher bitrate and up to 30 frames per second where the car allows it.
+- The BMS reading with one decimal now appears in brackets next to the battery percentage, e.g. 74% (73.9%), in the car and on the phone.
+- You can draw the sentry detection area from your phone or computer, on top of the car's camera image. In “Recent detections”, detections that belong to the same video are grouped in one row.
+- On tablets and computers the phone app now uses the wider screen (Yoldaş look). The notification icon no longer shows as a white square, and the video player's info label can be set to Off, Strip or Full.
+- Sealion 7: the seat memory widget recalls and saves the car's own driver seat memory; phone Bluetooth proximity can lock and unlock the car through automations; the cluster switches to full screen more reliably; the headlights light up on the home screen car at night.
+- Routes sent from the phone now handle Google short links and Yandex Maps, and the app you pick on the phone is the one that opens in the car. The music source picker can switch to Bluetooth music. The Seal 5 DM-i is in the car list.
+- Also: the Yoldaş cluster no longer comes up late when the car starts; short drop-outs when switching apps on the cluster are reduced and the BYD radio name shows correctly there; the “invalid value” error for air direction on the Seal U DM-i is fixed; sentry clips are no longer missing when storage permission was granted later; charging power is more accurate on the Atto 3 and similar cars; in Yolda the road bends only with the steering wheel; tapping an empty seat memory slot offers to save the current position; in trip charts on the phone the cursor moves only when you touch the chart.
+
 ## 0.15.38 (2026-12-05)
 
 - New “Sun” option under Appearance › Night and day: Yoldaş switches between night and day at sunrise and sunset even if the BYD screen stays in night mode; the times are calculated from the car's location.
