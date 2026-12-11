@@ -3,6 +3,17 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.41 (2026-12-10)
+
+- All four windows open fully with one tap: “Open fully” in the window widget, “Open all fully” in the individual windows panel and a bottom bar shortcut; also from the phone and in automations. On DiLink 3 and DiLink 5.
+- AUTO button in the climate window and the bottom bar. New “A/C compressor” automation step: keep the compressor off while the fan runs.
+- Home screen: add up to 12 wallpaper pictures and change them at every start or at set intervals; widget text can be set to Large or Extra large; widgets shown by an automation now open in their own place and size; on hybrids a new “Engines” widget shows whether the petrol engine or the electric motor is running.
+- Phone: “Easy edit” for cluster designs (choose layout, information and colours with a live preview, no design tools needed); the camera image now appears when drawing the sentry area from any view; the SIM card no longer disappears when the BYD data package is used up.
+- Turn signal camera: tilt and viewing direction settings, with separate settings for the right camera. Tapping a nearby station starts a route directly in your selected navigation app. The music card's source button is bigger.
+- Sealion 7: locking from the phone while the car is off (while the parking connection is kept); closing the tailgate is more reliable; sentry can show its on-screen warning while the car is off; cluster designs use more of the screen, and if Full mode is off the app explains how to turn it on; speed and range are correct on cars set to miles; the seat memory widget is disabled on cars without seat memory.
+- Cluster: fixed mirroring closing and ready-made designs not opening on the Han, navigation staying in a small window, the CarPlay map freezing on the cluster, the cluster appearing and disappearing when the car starts, and “RDSRDS” in the radio name.
+- Also: recording no longer stops every minute on some cars; sound keeps recording during phone calls; face + windscreen air direction can be selected on the Seal U DM-i; the instant value in the consumption widget is realistic and shows kW at low speed; an empty recent apps panel closes by itself; fixed automations sometimes not starting with “Other automations were running” and a rare app crash.
+
 ## 0.15.40 (2026-12-08)
 
 - Fixed the Yoldaş helper (car link) disconnecting over and over after 0.15.39 and the “Car link is off” warning; cluster projection, CarPlay/Android Auto in split screen and the parked connection work again.

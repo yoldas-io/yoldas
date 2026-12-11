@@ -3,6 +3,17 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.41 (2026-12-10)
+
+- Dört cam tek dokunuşla tam açılır: cam widget'ında “Tam aç”, tek tek camlar panelinde “Hepsini tam aç” ve alt çubuk kısayolu; telefondan ve otomasyonla da. DiLink 3 ve DiLink 5'te.
+- Klima penceresinde ve alt çubukta AUTO düğmesi. Otomasyona “A/C kompresörü” adımı eklendi: fan çalışırken kompresörü kapalı tutabilirsiniz.
+- Ana ekran: duvar kağıdına 12 resme kadar ekleyip her açılışta ya da belirli aralıklarla değiştirebilirsiniz; widget yazıları Büyük ya da Çok büyük yapılabilir; otomasyonla gösterilen widget'lar artık kendi yerinde ve boyutunda açılır; hibritlerde benzin motorunun ve elektrik motorunun çalıştığını gösteren “Motorlar” widget'ı.
+- Telefon: kadran tasarımı için “Kolay düzenle” (tasarım aracı gerekmeden düzen, bilgi ve renk seçimi, canlı önizleme); nöbetçi alanı çizilirken kamera görüntüsü her görünümde gelir; BYD veri paketi aşıldığında SIM kartı gizlenmez.
+- Sinyal kamerasında eğim ve bakış yönü ayarı, sağ kamera için ayrı ayar. Yakındaki istasyona dokununca seçili navigasyon uygulamasında doğrudan rota başlar. Müzik kartındaki kaynak düğmesi büyüdü.
+- Sealion 7: araç kapalıyken telefondan kilitleme (park bağlantısı sürerken); bagajı kapatma daha güvenilir; nöbetçi araç kapalıyken ekranda uyarı gösterebilir; kadran tasarımları ekranı daha geniş kullanır, Tam kip kapalıysa nasıl açılacağı anlatılır; mil kullanan araçlarda hız ve menzil doğru; koltuk hafızası olmayan araçta widget pasif.
+- Kadran: Han'da yansıtmanın kapanması ve hazır tasarımların açılmaması; navigasyonun küçük pencerede kalması; kadrandaki CarPlay haritasının donması; araç açılırken kadranın gelip gitmesi ve radyo adındaki “RDSRDS” yazısı düzeltildi.
+- Ayrıca: bazı araçlarda kaydın dakikada bir kopması düzeltildi; telefon görüşmesi sırasında kayıtta ses sürer; Seal U DM-i'de yüz + ön cam hava yönü seçilebilir; tüketim widget'ında anlık değer gerçekçi, düşük hızda kW gösterir; boş son uygulamalar paneli kendiliğinden kapanır; otomasyonların zaman zaman “Başka akışlar çalışıyordu” diyerek başlamaması ve nadir bir uygulama çökmesi düzeltildi.
+
 ## 0.15.40 (2026-12-08)
 
 - 0.15.39'dan sonra Yoldaş yardımcısının (araç bağlantısı) sürekli kopması ve “Araç bağlantısı kapalı” uyarısı düzeltildi; kadran aktarımı, bölmedeki CarPlay/Android Auto ve park bağlantısı yeniden çalışır.
