@@ -3,6 +3,17 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.42 (2026-12-12)
+
+- Cluster 3 manages switching between the Yoldaş cluster, screen mirroring and navigation apps. Restoring the last selection and rapid switching have been updated.
+- Open BYD settings from the home screen, add a 12 V battery voltage widget, or press and hold Home or Work to edit its address.
+- Seek within supported USB tracks from the music card, select windscreen-only airflow with the climate button and use hill descent control in automations on compatible vehicles.
+- Sealion 7 updates cover the indicator camera, locking commands when the vehicle is off and detection of nearby vehicles. Rear indicators are more visible on screen for Seal U and its DM-i variant.
+- Change the wallpaper with the new widget and choose from the available 3D vehicle models.
+- Telenav saves the map point you select for Home or Work in the vehicle. Community automations now show a flow summary.
+- On the phone, My Location shows errors below the button. The outdated parking warning has been removed from live camera view.
+- New diagnostics cover adjacent-lane vehicle display on Atto 2 and unlocking Seal U DM-i while the vehicle is off.
+
 ## 0.15.41 (2026-12-10)
 
 - All four windows open fully with one tap: “Open fully” in the window widget, “Open all fully” in the individual windows panel and a bottom bar shortcut; also from the phone and in automations. On DiLink 3 and DiLink 5.

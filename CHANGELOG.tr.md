@@ -3,6 +3,17 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.42 (2026-12-12)
+
+- Kadran 3, Yoldaş kadranı, ekran yansıtma ve navigasyon uygulamaları arasındaki geçişleri yönetir. Son seçimi hatırlama ve hızlı geçişler güncellendi.
+- Ana ekrandan BYD ayarlarını açabilir, 12 V akü gerilimini bir widget ile görebilir ve Ev veya İş adresini kısayola basılı tutarak düzenleyebilirsiniz.
+- Desteklenen USB parçalarında müzik kartından sarma, klima düğmesinde yalnız ön cama üfleme ve uyumlu araçlarda otomasyonla yokuş iniş desteği eklendi.
+- Sealion 7’de sinyal kamerası, araç kapalıyken kilit komutları ve çevredeki araçların algılanması güncellendi. Seal U ve DM-i sürümünde ekrandaki arka sinyaller daha belirgin.
+- Duvar kâğıdını yeni widget ile değiştirebilir ve hazır 3B araç modellerinden birini seçebilirsiniz.
+- Telenav’da Ev ve İş için haritadan seçtiğiniz nokta araçta saklanır. Topluluk otomasyonlarında akışın özeti gösterilir.
+- Telefonda “Konumum” hatasının açıklaması düğmenin altında görünür. Canlı kamera ekranındaki eski park uyarısı kaldırıldı.
+- Atto 2’de yan şeritteki araçların gösterimi ve Seal U DM-i’de araç kapalıyken kilit açma için tanı kayıtları eklendi.
+
 ## 0.15.41 (2026-12-10)
 
 - Dört cam tek dokunuşla tam açılır: cam widget'ında “Tam aç”, tek tek camlar panelinde “Hepsini tam aç” ve alt çubuk kısayolu; telefondan ve otomasyonla da. DiLink 3 ve DiLink 5'te.
