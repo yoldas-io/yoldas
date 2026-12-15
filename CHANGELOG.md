@@ -3,6 +3,17 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.43 (2026-12-14)
+
+- With “Keep the BYD frame” on, the Yoldaş cluster uses the full width between the top band and the bottom strip, so the gauges appear larger. BYD’s ADAS box is hidden as well.
+- An app or mirror you left open on the cluster reopens after the vehicle is switched off and on again. Apps opened on the cluster now fill the screen without margins by default.
+- During a call, the cluster shows the caller’s name just like the centre screen. Yoldaş installs the small “Yoldaş Rehber” add-on for this. If another app already uses the contacts permission, the add-on is not installed and the cluster keeps showing the number.
+- The vehicle screen on the phone now shows a picture even when the vehicle is locked and off. Yoldaş wakes the screen for the session and turns off the screen it switched on when the session ends. The connection limit error when connecting repeatedly has been fixed.
+- With Cluster 3 open, the indicator camera appears above the content on the cluster. A 128 GB option has been added to the BYD road camera recording limit.
+- Automatic locking with the key watches the last door closing and the key leaving the vehicle together, and checks the key and front seats again before locking. 1×1 widgets that show no value display their name in large type.
+- When a sentry clip is deleted because of its age or lack of space, the phone tells you; if a backup copy of the clip exists, it plays from there. The app no longer stalls while preparing the route after a long trip.
+- On the phone, the energy breakdown shows driving, waiting in P with the vehicle on and parking with the vehicle off separately. Recording settings are now saved with a mixed camera source.
+
 ## 0.15.42 (2026-12-12)
 
 - Cluster 3 manages switching between the Yoldaş cluster, screen mirroring and navigation apps. Restoring the last selection and rapid switching have been updated.

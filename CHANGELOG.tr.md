@@ -3,6 +3,17 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.43 (2026-12-14)
+
+- “BYD çerçevesini koru” açıkken Yoldaş kadranı üst bant ile alt şerit arasındaki alanın tam genişliğini kullanır, göstergeler daha büyük görünür. BYD’nin ADAS kutusu da gizlenir.
+- Kadranda açık bıraktığınız uygulama ya da ayna, araç kapatılıp açıldığında yeniden açılır. Kadranda açılan uygulamalar varsayılan olarak kenar boşluğu olmadan tam ekran görünür.
+- Arama sırasında kadranda, orta ekrandaki gibi arayanın adı görünür. Bunun için Yoldaş küçük “Yoldaş Rehber” ekini kendisi kurar. Rehber iznini başka bir uygulama kullanıyorsa ek kurulmaz ve kadranda numara görünmeye devam eder.
+- Telefondan araç ekranı, araç kilitli ve kapalıyken de görüntü verir. Yoldaş oturum süresince ekranı uyandırır ve kendi açtığı ekranı oturum bitince kapatır. Art arda bağlanırken çıkan bağlantı sınırı hatası giderildi.
+- Kadran 3 açıkken sinyal kamerası kadrandaki içeriğin üstünde görünür. BYD yol kamerası kayıt sınırına 128 GB seçeneği eklendi.
+- Anahtarla otomatik kilitleme, son kapanan kapıyı ve anahtarın araçtan uzaklaşmasını birlikte izler; kilitlemeden önce anahtar ve ön koltuklar yeniden denetlenir. Değer göstermeyen 1×1 widget’ların adı büyük yazılır.
+- Nöbetçi klibi süre ya da yer nedeniyle silindiğinde telefon bunu bildirir; klibin yedek kopyası varsa oradan oynatılır. Uzun bir yolculuktan sonra rota hazırlanırken uygulamanın takılması giderildi.
+- Telefonda enerji dağılımı sürüşü, araç açıkken P’de beklemeyi ve kapalı parkı ayrı gösterir. Karma kamera kaynağında kayıt ayarları artık kaydedilir.
+
 ## 0.15.42 (2026-12-12)
 
 - Kadran 3, Yoldaş kadranı, ekran yansıtma ve navigasyon uygulamaları arasındaki geçişleri yönetir. Son seçimi hatırlama ve hızlı geçişler güncellendi.
