@@ -3,6 +3,18 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.44 (2026-12-16)
+
+- Your cluster selection is no longer lost when the vehicle screen restarts. Content you marked as “Not showing on the cluster” is tried again when you select it again. You can add an optional “Send to cluster” button to the bottom bar; it sends the open app to the cluster and brings it back.
+- When the recording space is full, the oldest unprotected recordings are deleted in order. Vehicle storage and the memory card have separate limits. Sentry clips, including older ones, are no longer protected automatically; use the lock icon to protect the ones you want to keep.
+- On the Sealion 7, the speed warning, driver monitoring, lane assist, emergency lane keeping and traffic sign recognition settings are now sent to the vehicle the same way as BYD’s own buttons. If you have an automation that turns these settings off, it can now really turn them off; review your automations after updating.
+- On the Sealion 7, the Yoldaş cluster is no longer hidden while CarPlay is open, and the indicator camera also appears on the cluster. Closing the tailgate and front passenger seat ventilation have been updated. You can select the BYD radio from the music card.
+- A vehicle locked automatically by the phone no longer unlocks itself before the phone has moved away. When the vehicle is switched off, automatic locking with the key waits briefly until the key status is read. If the tailgate does not open on the first command, a second method is tried on some vehicles.
+- Automations have a new action that turns side mirror tilt in reverse on or off. In the “Play a sound” step you can choose the Media or Broadcast channel. An automation in which no action ran appears as “Skipped” in the history and does not block the next trigger.
+- Report card and consumption figures follow the same rules in the vehicle and on the phone, and short drives are counted too. The charging power graph has time and kW axes, and charging interruptions are visible on it.
+- You can download recordings of up to 1 GB on the phone. The 3D model and colour you choose in the vehicle also appear on the phone. When you delete a sentry clip from the phone, its backup copy is deleted too. “Find my car” opens in your selected language.
+- You can add two custom destinations with your own names to the “Where to” widget. Split-screen controls have moved to the divider and appear when you tap it. The red banner shown while the screen is controlled from the phone can be dragged.
+
 ## 0.15.43 (2026-12-14)
 
 - With “Keep the BYD frame” on, the Yoldaş cluster uses the full width between the top band and the bottom strip, so the gauges appear larger. BYD’s ADAS box is hidden as well.

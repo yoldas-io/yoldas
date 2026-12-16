@@ -3,6 +3,18 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.44 (2026-12-16)
+
+- Araç ekranı yeniden başlatılınca kadran seçiminiz artık silinmez. “Kadranda görünmüyor” dediğiniz içerik, yeniden seçtiğinizde tekrar denenir. Alt çubuğa isteğe bağlı “Kadrana aktar” düğmesi ekleyebilirsiniz; açık uygulamayı kadrana gönderir ve geri alır.
+- Kayıt alanı dolduğunda en eski korumasız kayıtlar sırayla silinir. Araç belleği ile hafıza kartının sınırı ayrı seçilir. Nöbetçi klipleri, eskiler dahil, artık kendiliğinden korunmaz; saklamak istediklerinizi kilit simgesiyle koruyun.
+- Sealion 7’de hız uyarısı, sürücü izleme, şerit yardımı, acil şerit koruma ve tabela tanıma ayarları araca BYD’nin kendi düğmeleriyle aynı yoldan gönderilir. Bu ayarları kapatan bir otomasyonunuz varsa artık gerçekten kapatabilir; güncellemeden sonra otomasyonlarınızı gözden geçirin.
+- Sealion 7’de CarPlay açıkken Yoldaş kadranı gizlenmez ve sinyal kamerası kadranda da görünür. Bagaj kapatma ve ön yolcu havalandırması güncellendi. Müzik kartından BYD radyosunu seçebilirsiniz.
+- Telefonla otomatik kilitlenen araç, telefon uzaklaşmadan kendiliğinden yeniden açılmaz. Araç kapanırken anahtarla otomatik kilitleme, anahtarın durumu okunana kadar kısa süre bekler. Bagaj ilk komutla açılmazsa bazı araçlarda ikinci bir yol denenir.
+- Otomasyonlara, geri viteste yan aynaların eğilmesini açıp kapatan bir eylem eklendi. “Ses çal” adımında Medya veya Yayın kanalını seçebilirsiniz. Hiçbir eylemi çalışmayan otomasyon geçmişte “Atlandı” olarak görünür ve bir sonraki tetiği engellemez.
+- Karne ve tüketim hesapları araçta ve telefonda aynı kurallarla yapılır, kısa sürüşler de sayılır. Şarj gücü grafiği saat ve kW eksenleriyle çizilir, şarj kesintileri grafikte görünür.
+- Telefondan 1 GB’a kadar kayıt indirebilirsiniz. Araçta seçtiğiniz 3B model ve renk telefonda da görünür. Telefondan silinen nöbetçi klibinin yedek kopyası da silinir. “Aracımı bul” seçtiğiniz dilde açılır.
+- “Nereye” widget’ına adını sizin verdiğiniz iki özel hedef ekleyebilirsiniz. Bölünmüş ekranın kontrolleri ayıraca taşındı, ayıraca dokununca görünür. Telefondan ekran yönetilirken çıkan kırmızı bant sürüklenebilir.
+
 ## 0.15.43 (2026-12-14)
 
 - “BYD çerçevesini koru” açıkken Yoldaş kadranı üst bant ile alt şerit arasındaki alanın tam genişliğini kullanır, göstergeler daha büyük görünür. BYD’nin ADAS kutusu da gizlenir.
