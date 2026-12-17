@@ -3,6 +3,18 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.45 (2026-12-16)
+
+- You can add left and right camera widgets to the home screen; they open the side camera for 20 seconds without signalling. If you see both BYD’s and Yoldaş’s turn signal arrows on the cluster, you can turn off “Show Yoldaş turn signal arrows”.
+- The phone now shows the loss, efficiency and cost of each charge separately. You can enter the meter or bill value for that charge. Because the calculation has changed, estimated costs of past charges may change; meter values you entered are kept. Unrealistic power peaks in AC charging and wrong remaining times on the full hour have been fixed.
+- Automatic locking with the key when the last door closes now works only if the key was detected during that use of the vehicle. If the key was never detected, the vehicle is not locked automatically and no notification is sent; check the lock yourself.
+- The phone has a new “Power off when locking” option. It is off by default and works only on DiLink 3 vehicles. If the conditions cannot be confirmed, the vehicle is only locked. Passengers in the rear seats cannot be detected; make sure nobody is inside before using it.
+- On the Sealion 7, all built-in clusters and Atölye designs now use the full width of the screen. Front passenger seat ventilation and the opening of the indicator camera have been fixed. With the BYD radio, the station name and frequency can appear on the music card.
+- Background activity has been reduced while the Sealion 7 is parked. When you open the vehicle screen from the phone, the backlight of the switched-off centre screen also comes on; if the screen is blocking touch input, the phone tells you clearly.
+- You can hide the greeting in the top bar and choose the size of the information. The wallpaper can change every 5 or 10 minutes. In split screen, widgets can be placed right up to the top bar.
+- The report card shows the known energy and cost even when data is missing for some trips, together with the number of trips included.
+- Seeking in USB music and the garbled radio name on the cluster have been fixed. Unprotected temporary camera segments no longer appear in the recordings list. If Android blocks the installation, you can install the update with the Yoldaş helper.
+
 ## 0.15.44 (2026-12-16)
 
 - Your cluster selection is no longer lost when the vehicle screen restarts. Content you marked as “Not showing on the cluster” is tried again when you select it again. You can add an optional “Send to cluster” button to the bottom bar; it sends the open app to the cluster and brings it back.

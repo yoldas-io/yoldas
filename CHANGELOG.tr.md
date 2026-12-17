@@ -3,6 +3,18 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.45 (2026-12-16)
+
+- Ana ekrana sol ve sağ kamera widget’ları ekleyebilirsiniz; sinyal vermeden yan kamerayı 20 saniyeliğine açar. Kadranda hem BYD’nin hem Yoldaş’ın sinyal okunu görüyorsanız “Yoldaş sinyal oklarını göster” seçeneğini kapatabilirsiniz.
+- Telefonda her şarjın kaybı, verimi ve tutarı ayrı gösterilir. Sayaç veya fatura değerini o şarja girebilirsiniz. Hesap değiştiği için geçmiş şarjların tahmini tutarları değişebilir; girdiğiniz sayaç bilgileri korunur. AC şarjda görülen gerçek dışı güç tepeleri ve tam saatlerde yanlış kalan süre düzeltildi.
+- Son kapı kapanınca anahtarla otomatik kilitleme, artık yalnız anahtar o kullanımda algılandıysa çalışır. Anahtar hiç algılanmadıysa araç otomatik kilitlenmez ve bildirim gönderilmez; kilidi kendiniz kontrol edin.
+- Telefona “Kilitleyince aracı kapat” seçeneği eklendi. Varsayılan olarak kapalıdır ve yalnız DiLink 3 araçlarda çalışır. Koşullar doğrulanamazsa araç yalnız kilitlenir. Arka koltuktaki yolcular algılanamaz; kullanmadan önce içeride kimse olmadığından emin olun.
+- Sealion 7’de bütün hazır kadranlar ve Atölye tasarımları ekranın tam genişliğine yerleşir. Ön yolcu havalandırması ve sinyal kamerasının açılışı düzeltildi. BYD radyosunda istasyon adı ve frekans müzik kartında görünebilir.
+- Sealion 7 park hâlindeyken arka plandaki işler azaltıldı. Telefondan araç ekranını açtığınızda kapalı orta ekranın ışığı da açılır; ekran dokunuşları engelliyorsa telefon bunu açıkça söyler.
+- Üst şeritte karşılama yazısını gizleyebilir ve bilgilerin boyutunu seçebilirsiniz. Duvar kâğıdı 5 veya 10 dakikada bir değişebilir. Bölünmüş ekranda widget’lar üst şeride kadar yerleştirilebilir.
+- Karne, bazı yolculukların verisi eksik olsa da bilinen enerji ve tutarı, hesaba giren yolculuk sayısıyla gösterir.
+- USB müziğinde ileri ve geri sarma ile kadrandaki bozuk radyo adı düzeltildi. Korunmayan geçici kamera parçaları kayıt listesinde görünmez. Android kurulumu engellerse güncellemeyi Yoldaş yardımcısıyla kurabilirsiniz.
+
 ## 0.15.44 (2026-12-16)
 
 - Araç ekranı yeniden başlatılınca kadran seçiminiz artık silinmez. “Kadranda görünmüyor” dediğiniz içerik, yeniden seçtiğinizde tekrar denenir. Alt çubuğa isteğe bağlı “Kadrana aktar” düğmesi ekleyebilirsiniz; açık uygulamayı kadrana gönderir ve geri alır.
