@@ -3,6 +3,18 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.46 (2026-12-18)
+
+- On a vehicle that locked itself while driving, automatic locking with the key when the last door closes sometimes did not work in 0.15.45; this has been fixed.
+- On DiLink 5 vehicles, locking and unlocking work right after Yoldaş is installed or reinstalled; the front right door no longer has to be opened first.
+- When “Keep the BYD frame” is on, Atölye and community clusters also use the full width between the two BYD bars.
+- When you stop sending to the cluster, BYD’s speed and power gauges come back. A phone number showing instead of the contact name for incoming calls on the cluster has been fixed. After this update, the “Multi language” screen may appear once on the cluster.
+- On DiLink 3 vehicles with electronic air vents, a “Vents” button appears in the climate window while the face outlet is on. You can set the mode and direction of the driver and passenger vents there.
+- On the Sealion 7, the roof sunshade now opens and closes from the widget and from automations, and front passenger seat heating has been fixed. While the radio is playing, the music card no longer jumps to Bluetooth and back.
+- When recording storage is full, regular recordings are deleted first, then older hard braking recordings. Recording stopping because of hard braking recordings has been fixed; only recordings you have protected are never deleted.
+- If you shift into D at a safe place and back to P without the car moving, Sentry no longer forgets that place. When you uninstall and reinstall Yoldaş, your home screen layout is restored from the backup.
+- On the phone, deleting community clusters, withdrawing them from the community and reporting them have been fixed; the question now opens inside the card you tapped. Key approach and walk-away templates are no longer shown for DiLink 5 vehicles.
+
 ## 0.15.45 (2026-12-16)
 
 - You can add left and right camera widgets to the home screen; they open the side camera for 20 seconds without signalling. If you see both BYD’s and Yoldaş’s turn signal arrows on the cluster, you can turn off “Show Yoldaş turn signal arrows”.

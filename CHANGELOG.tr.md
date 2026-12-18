@@ -3,6 +3,18 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.46 (2026-12-18)
+
+- Sürüşte kilitlenen araçta, son kapı kapanınca anahtarla otomatik kilitleme 0.15.45’te bazen çalışmıyordu; düzeltildi.
+- DiLink 5 araçlarda kilitleme ve kilit açma, Yoldaş kurulduktan ya da yeniden kurulduktan hemen sonra çalışır; önce sağ ön kapının açılması gerekmez.
+- “BYD çerçevesini koru” açıkken Atölye ve topluluk kadranları da iki BYD çubuğunun arasındaki bütün genişliği kullanır.
+- Kadrana aktarımı kapatınca BYD’nin hız ve güç göstergesi geri gelir. Gelen aramada kadranda kişi adı yerine numara görünmesi düzeltildi. Bu güncellemeden sonra kadranda “Multi language” ekranı bir kez görünebilir.
+- Elektronik menfezli DiLink 3 araçlarda, yüz çıkışı açıkken klima penceresinde “Menfezler” düğmesi görünür. Sürücü ve yolcu menfezlerinin kipini ve yönünü buradan ayarlayabilirsiniz.
+- Sealion 7’de tavan perdesi widget’tan ve otomasyondan açılıp kapanır, ön yolcu koltuk ısıtması düzeltildi. Radyo çalarken müzik kartı artık Bluetooth’a geçip geri dönmez.
+- Kayıt alanı dolunca önce sıradan kayıtlar, sonra eski ani fren kayıtları silinir. Ani fren kayıtları yüzünden kaydın durması düzeltildi; yalnız sizin koruduğunuz kayıtlar hiç silinmez.
+- Güvenli yerde vitesi D’ye alıp araç hareket etmeden P’ye dönerseniz nöbetçi o yeri unutmaz. Yoldaş’ı silip yeniden kurduğunuzda ana ekran düzeniniz yedekten geri gelir.
+- Telefonda topluluk kadranlarını silme, topluluktan çekme ve bildirme düzeltildi; soru basılan kartın içinde açılır. Anahtarla yaklaşma ve uzaklaşma şablonları DiLink 5 araçlarda gösterilmez.
+
 ## 0.15.45 (2026-12-16)
 
 - Ana ekrana sol ve sağ kamera widget’ları ekleyebilirsiniz; sinyal vermeden yan kamerayı 20 saniyeliğine açar. Kadranda hem BYD’nin hem Yoldaş’ın sinyal okunu görüyorsanız “Yoldaş sinyal oklarını göster” seçeneğini kapatabilirsiniz.
