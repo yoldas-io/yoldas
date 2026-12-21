@@ -16,8 +16,8 @@ Son APK'yı [Sürümler](https://github.com/yoldas-io/yoldas/releases/latest) b�
 
 | | |
 |---|---|
-| APK | `0.15.46` (341) |
-| SHA-256 | `b4cb003ac4fa204bbef1b6553e3558075ff7f4f647fa52311beba7516033071a` |
+| APK | `0.15.47` (342) |
+| SHA-256 | `2c7c0ddad1264b8076049b3a878c7e8e4c9c7c37162daba09f88aa880c0e602b` |
 | İmza sertifikası (SHA-256) | `dd695000acb1d946491b04d2f5f69a019c57c0b6c45588562044fec255a1277e` |
 
 ## Üç adımda kurulum

@@ -3,6 +3,19 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.47 (2026-12-21)
+
+- Sealion 7’de araç açılınca kendiliğinden açılan Yoldaş kadranı bazen göstergeye gelmiyordu; Yoldaş artık açılıştan birkaç saniye sonra kadranı bir kez daha ister.
+- Ünite parkta yeniden başladıktan sonra Yoldaş kadranının ilk açılışta gelmemesi düzeltildi. Açılışta sağdaki ADAS kutusu artık gizlenir. İlk kurulumdan sonra BYD çerçevesi hemen kalkmazsa sürücü göstergesi sayfası aracı bir kez kapatıp açmanızı söyler.
+- Kadranda radyo: DAB’da bozuk istasyon adı görünmez, FM’de istasyon adı ya da frekansı görünür. “BYD çerçevesini koru” açıkken kadrana aktarılan uygulama BYD alanlarının dışında açılır. Fren lambaları kadranda modelinizin LED çizgisinde yanar. Sealion 7’de Ufuk kadranının küçük yazıları büyüdü.
+- Otomasyonlarda değer içeren telefon bildirimleri (ör. yolculuk raporu, akü ya da lastik uyarısı) telefona ulaşmıyordu; düzeltildi. “Yolculuk bitince” bildirimlerinde mesafe, süre ve enerji dolu gelir. Art arda gelen otomasyon bildirimleri telefonda birbirinin yerine geçmez.
+- Otomasyonlara koltuk hafızasını çağırma eylemi eklendi: 1. ya da 2. konum; araç açıkken, P’de ve dururken çalışır.
+- Son kapı kapanınca anahtarla otomatik kilitlemede son anahtar kontrolü artık kendi sonucunu bekler. Araç kilitlenemezse ve akışta telefon bildirimi varsa uyarı telefonunuza ulaşır.
+- DiLink 3 araçlarda sinyal ve dörtlü lambaları Işıklar sekmesinde, araç görünümünde ve otomasyonlarda doğru okunur.
+- Ana ekranda durum rozetlerini sürükleyip istediğiniz yere taşıyabilirsiniz; yerleri ayarlardan sıfırlanır. Telefon bağlantısı uyarısı üst şeritte turuncu simge olarak görünür, saati kapatmaz. Menzil widget’ının yalın görünümü her boyutta korunur. DiLink 3 elektrikli araçlarda Motorlar widget’ı ön ve arka motor sıcaklığını gösterir. Tam ekran videoda alt çubuğun görünür kalması düzeltildi.
+- Kart ve USB kayıtlarında 64 GB sınırı kalktı; kartta 3 GB boş kalacak kadar büyük bir kayıt alanı seçebilirsiniz. Videolar başka bir yoldan silindiğinde kullanılan alan yeniden hesaplanır.
+- DiLink 5’te DC şarj telefonda AC görünmez, şarj hedefi “%7” yazmaz. Yoldaş’ı silip yeniden kurduğunuzda şarj geçmişiniz ve fiyatları sunucudan geri gelir. Sealion 7’de CarPlay widget’a ve bölünmüş ekrana yerleşir. Telefon arayüzünde Geleneksel Çince ve Hong Kong doları var. Yandex Navigasyon yönleri daha güvenilir okunur.
+
 ## 0.15.46 (2026-12-18)
 
 - Sürüşte kilitlenen araçta, son kapı kapanınca anahtarla otomatik kilitleme 0.15.45’te bazen çalışmıyordu; düzeltildi.

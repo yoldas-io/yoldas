@@ -3,6 +3,19 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.47 (2026-12-21)
+
+- On the Sealion 7, the Yoldaş cluster that opens by itself when the car is switched on sometimes did not appear on the instrument display; Yoldaş now requests it once more a few seconds after start-up.
+- The Yoldaş cluster not appearing on the first start after the head unit restarted while parked has been fixed. The ADAS box on the right is now hidden at start-up. If the BYD frame does not go away right after the first setup, the driver display page asks you to switch the car off and on once.
+- Radio on the cluster: DAB no longer shows garbled station names, and FM shows the station name or frequency. When “Keep the BYD frame” is on, an app sent to the cluster opens outside the BYD areas. Brake lights on the cluster follow your model’s LED line. On the Sealion 7, the small text of the Horizon cluster is larger.
+- Phone notifications from automations that contain values (for example a trip report, battery or tyre warning) were not reaching the phone; this has been fixed. “When the trip ends” notifications now include distance, duration and energy. Automation notifications that arrive one after another no longer replace each other on the phone.
+- Automations have a new action to recall seat memory: position 1 or 2, with the car on, in P and stationary.
+- For automatic locking with the key when the last door closes, the final key check now waits for its own result. If the car cannot be locked and the flow has a phone notification, the warning reaches your phone.
+- On DiLink 3 vehicles, turn signals and hazard lights are read correctly in the Lights tab, in the car view and in automations.
+- On the home screen you can drag the status badges wherever you like; you can reset their position in settings. The phone connection warning appears as an orange icon in the top bar and no longer covers the clock. The plain look of the range widget is kept at every size. On DiLink 3 electric vehicles, the Motors widget shows the front and rear motor temperatures. The bottom bar staying visible during full-screen video has been fixed.
+- The 64 GB limit for card and USB recordings has been removed; you can choose a larger recording space that leaves 3 GB free on the card. When videos are deleted another way, the used space is recalculated.
+- On DiLink 5, DC charging no longer shows as AC on the phone and the charge target no longer reads “7%”. When you uninstall and reinstall Yoldaş, your charging history and prices come back from the server. On the Sealion 7, CarPlay can be placed in a widget and in split screen. The phone interface now offers Traditional Chinese and the Hong Kong dollar. Yandex Navigation directions are read more reliably.
+
 ## 0.15.46 (2026-12-18)
 
 - On a vehicle that locked itself while driving, automatic locking with the key when the last door closes sometimes did not work in 0.15.45; this has been fixed.
