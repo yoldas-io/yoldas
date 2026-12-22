@@ -3,6 +3,18 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.48 (2026-12-22)
+
+- DiLink 3 araçlarda ana ekrana “AC şarj sınırı” widget’ı eklendi. %50 ile %95 arasında bir sınır seçin: bir kez, her zaman ya da ev ve dışarısı için ayrı ayrı. Sınır telefondan ve otomasyonlardan da seçilir. Kapalı gelir. BYD’de etkin bir şarj planınız varsa Yoldaş onu değiştirmez.
+- Ayarlara “Home Assistant · MQTT” eklendi. Evinizdeki sisteme gönderilecek araç verilerini kendiniz seçersiniz: şarj, menzil, tüketim, lastikler ve daha fazlası. Paylaşım kapalı gelir.
+- Fiziksel anahtarı denetleyen otomasyonlar aracı kapatmadan hemen önce anahtarı yeniden arar. Anahtar içerideyse ya da iki ön koltuğun boş olduğu okunamazsa araç kapatılmaz.
+- Yolculuk biterken Yoldaş yeniden başlasa da yolculuk raporu bildirimindeki değerler boş gelmez.
+- DiLink 3’te telefonla yaklaşınca kilit açma: ilk denemelerden sonra araç kilitli kalırsa Yoldaş, telefonunuzdan yeni bir sinyal aldığında bir kez daha dener.
+- Kadran: DiLink 3’te otomatik açılış başarısız olursa bir kez daha denenir. Göstergenin sağı boş kalıyorsa yeni “Sağdaki boş alanı kullan” seçeneğini açabilirsiniz. Seal’de arka sinyaller LED çizgisi boyunca akar. Seal 7 DM-i’de kadran seçtiğiniz gövdeyi gösterir.
+- Sealion 7’de daha çok topluluk kadranı göstergenin iki yanına yayılır ve yerleşik kadranlar daha rahat okunur. Kadran Atölyesi, ortada kalan tasarımlar için düzenleme önerileri verir.
+- Geri vitese geçince Yoldaş arka kamerayı BYD’ye bırakır: DiLink 3’te sürüş kaydı kamerayı geri vites bitince açar, Sealion 7’de park kaydı ve nöbetçi kameradan çekilir. Geri viteste duraklayan kayıt için gereksiz uyarı çıkmaz.
+- Telefon bildirimlerindeki olay saati telefonunuzun saatine göre yazılır. Eski bir mobil veri uyarısı ölçüldüğü saatle birlikte gösterilir. Araçta tam ekran video daha güvenilir algılanır.
+
 ## 0.15.47 (2026-12-21)
 
 - Sealion 7’de araç açılınca kendiliğinden açılan Yoldaş kadranı bazen göstergeye gelmiyordu; Yoldaş artık açılıştan birkaç saniye sonra kadranı bir kez daha ister.

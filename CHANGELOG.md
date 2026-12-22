@@ -3,6 +3,18 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.48 (2026-12-22)
+
+- On DiLink 3 vehicles, the home screen has a new “AC charge limit” widget. Choose a limit between 50% and 95%: once, always, or separately for home and away. You can also set it from the phone and in automations. It is off by default. If you have an active charging schedule in the BYD menu, Yoldaş does not change it.
+- Settings now include “Home Assistant · MQTT”. You choose which vehicle data is sent to your home system: charging, range, consumption, tyres and more. Sharing is off by default.
+- Automations that check the physical key now search for it again right before switching the car off. If the key is inside, or both front seats cannot be confirmed empty, the car is not switched off.
+- The values in the trip report notification no longer come up empty if Yoldaş restarts as the trip ends.
+- Unlocking when you approach with your phone on DiLink 3: if the car stays locked after the first attempts, Yoldaş tries once more when it receives a new signal from your phone.
+- Cluster: on DiLink 3, a failed automatic start is tried once more. If the right side of your display stays empty, you can turn on the new “Use the empty space on the right” option. On the Seal, the rear turn signals flow along the LED line. On the Seal 7 DM-i, the cluster shows the body you selected.
+- On the Sealion 7, more community clusters extend to both sides of the display, and the built-in clusters are easier to read. The Dial Workshop suggests edits for designs that stay in the middle.
+- When you shift into reverse, Yoldaş leaves the rear camera to BYD: on DiLink 3, driving recording opens the camera after you leave reverse, and on the Sealion 7, parking recording and sentry release the cameras. A recording paused in reverse no longer triggers an unnecessary warning.
+- Event times in phone notifications now follow your phone’s clock. An old mobile data warning is shown with the time it was measured. Full-screen video in the car is detected more reliably.
+
 ## 0.15.47 (2026-12-21)
 
 - On the Sealion 7, the Yoldaş cluster that opens by itself when the car is switched on sometimes did not appear on the instrument display; Yoldaş now requests it once more a few seconds after start-up.
