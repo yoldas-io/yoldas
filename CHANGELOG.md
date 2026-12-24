@@ -3,6 +3,17 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.49 (2026-12-24)
+
+- The way camera recordings are stored has been rebuilt. If the memory card is ready, sentry videos are written straight to it. When the space fills up, the oldest recording you have not protected is deleted, including stuck files that could fill the space and stop recording. On first start your existing recordings move to the new layout, and the ones you protected stay as they are.
+- Sentry videos are no longer deleted after a set number of days; they stay available on the phone until the space fills up. If an event could not be recorded, the phone shows why. Videos on the card stay in the list even when the card is not inserted. For harsh braking, only the event’s own video is kept. If the memory card responds slowly, you see a separate warning that says so.
+- Automations that check the physical key and switch the car off have been fixed. In 0.15.48, a check that waited for the front seats to read as empty could needlessly keep the car on.
+- The home screen has a new “Cluster design” widget: tap to move between your favourite clusters. The speed widget has a new “Number only” view.
+- On the curved 12.3-inch cluster, designs now fit inside the glass. With “Keep the BYD frame” on, the gauges stay BYD’s and Yoldaş shows a map, app, route or music in the middle. An app sent to the cluster uses the full display again.
+- Community clusters now show the design’s data even when a map or an app is open in the middle. They show the album cover and, in 13 countries, the radio station logo. HEV and EV distances were added for hybrids. The new “Hide the small power and speed” option removes BYD’s small figures.
+- On the Sealion 7, a cluster that opens when the car starts closes and reopens once so the picture settles; you briefly see the BYD display. On DiLink 5, if the connection dropped while parked because the battery was low, the phone now says so. On vehicles with 49.x software, the cluster opens in a new way.
+- Camera selection in full-screen recordings on the phone and overlapping buttons on the Detection page in the car have been fixed. “Home Assistant · MQTT” is now under Phone and remote access › Connection. The altitude at the start of a trip is verified while the car is standing still. The CarPlay music card no longer shows the previous duration when the track changes.
+
 ## 0.15.48 (2026-12-22)
 
 - On DiLink 3 vehicles, the home screen has a new “AC charge limit” widget. Choose a limit between 50% and 95%: once, always, or separately for home and away. You can also set it from the phone and in automations. It is off by default. If you have an active charging schedule in the BYD menu, Yoldaş does not change it.

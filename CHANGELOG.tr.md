@@ -3,6 +3,17 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.49 (2026-12-24)
+
+- Kamera kayıtlarının saklanma düzeni yenilendi. Hafıza kartı hazırsa nöbetçi videosu doğrudan karta yazılır. Alan dolunca korumadığınız en eski kayıt silinir; yeri doldurup kaydı durdurabilen takılı dosyalar da buna dahildir. İlk açılışta eski kayıtlarınız yeni düzene alınır, koruduklarınız aynen kalır.
+- Nöbetçi videoları artık günü dolunca silinmez, alan dolana kadar telefonda kalır. Bir olay kaydedilemediyse nedeni telefonda yazar. Karttaki videolar kart takılı değilken de listede görünür. “Ani frende” kaydında yalnız olayın kendi videosu saklanır. Hafıza kartı yavaş yanıt verirse bunu söyleyen ayrı bir uyarı görürsünüz.
+- Fiziksel anahtarı denetleyip aracı kapatan otomasyonlar düzeltildi. 0.15.48’de ön koltukların boş okunmasını bekleyen denetim, aracın kapanmasını gereksiz yere engelleyebiliyordu.
+- Ana ekrana “Kadran tasarımı” widget’ı eklendi: favori kadranlarınız arasında dokunarak geçersiniz. Hız widget’ında yeni “Yalnız rakam” görünümü var.
+- Kavisli 12,3 inç kadranda tasarımlar camın içine sığar. “BYD çerçevesini koru” açıkken göstergeler BYD’nin kalır, Yoldaş ortada harita, uygulama, rota ya da müzik gösterir. Kadrana aktarılan uygulama yeniden bütün ekranı kullanır.
+- Topluluk kadranlarında ortada harita ya da uygulama açıkken de tasarımın verileri görünür. Şarkının kapağı ve 13 ülkede radyo istasyonunun logosu gösterilir. Hibritlerde HEV ve EV kilometresi eklendi. Yeni “Küçük güç ve hızı gizle” seçeneği BYD’nin küçük rakamlarını kaldırır.
+- Sealion 7’de araç açılınca gelen kadran, görüntünün yerleşmesi için bir kez kapanıp yeniden açılır; bu sırada kısa süre BYD göstergesini görürsünüz. DiLink 5’te park hâlindeyken bağlantı düşük pil yüzünden kesildiyse nedeni telefonda yazar. 49.x yazılımlı araçlarda kadran yeni bir yoldan açılır.
+- Telefonda tam ekran kayıtta kamera seçimi ve araçta Algılama sayfasında üst üste binen düğmeler düzeltildi. “Home Assistant · MQTT” artık Telefon ve uzaktan erişim › Bağlantı altında. Yolculuk başındaki rakım araç dururken doğrulanır. CarPlay müzik kartı parça değişince eski süreyi göstermez.
+
 ## 0.15.48 (2026-12-22)
 
 - DiLink 3 araçlarda ana ekrana “AC şarj sınırı” widget’ı eklendi. %50 ile %95 arasında bir sınır seçin: bir kez, her zaman ya da ev ve dışarısı için ayrı ayrı. Sınır telefondan ve otomasyonlardan da seçilir. Kapalı gelir. BYD’de etkin bir şarj planınız varsa Yoldaş onu değiştirmez.

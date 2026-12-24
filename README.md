@@ -16,8 +16,8 @@ Get the latest APK from [Releases](https://github.com/yoldas-io/yoldas/releases/
 
 | | |
 |---|---|
-| APK | `0.15.48` (343) |
-| SHA-256 | `72eacdc23161a564a58d55207b06962a552ef667d50c7f5206498d2cbaff75c8` |
+| APK | `0.15.49` (344) |
+| SHA-256 | `945b18b0d7fa4a66eed948fdee09deff96b5013d2af30c18134959d0b4820103` |
 | Signing certificate (SHA-256) | `dd695000acb1d946491b04d2f5f69a019c57c0b6c45588562044fec255a1277e` |
 
 ## Install in three steps
