@@ -3,6 +3,18 @@
 Aynı notlar güncellemeden sonra uygulamada ve [yoldas.io](https://yoldas.io/surum-notlari) adresinde de görünür.
 
 
+## 0.15.50 (2026-12-29)
+
+- Kendi kadranınızı, sürerken görünen yolu ve ana ekran stüdyosunu yapay zekâyla tasarlayabilirsiniz. Kiti yoldas.io’daki atölye sayfalarından indirip kullandığınız yapay zekâya verin, sonucu önizleyin ve telefondan araca gönderin: Hesap › Kadran tasarımları, Yolda manzaraları ya da Stüdyolar. Tasarımınızı toplulukla da paylaşabilirsiniz; resimli tasarımlar herkese açılmadan önce incelenir.
+- Kadran tasarımları artık kendi resimlerinizi, ibrelerinizi, yazı tipinizi ve hareketli öğeleri kullanabilir. Kadranın ortasına yeni “Sonraki adım” seçeneği geldi: CarPlay’deki yol tarifi kartını gösterir.
+- Ana ekrana üç yeni stüdyo eklendi: Podyum, Galeri ve Kervansaray. Araç, kendi resminiz dahil her arka planda parmakla 360° döner. Dolphin Surf artık kendi görseliyle görünür. Her widget’ın yazı rengini ayrı seçebilirsiniz.
+- Ekran bölmesinde canlı kamera açabilirsiniz: dört kamera, yan kameralar ya da tek yön. Kayıtta 360° görüntünün üstünde BYD yol kamerasını ayrı bir pencerede tutabilirsiniz. Sürüş kaydı isterseniz araç açıkken P’de de sürer, sinyal kamerası isterseniz kör noktada araç varken de açılır.
+- DiLink 3 araçlarda Telefon widget’ına “Hızlı arama” geldi: en çok dört kişiyi sabitleyip dokunarak arayın. Otomasyonlara “Kişiyi ara” ve “Önceki ekrana dön” adımları eklendi. Yeni “Görev yöneticisi” sayfası, ekranı hangi uygulamaların yorduğunu gösterir.
+- Kilit otomasyonlarında iki hata düzeltildi: aracı durdurduktan sonra kilitlenmemesi ve kablosuz şarj pedi hep dolu okunan araçlarda anahtarla uzaklaşınca kilitlenmemesi.
+- Kadran geçici bir hatadan sonra artık kapalı kalmaz. Kavisli 12,3 inç kadranda BYD çerçevesi dururken de Yoldaş tasarımı görünür. İlk kurulumda boş sürüş desteği kutusu çıkmaz, kadrandaki uygulamanın kenar boşluğu doğru uygulanır.
+- Sealion 7’de Android Auto widget’ta ve ekran bölmesinde açılır. Dört kameralı kayıtlarda tek kameraya geçmek artık Sealion 7’de ve araç ekranında da mümkün.
+- Telefonda birden fazla aracınız varsa sol üstten aralarında geçersiniz. Şarj fiyatını yazarken toplam tutarı görürsünüz. Araç kapatılmadan şarja takılırsa yolculuk biter, böylece şarj tüketime karışmaz. Tarayıcı çevirisi açıkken sayfanın hata vermesi düzeltildi.
+
 ## 0.15.49 (2026-12-24)
 
 - Kamera kayıtlarının saklanma düzeni yenilendi. Hafıza kartı hazırsa nöbetçi videosu doğrudan karta yazılır. Alan dolunca korumadığınız en eski kayıt silinir; yeri doldurup kaydı durdurabilen takılı dosyalar da buna dahildir. İlk açılışta eski kayıtlarınız yeni düzene alınır, koruduklarınız aynen kalır.

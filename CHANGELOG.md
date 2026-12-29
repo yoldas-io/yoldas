@@ -3,6 +3,18 @@
 The same notes appear in the app after an update and on [yoldas.io](https://yoldas.io/en/release-notes).
 
 
+## 0.15.50 (2026-12-29)
+
+- You can design your own cluster, the road you see while driving and the home screen studio with AI. Download the kit from the workshop pages on yoldas.io, give it to the AI you use, preview the result and send it to the car from the phone: Account › Cluster designs, Road sceneries or Studios. You can also share your design with the community; designs with pictures are reviewed before they become public.
+- Cluster designs can now use your own pictures, needles, font and moving elements. The cluster centre has a new “Next turn” option that shows the directions card from CarPlay.
+- The home screen has three new studios: Podium, Gallery and Caravanserai. The car now turns 360° with your finger on every background, including your own picture. The Dolphin Surf now appears with its own image. You can choose the text colour of each widget separately.
+- You can open a live camera in the split screen: all four cameras, the side cameras or a single direction. In recordings you can keep the BYD road camera in a separate window over the 360° view. If you wish, the drive recording continues in P while the car is on, and the turn signal camera also opens when there is a vehicle in the blind spot.
+- On DiLink 3 vehicles the Phone widget has “Speed dial”: pin up to four people and tap to call. Automations have the new steps “Call a person” and “Return to the previous screen”. The new “Task manager” page shows which apps are loading the screen unit.
+- Two faults in lock automations have been fixed: the car not locking after it was switched off, and the car not locking when you walk away with the key on vehicles whose wireless charging pad always reads as occupied.
+- The cluster no longer stays closed after a temporary error. On the curved 12.3-inch cluster, the Yoldaş design is visible even while the BYD frame is in place. The empty driver assistance box no longer appears during first setup, and the margin of an app on the cluster is applied correctly.
+- On the Sealion 7, Android Auto opens in the widget and in the split screen. Switching a four-camera recording to a single camera now also works on the Sealion 7 and on the car screen.
+- If you have more than one car, you can switch between them at the top left on the phone. You see the total amount while typing a charging price. If the car is plugged in without being switched off, the trip ends, so charging no longer mixes with consumption. The page error that appeared with browser translation on has been fixed.
+
 ## 0.15.49 (2026-12-24)
 
 - The way camera recordings are stored has been rebuilt. If the memory card is ready, sentry videos are written straight to it. When the space fills up, the oldest recording you have not protected is deleted, including stuck files that could fill the space and stop recording. On first start your existing recordings move to the new layout, and the ones you protected stay as they are.
